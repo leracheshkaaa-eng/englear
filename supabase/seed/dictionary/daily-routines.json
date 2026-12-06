@@ -1,0 +1,432 @@
+{
+  "package": "daily-routines",
+  "kind": "words",
+  "description": "Everyday routines, chores and parties.",
+  "words": [
+    {
+      "word": "alarm clock",
+      "part_of_speech": "noun",
+      "cefr": "A1",
+      "topic": "Daily Life",
+      "ipa": "/əˈlɑːrm klɑːk/",
+      "definition": "A clock that makes a noise to wake you up.",
+      "examples": [
+        "My alarm clock goes off at seven."
+      ],
+      "translations": {
+        "uk": "будильник",
+        "de": "Wecker",
+        "fr": "réveil",
+        "es": "despertador",
+        "it": "sveglia",
+        "pt": "despertador",
+        "pl": "budzik",
+        "ru": "будильник",
+        "zh": "闹钟",
+        "ja": "目覚まし時計"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "oversleep",
+      "part_of_speech": "verb",
+      "cefr": "A2",
+      "topic": "Daily Life",
+      "ipa": "/ˌoʊvɚˈsliːp/",
+      "definition": "To sleep longer than you planned.",
+      "examples": [
+        "I overslept and missed the bus."
+      ],
+      "translations": {
+        "uk": "проспати",
+        "de": "verschlafen",
+        "fr": "ne pas se réveiller à temps",
+        "es": "quedarse dormido",
+        "it": "non svegliarsi in tempo",
+        "pt": "perder a hora",
+        "pl": "zaspać",
+        "ru": "проспать",
+        "zh": "睡过头",
+        "ja": "寝坊する"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "brush teeth",
+      "part_of_speech": "phrase",
+      "cefr": "A1",
+      "topic": "Daily Life",
+      "ipa": "/ˌbrʌʃ ˈtiːθ/",
+      "definition": "To clean your teeth with a toothbrush.",
+      "examples": [
+        "Brush your teeth before bed."
+      ],
+      "translations": {
+        "uk": "чистити зуби",
+        "de": "Zähne putzen",
+        "fr": "se brosser les dents",
+        "es": "lavarse los dientes",
+        "it": "lavarsi i denti",
+        "pt": "escovar os dentes",
+        "pl": "myć zęby",
+        "ru": "чистить зубы",
+        "zh": "刷牙",
+        "ja": "歯を磨く"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "do the laundry",
+      "part_of_speech": "phrase",
+      "cefr": "A2",
+      "topic": "Daily Life",
+      "ipa": "/ˌduː ðə ˈlɔːndri/",
+      "definition": "To wash clothes.",
+      "examples": [
+        "I do the laundry on Sundays."
+      ],
+      "translations": {
+        "uk": "прати білизну",
+        "de": "Wäsche waschen",
+        "fr": "faire la lessive",
+        "es": "lavar la ropa",
+        "it": "fare il bucato",
+        "pt": "lavar a roupa",
+        "pl": "robić pranie",
+        "ru": "стирать бельё",
+        "zh": "洗衣服",
+        "ja": "洗濯する"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "take out the trash",
+      "part_of_speech": "phrase",
+      "cefr": "A2",
+      "topic": "Daily Life",
+      "ipa": "/ˌteɪk aʊt ðə ˈtræʃ/",
+      "definition": "To carry the rubbish bag out of the house.",
+      "examples": [
+        "Can you take out the trash, please?"
+      ],
+      "translations": {
+        "uk": "винести сміття",
+        "de": "den Müll rausbringen",
+        "fr": "sortir la poubelle",
+        "es": "sacar la basura",
+        "it": "portare fuori la spazzatura",
+        "pt": "levar o lixo para fora",
+        "pl": "wynieść śmieci",
+        "ru": "выносить мусор",
+        "zh": "倒垃圾",
+        "ja": "ゴミを出す"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "set the table",
+      "part_of_speech": "phrase",
+      "cefr": "A2",
+      "topic": "Daily Life",
+      "ipa": "/ˌset ðə ˈteɪbəl/",
+      "definition": "To put plates, glasses and forks on the table before a meal.",
+      "examples": [
+        "Please set the table for four."
+      ],
+      "translations": {
+        "uk": "накривати на стіл",
+        "de": "den Tisch decken",
+        "fr": "mettre la table",
+        "es": "poner la mesa",
+        "it": "apparecchiare la tavola",
+        "pt": "pôr a mesa",
+        "pl": "nakryć do stołu",
+        "ru": "накрывать на стол",
+        "zh": "摆餐具",
+        "ja": "食卓を整える"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "clear the table",
+      "part_of_speech": "phrase",
+      "cefr": "A2",
+      "topic": "Daily Life",
+      "ipa": "/ˌklɪr ðə ˈteɪbəl/",
+      "definition": "To take plates and food away from the table after a meal.",
+      "examples": [
+        "The kids clear the table after dinner."
+      ],
+      "translations": {
+        "uk": "прибирати зі столу",
+        "de": "den Tisch abräumen",
+        "fr": "débarrasser la table",
+        "es": "recoger la mesa",
+        "it": "sparecchiare la tavola",
+        "pt": "tirar a mesa",
+        "pl": "sprzątnąć ze stołu",
+        "ru": "убирать со стола",
+        "zh": "收拾餐桌",
+        "ja": "食卓を片付ける"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "mop",
+      "part_of_speech": "verb",
+      "cefr": "A2",
+      "topic": "Daily Life",
+      "ipa": "/mɑːp/",
+      "definition": "To clean the floor with a wet tool that has a long handle.",
+      "examples": [
+        "Dad mopped the kitchen floor."
+      ],
+      "translations": {
+        "uk": "мити підлогу",
+        "de": "wischen",
+        "fr": "passer la serpillière",
+        "es": "fregar",
+        "it": "lavare il pavimento",
+        "pt": "passar pano",
+        "pl": "myć podłogę mopem",
+        "ru": "мыть пол шваброй",
+        "zh": "拖地",
+        "ja": "モップがけする"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "water the plants",
+      "part_of_speech": "phrase",
+      "cefr": "A2",
+      "topic": "Daily Life",
+      "ipa": "/ˌwɔːtɚ ðə ˈplænts/",
+      "definition": "To give water to plants.",
+      "examples": [
+        "Can you water the plants while I'm away?"
+      ],
+      "translations": {
+        "uk": "поливати квіти",
+        "de": "die Pflanzen gießen",
+        "fr": "arroser les plantes",
+        "es": "regar las plantas",
+        "it": "innaffiare le piante",
+        "pt": "regar as plantas",
+        "pl": "podlewać rośliny",
+        "ru": "поливать цветы",
+        "zh": "浇花",
+        "ja": "植物に水をやる"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "walk the dog",
+      "part_of_speech": "phrase",
+      "cefr": "A1",
+      "topic": "Daily Life",
+      "ipa": "/ˌwɔːk ðə ˈdɔːɡ/",
+      "definition": "To take a dog outside for a walk.",
+      "examples": [
+        "I walk the dog every morning."
+      ],
+      "translations": {
+        "uk": "вигулювати собаку",
+        "de": "mit dem Hund Gassi gehen",
+        "fr": "promener le chien",
+        "es": "pasear al perro",
+        "it": "portare fuori il cane",
+        "pt": "passear com o cachorro",
+        "pl": "wyprowadzać psa",
+        "ru": "выгуливать собаку",
+        "zh": "遛狗",
+        "ja": "犬の散歩をする"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "stay up late",
+      "part_of_speech": "phrase",
+      "cefr": "A2",
+      "topic": "Daily Life",
+      "ipa": "/ˌsteɪ ʌp ˈleɪt/",
+      "definition": "To go to bed later than usual.",
+      "examples": [
+        "We stayed up late watching films."
+      ],
+      "translations": {
+        "uk": "не лягати допізна",
+        "de": "lange aufbleiben",
+        "fr": "se coucher tard",
+        "es": "acostarse tarde",
+        "it": "fare tardi",
+        "pt": "ficar acordado até tarde",
+        "pl": "siedzieć do późna",
+        "ru": "засиживаться допоздна",
+        "zh": "熬夜",
+        "ja": "夜更かしする"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "take a nap",
+      "part_of_speech": "phrase",
+      "cefr": "A2",
+      "topic": "Daily Life",
+      "ipa": "/ˌteɪk ə ˈnæp/",
+      "definition": "To sleep for a short time during the day.",
+      "examples": [
+        "Grandpa takes a nap after lunch."
+      ],
+      "translations": {
+        "uk": "подрімати",
+        "de": "ein Nickerchen machen",
+        "fr": "faire une sieste",
+        "es": "echar una siesta",
+        "it": "fare un pisolino",
+        "pt": "tirar uma soneca",
+        "pl": "zdrzemnąć się",
+        "ru": "вздремнуть",
+        "zh": "小睡",
+        "ja": "昼寝する"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "invitation",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Daily Life",
+      "ipa": "/ˌɪnvəˈteɪʃən/",
+      "definition": "A spoken or written request to come to an event.",
+      "examples": [
+        "Thanks for the invitation to your party!"
+      ],
+      "translations": {
+        "uk": "запрошення",
+        "de": "Einladung",
+        "fr": "invitation",
+        "es": "invitación",
+        "it": "invito",
+        "pt": "convite",
+        "pl": "zaproszenie",
+        "ru": "приглашение",
+        "zh": "邀请",
+        "ja": "招待"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "birthday party",
+      "part_of_speech": "noun",
+      "cefr": "A1",
+      "topic": "Daily Life",
+      "ipa": "/ˈbɝːθdeɪ ˌpɑːrti/",
+      "definition": "A party to celebrate someone's birthday.",
+      "examples": [
+        "Are you coming to my birthday party?"
+      ],
+      "translations": {
+        "uk": "день народження (свято)",
+        "de": "Geburtstagsfeier",
+        "fr": "fête d'anniversaire",
+        "es": "fiesta de cumpleaños",
+        "it": "festa di compleanno",
+        "pt": "festa de aniversário",
+        "pl": "przyjęcie urodzinowe",
+        "ru": "день рождения (праздник)",
+        "zh": "生日聚会",
+        "ja": "誕生日パーティー"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "balloon",
+      "part_of_speech": "noun",
+      "cefr": "A1",
+      "topic": "Daily Life",
+      "ipa": "/bəˈluːn/",
+      "definition": "A small colored rubber bag that you fill with air for parties.",
+      "examples": [
+        "We put balloons all over the room."
+      ],
+      "translations": {
+        "uk": "повітряна кулька",
+        "de": "Luftballon",
+        "fr": "ballon",
+        "es": "globo",
+        "it": "palloncino",
+        "pt": "balão",
+        "pl": "balon",
+        "ru": "воздушный шарик",
+        "zh": "气球",
+        "ja": "風船"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "decorate",
+      "part_of_speech": "verb",
+      "cefr": "A2",
+      "topic": "Daily Life",
+      "ipa": "/ˈdekəreɪt/",
+      "definition": "To make something look nicer by adding pretty things.",
+      "examples": [
+        "We decorated the tree together."
+      ],
+      "translations": {
+        "uk": "прикрашати",
+        "de": "schmücken",
+        "fr": "décorer",
+        "es": "decorar",
+        "it": "decorare",
+        "pt": "decorar",
+        "pl": "dekorować",
+        "ru": "украшать",
+        "zh": "装饰",
+        "ja": "飾る"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "gift",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Daily Life",
+      "ipa": "/ɡɪft/",
+      "definition": "Something you give to someone, for example on their birthday.",
+      "examples": [
+        "This book was a gift from my aunt."
+      ],
+      "translations": {
+        "uk": "подарунок",
+        "de": "Geschenk",
+        "fr": "cadeau",
+        "es": "regalo",
+        "it": "regalo",
+        "pt": "presente",
+        "pl": "prezent",
+        "ru": "подарок",
+        "zh": "礼物",
+        "ja": "贈り物"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    }
+  ]
+}

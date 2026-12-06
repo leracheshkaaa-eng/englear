@@ -1,0 +1,332 @@
+{
+  "package": "food-restaurant",
+  "kind": "words",
+  "description": "Ordering in a restaurant and describing food.",
+  "words": [
+    {
+      "word": "waitress",
+      "part_of_speech": "noun",
+      "cefr": "A1",
+      "topic": "Food",
+      "ipa": "/ˈweɪtrəs/",
+      "definition": "A woman who brings food and drinks to people in a restaurant.",
+      "examples": [
+        "The waitress brought us the menu."
+      ],
+      "translations": {
+        "uk": "офіціантка",
+        "de": "Kellnerin",
+        "fr": "serveuse",
+        "es": "camarera",
+        "it": "cameriera",
+        "pt": "garçonete",
+        "pl": "kelnerka",
+        "ru": "официантка",
+        "zh": "女服务员",
+        "ja": "ウェイトレス"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "takeout",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Food",
+      "ipa": "/ˈteɪkaʊt/",
+      "definition": "In the US, food you buy at a restaurant to eat at home.",
+      "examples": [
+        "Let's get takeout tonight — I'm too tired to cook."
+      ],
+      "translations": {
+        "uk": "їжа на винос",
+        "de": "Essen zum Mitnehmen",
+        "fr": "plats à emporter",
+        "es": "comida para llevar",
+        "it": "cibo da asporto",
+        "pt": "comida para viagem",
+        "pl": "jedzenie na wynos",
+        "ru": "еда навынос",
+        "zh": "外卖",
+        "ja": "テイクアウト"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "main course",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Food",
+      "ipa": "/ˌmeɪn ˈkɔːrs/",
+      "definition": "The biggest part of a meal.",
+      "examples": [
+        "For the main course I'll have the fish."
+      ],
+      "translations": {
+        "uk": "основна страва",
+        "de": "Hauptgericht",
+        "fr": "plat principal",
+        "es": "plato principal",
+        "it": "secondo piatto",
+        "pt": "prato principal",
+        "pl": "danie główne",
+        "ru": "основное блюдо",
+        "zh": "主菜",
+        "ja": "メインディッシュ"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "side dish",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Food",
+      "ipa": "/ˈsaɪd dɪʃ/",
+      "definition": "A small amount of food served with the main dish.",
+      "examples": [
+        "We had rice as a side dish."
+      ],
+      "translations": {
+        "uk": "гарнір",
+        "de": "Beilage",
+        "fr": "accompagnement",
+        "es": "guarnición",
+        "it": "contorno",
+        "pt": "acompanhamento",
+        "pl": "dodatek",
+        "ru": "гарнир",
+        "zh": "配菜",
+        "ja": "付け合わせ"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "tasty",
+      "part_of_speech": "adjective",
+      "cefr": "A2",
+      "topic": "Food",
+      "ipa": "/ˈteɪsti/",
+      "definition": "Having a good flavor.",
+      "examples": [
+        "That soup was really tasty."
+      ],
+      "translations": {
+        "uk": "смачний",
+        "de": "lecker",
+        "fr": "savoureux",
+        "es": "sabroso",
+        "it": "gustoso",
+        "pt": "saboroso",
+        "pl": "smaczny",
+        "ru": "вкусный",
+        "zh": "美味的",
+        "ja": "おいしい"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "salty",
+      "part_of_speech": "adjective",
+      "cefr": "A2",
+      "topic": "Food",
+      "ipa": "/ˈsɔːlti/",
+      "definition": "Containing a lot of salt.",
+      "examples": [
+        "These chips are too salty."
+      ],
+      "translations": {
+        "uk": "солоний",
+        "de": "salzig",
+        "fr": "salé",
+        "es": "salado",
+        "it": "salato",
+        "pt": "salgado",
+        "pl": "słony",
+        "ru": "солёный",
+        "zh": "咸的",
+        "ja": "しょっぱい"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "sour",
+      "part_of_speech": "adjective",
+      "cefr": "A2",
+      "topic": "Food",
+      "ipa": "/ˈsaʊɚ/",
+      "definition": "Having a sharp taste, like a lemon.",
+      "examples": [
+        "The lemonade is a bit sour."
+      ],
+      "translations": {
+        "uk": "кислий",
+        "de": "sauer",
+        "fr": "acide",
+        "es": "ácido",
+        "it": "aspro",
+        "pt": "azedo",
+        "pl": "kwaśny",
+        "ru": "кислый",
+        "zh": "酸的",
+        "ja": "すっぱい"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "bitter",
+      "part_of_speech": "adjective",
+      "cefr": "B1",
+      "topic": "Food",
+      "ipa": "/ˈbɪtɚ/",
+      "definition": "Having a strong, sharp taste that is not sweet, like black coffee.",
+      "examples": [
+        "Dark chocolate is a little bitter."
+      ],
+      "translations": {
+        "uk": "гіркий",
+        "de": "bitter",
+        "fr": "amer",
+        "es": "amargo",
+        "it": "amaro",
+        "pt": "amargo",
+        "pl": "gorzki",
+        "ru": "горький",
+        "zh": "苦的",
+        "ja": "苦い"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "frozen",
+      "part_of_speech": "adjective",
+      "cefr": "A2",
+      "topic": "Food",
+      "ipa": "/ˈfroʊzən/",
+      "definition": "Kept very cold so that it becomes hard, like ice.",
+      "examples": [
+        "We bought frozen pizza for dinner."
+      ],
+      "translations": {
+        "uk": "заморожений",
+        "de": "tiefgekühlt",
+        "fr": "surgelé",
+        "es": "congelado",
+        "it": "surgelato",
+        "pt": "congelado",
+        "pl": "mrożony",
+        "ru": "замороженный",
+        "zh": "冷冻的",
+        "ja": "冷凍の"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "boiled",
+      "part_of_speech": "adjective",
+      "cefr": "A2",
+      "topic": "Food",
+      "ipa": "/bɔɪld/",
+      "definition": "Cooked in very hot water.",
+      "examples": [
+        "I had a boiled egg for breakfast."
+      ],
+      "translations": {
+        "uk": "варений",
+        "de": "gekocht",
+        "fr": "bouilli",
+        "es": "hervido",
+        "it": "bollito",
+        "pt": "cozido",
+        "pl": "gotowany",
+        "ru": "варёный",
+        "zh": "煮的",
+        "ja": "ゆでた"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "fried",
+      "part_of_speech": "adjective",
+      "cefr": "A2",
+      "topic": "Food",
+      "ipa": "/fraɪd/",
+      "definition": "Cooked in hot oil.",
+      "examples": [
+        "He ordered fried chicken."
+      ],
+      "translations": {
+        "uk": "смажений",
+        "de": "gebraten",
+        "fr": "frit",
+        "es": "frito",
+        "it": "fritto",
+        "pt": "frito",
+        "pl": "smażony",
+        "ru": "жареный",
+        "zh": "油炸的",
+        "ja": "揚げた"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "grilled",
+      "part_of_speech": "adjective",
+      "cefr": "A2",
+      "topic": "Food",
+      "ipa": "/ɡrɪld/",
+      "definition": "Cooked over or under strong heat.",
+      "examples": [
+        "I'll have the grilled fish, please."
+      ],
+      "translations": {
+        "uk": "гриль",
+        "de": "gegrillt",
+        "fr": "grillé",
+        "es": "a la parrilla",
+        "it": "alla griglia",
+        "pt": "grelhado",
+        "pl": "grillowany",
+        "ru": "на гриле",
+        "zh": "烤的",
+        "ja": "グリルした"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "baked",
+      "part_of_speech": "adjective",
+      "cefr": "A2",
+      "topic": "Food",
+      "ipa": "/beɪkt/",
+      "definition": "Cooked in an oven.",
+      "examples": [
+        "Baked potatoes are my favorite."
+      ],
+      "translations": {
+        "uk": "запечений",
+        "de": "gebacken",
+        "fr": "cuit au four",
+        "es": "al horno",
+        "it": "al forno",
+        "pt": "assado",
+        "pl": "pieczony",
+        "ru": "запечённый",
+        "zh": "烤的",
+        "ja": "焼いた"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    }
+  ]
+}

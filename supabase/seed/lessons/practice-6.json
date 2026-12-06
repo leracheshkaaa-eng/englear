@@ -1,0 +1,366 @@
+{
+  "package": "practice-6",
+  "description": "Four more listening practices B1–C1: planning a party, a delivery rider's day, night owls and early birds, and a debate on homework.",
+  "lessons": [
+    {
+      "kind": "practice",
+      "skill": "listening",
+      "cefr": "B1",
+      "sequence": 40,
+      "topic": "Daily Life",
+      "title": "Dialogue: planning a surprise party",
+      "description": "Two friends plan a surprise birthday party for their friend Dan.",
+      "material": {
+        "type": "dialogue",
+        "segments": [
+          { "speaker": "Kate", "text": "So, Dan's birthday is on Saturday the fourteenth. Are we still doing the surprise party?" },
+          { "speaker": "Josh", "text": "Definitely. My parents said we can use their garden, as long as we clear everything up afterwards." },
+          { "speaker": "Kate", "text": "Perfect. How many people should we invite?" },
+          { "speaker": "Josh", "text": "I was thinking about twenty. If we invite the whole class, it'll be too many, and someone will definitely tell him." },
+          { "speaker": "Kate", "text": "Good point. I'll make a group chat for the invitations — but without Dan, obviously." },
+          { "speaker": "Josh", "text": "Ha, yes. What about food? Pizza is easiest." },
+          { "speaker": "Kate", "text": "Pizza's fine, but Dan's vegetarian now, remember? So let's get at least half without meat. And I'll bake the cake — chocolate, his favorite." },
+          { "speaker": "Josh", "text": "Great. I'll buy balloons and decorate the garden in the afternoon. How do we get him there without him guessing?" },
+          { "speaker": "Kate", "text": "Tell him you need help moving a sofa. He always says yes when someone needs help. Bring him at seven, and we'll all be hiding behind the fence." },
+          { "speaker": "Josh", "text": "That's evil. I love it. What if it rains, though?" },
+          { "speaker": "Kate", "text": "Then we move everything into your garage. It's not pretty, but it's dry." }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Before you listen: match the words with their meanings.",
+          "pairs": {
+            "surprise party": "a party that the guest of honor doesn't know about",
+            "invitation": "a request to come to an event",
+            "vegetarian": "a person who doesn't eat meat",
+            "decorate": "to make a place look nicer for an event"
+          }
+        },
+        {
+          "type": "fill",
+          "prompt": "Dan's birthday is on Saturday the ___.",
+          "answer": "fourteenth",
+          "accept": ["14th", "14"],
+          "explanation": "“Dan's birthday is on Saturday the fourteenth.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Why don't they want to invite the whole class?",
+          "options": [
+            "It would cost too much.",
+            "There would be too many people, and someone might tell Dan.",
+            "Dan doesn't like his classmates."
+          ],
+          "answer": "There would be too many people, and someone might tell Dan.",
+          "explanation": "“it'll be too many, and someone will definitely tell him”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "At least half of the pizzas will be without meat.",
+          "answer": "true",
+          "explanation": "“let's get at least half without meat”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Who is going to make the cake?",
+          "options": ["Kate", "Josh", "Josh's parents"],
+          "answer": "Kate",
+          "explanation": "“And I'll bake the cake”"
+        },
+        {
+          "type": "choice",
+          "prompt": "How will Josh get Dan to the party?",
+          "options": [
+            "He'll ask Dan to help him move a sofa.",
+            "He'll invite him to watch a film.",
+            "He'll tell him the truth."
+          ],
+          "answer": "He'll ask Dan to help him move a sofa.",
+          "explanation": "“Tell him you need help moving a sofa.”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Dan already knows about the party.",
+          "answer": "false",
+          "explanation": "They are planning a surprise and want to keep it secret from him."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Josh's garage is big enough for forty people.",
+          "answer": "not_given",
+          "explanation": "They only say the garage is dry, not how big it is."
+        }
+      ]
+    },
+    {
+      "kind": "practice",
+      "skill": "listening",
+      "cefr": "B2",
+      "sequence": 41,
+      "topic": "Work",
+      "title": "Interview: a day as a delivery rider",
+      "description": "A podcast host talks to Marco, who delivers food by bike in a big city.",
+      "material": {
+        "type": "interview",
+        "segments": [
+          { "speaker": "Host", "text": "Marco, you've been delivering food by bike for two years now. What does a normal day look like?" },
+          { "speaker": "Marco", "text": "It depends on the day, but usually I log in to the app around eleven, just before lunch. Lunch and dinner are the busy times — between them it can be really quiet, so I often go home for a couple of hours and then work again from six until about eleven at night." },
+          { "speaker": "Host", "text": "How many deliveries do you do?" },
+          { "speaker": "Marco", "text": "On a good day, twenty-five or thirty. On a rainy Friday evening, even more, because nobody wants to go out and cook. Rain is bad for me, but it's great for business." },
+          { "speaker": "Host", "text": "What's the hardest part of the job?" },
+          { "speaker": "Marco", "text": "Honestly, it's not the cycling. It's the uncertainty. You don't get a fixed salary — you're paid for each delivery, so if the app sends you only a few orders, you earn very little, and there's nothing you can do about it. Some weeks are fine; some weeks I barely cover my rent." },
+          { "speaker": "Host", "text": "And the best part?" },
+          { "speaker": "Marco", "text": "The freedom. Nobody tells me when to start. If I want to take a Tuesday off, I just don't log in. And I've got to know the city incredibly well — every shortcut, every one-way street. Oh, and customers who tip. That always makes my evening." },
+          { "speaker": "Host", "text": "Would you recommend it?" },
+          { "speaker": "Marco", "text": "As a job while you study, yes. As a career for life — I'm not so sure. I'm saving up to go back to college next year, actually. I want to study engineering." }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Before you listen: match the words with their meanings.",
+          "pairs": {
+            "uncertainty": "not knowing what will happen",
+            "fixed salary": "the same pay every month",
+            "shortcut": "a quicker way to get somewhere",
+            "tip": "extra money you give for good service"
+          }
+        },
+        {
+          "type": "fill",
+          "prompt": "Marco usually logs in to the app around ___.",
+          "answer": "eleven",
+          "accept": ["11"],
+          "explanation": "“I log in to the app around eleven, just before lunch”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Why is a rainy Friday evening good for business?",
+          "options": [
+            "There is less traffic.",
+            "People don't want to go out and cook.",
+            "Restaurants pay riders more."
+          ],
+          "answer": "People don't want to go out and cook.",
+          "explanation": "“because nobody wants to go out and cook”"
+        },
+        {
+          "type": "choice",
+          "prompt": "What does Marco find hardest about the job?",
+          "options": ["the cycling", "not knowing how much he will earn", "rude customers"],
+          "answer": "not knowing how much he will earn",
+          "explanation": "“It's the uncertainty. You don't get a fixed salary — you're paid for each delivery”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Marco is paid the same amount every week.",
+          "answer": "false",
+          "explanation": "“Some weeks are fine; some weeks I barely cover my rent.”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Marco can choose not to work on a Tuesday.",
+          "answer": "true",
+          "explanation": "“If I want to take a Tuesday off, I just don't log in.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "What is Marco's plan for next year?",
+          "options": [
+            "to open his own restaurant",
+            "to go back to college to study engineering",
+            "to buy an electric scooter"
+          ],
+          "answer": "to go back to college to study engineering",
+          "explanation": "“I'm saving up to go back to college next year … I want to study engineering.”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Marco has had an accident on his bike.",
+          "answer": "not_given",
+          "explanation": "He never mentions an accident."
+        }
+      ]
+    },
+    {
+      "kind": "practice",
+      "skill": "listening",
+      "cefr": "B2",
+      "sequence": 42,
+      "topic": "Health",
+      "title": "Podcast: are you a night owl or an early bird?",
+      "description": "A science podcast explains chronotypes — why some people feel best in the morning and others at night.",
+      "material": {
+        "type": "podcast",
+        "segments": [
+          { "speaker": "Host", "text": "Some people jump out of bed at six full of energy. Others can barely open their eyes before ten but feel brilliant at midnight. Today we're asking why. With me is sleep researcher Dr. Anna Kowalski." },
+          { "speaker": "Anna", "text": "Thanks for having me. What you're describing is called a chronotype — basically, the natural timing of your body clock. Early birds, or larks, feel sleepy and wake up early. Night owls are the opposite. Most people are actually somewhere in the middle." },
+          { "speaker": "Host", "text": "Is it just a habit, or is it something we're born with?" },
+          { "speaker": "Anna", "text": "It's partly genetic, so you can't simply decide to become a morning person. But it also changes with age. Small children are usually early birds. In the teenage years, the body clock shifts later — that's why teenagers find it so hard to get up for school. It's not laziness; it's biology. Then, from about the age of twenty, it slowly moves earlier again." },
+          { "speaker": "Host", "text": "So should schools start later?" },
+          { "speaker": "Anna", "text": "Many researchers think so. In places where schools moved the start time even forty-five minutes later, students slept more, were late less often and, in some studies, got better grades." },
+          { "speaker": "Host", "text": "Any advice for night owls who have to get up early?" },
+          { "speaker": "Anna", "text": "Get bright light as soon as you wake up — go outside if you can. Light is the strongest signal for your body clock. And in the evening, do the opposite: lower the lights and put your phone away an hour before bed. It won't turn an owl into a lark, but it can move your clock by an hour or so." }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Before you listen: match the words with their meanings.",
+          "pairs": {
+            "body clock": "the natural rhythm that tells your body when to sleep",
+            "genetic": "passed on from your parents",
+            "shift": "to move or change position",
+            "lark": "a person who wakes up early and feels good in the morning"
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "What is a chronotype?",
+          "options": [
+            "the natural timing of your body clock",
+            "a type of sleeping pill",
+            "the number of hours you sleep"
+          ],
+          "answer": "the natural timing of your body clock",
+          "explanation": "“the natural timing of your body clock”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "According to Dr. Kowalski, most people are either extreme larks or extreme owls.",
+          "answer": "false",
+          "explanation": "“Most people are actually somewhere in the middle.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Why do teenagers find it hard to get up for school?",
+          "options": [
+            "Their body clock shifts later.",
+            "They are lazy.",
+            "They drink too much coffee."
+          ],
+          "answer": "Their body clock shifts later.",
+          "explanation": "“In the teenage years, the body clock shifts later … It's not laziness; it's biology.”"
+        },
+        {
+          "type": "fill",
+          "prompt": "Some schools moved the start time ___ minutes later.",
+          "answer": "forty-five",
+          "accept": ["45", "forty five"],
+          "explanation": "“moved the start time even forty-five minutes later”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Students in those schools were late less often.",
+          "answer": "true",
+          "explanation": "“students slept more, were late less often”"
+        },
+        {
+          "type": "choice",
+          "prompt": "What is the strongest signal for the body clock?",
+          "options": ["food", "light", "exercise"],
+          "answer": "light",
+          "explanation": "“Light is the strongest signal for your body clock.”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Dr. Kowalski is a night owl herself.",
+          "answer": "not_given",
+          "explanation": "She never says what her own chronotype is."
+        }
+      ]
+    },
+    {
+      "kind": "practice",
+      "skill": "listening",
+      "cefr": "C1",
+      "sequence": 43,
+      "topic": "Education",
+      "title": "Debate: should homework be banned?",
+      "description": "A teacher and a parent disagree on a radio phone-in about whether homework helps children learn.",
+      "material": {
+        "type": "radio",
+        "segments": [
+          { "speaker": "Presenter", "text": "Our question today: should primary schools abolish homework altogether? With me are Helen Brooks, a parent of three, and Daniel Osei, who teaches maths at a secondary school. Helen, you'd like to see it gone." },
+          { "speaker": "Helen", "text": "I would, at least for younger children. My eight-year-old comes home exhausted after six hours of school, and then we spend another forty minutes fighting over a worksheet. As far as I can see, it doesn't teach her anything except to dread the evening. And the research on primary homework is, frankly, pretty weak — studies find little or no effect on how well young children do." },
+          { "speaker": "Daniel", "text": "I'd actually agree with part of that. For seven- and eight-year-olds, long worksheets are hard to justify. But I'd be wary of throwing it out entirely. By secondary school, the evidence is quite different: well-designed homework does seem to help, particularly in subjects like maths, where you simply need practice. And there's a habit to build. If students first meet independent study at fifteen, it comes as quite a shock." },
+          { "speaker": "Helen", "text": "But that assumes every child has a quiet room and a parent who can help. Mine do. Plenty don't. Homework can widen the gap between children from different homes." },
+          { "speaker": "Daniel", "text": "That's a fair point, and it's why many schools now run homework clubs after lessons, with a teacher in the room. I'd rather fix that problem than abolish the whole thing. What I'd ban is pointless homework — tasks set because the timetable says so, not because they serve any purpose." },
+          { "speaker": "Presenter", "text": "So perhaps less of a disagreement than it first appeared." },
+          { "speaker": "Helen", "text": "Perhaps. If it's short, purposeful and doesn't eat the whole evening, I could live with it — for the older ones." }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Before you listen: match the words with their meanings.",
+          "pairs": {
+            "abolish": "to officially end something",
+            "dread": "to feel very worried about something that will happen",
+            "wary": "careful because you think there may be a problem",
+            "widen the gap": "to make a difference between groups bigger"
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "What is Helen's main complaint about her daughter's homework?",
+          "options": [
+            "It is too easy.",
+            "It makes evenings stressful without teaching her much.",
+            "The teacher never checks it."
+          ],
+          "answer": "It makes evenings stressful without teaching her much.",
+          "explanation": "“it doesn't teach her anything except to dread the evening”"
+        },
+        {
+          "type": "fill",
+          "prompt": "Helen says they spend another ___ minutes fighting over a worksheet.",
+          "answer": "forty",
+          "accept": ["40"],
+          "explanation": "“we spend another forty minutes fighting over a worksheet”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Daniel completely disagrees with Helen about young children.",
+          "answer": "false",
+          "explanation": "“I'd actually agree with part of that. For seven- and eight-year-olds, long worksheets are hard to justify.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "According to Daniel, why is homework useful in secondary school?",
+          "options": [
+            "It gives practice and builds the habit of independent study.",
+            "It keeps teenagers away from their phones.",
+            "It is required by law."
+          ],
+          "answer": "It gives practice and builds the habit of independent study.",
+          "explanation": "“particularly in subjects like maths, where you simply need practice. And there's a habit to build.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "What problem with homework does Helen raise about other families?",
+          "options": [
+            "It can increase the difference between children from different homes.",
+            "Parents don't have time to check it.",
+            "It costs money to buy books."
+          ],
+          "answer": "It can increase the difference between children from different homes.",
+          "explanation": "“Homework can widen the gap between children from different homes.”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Daniel would ban homework that has no real purpose.",
+          "answer": "true",
+          "explanation": "“What I'd ban is pointless homework”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Daniel's school already has a homework club.",
+          "answer": "not_given",
+          "explanation": "He says many schools run homework clubs, but not whether his does."
+        }
+      ]
+    }
+  ]
+}

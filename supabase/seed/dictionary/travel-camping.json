@@ -1,0 +1,332 @@
+{
+  "package": "travel-camping",
+  "kind": "words",
+  "description": "Camping, the beach, sending postcards.",
+  "words": [
+    {
+      "word": "sleeping bag",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Travel",
+      "ipa": "/ˈsliːpɪŋ bæɡ/",
+      "definition": "A warm bag that you sleep in when you go camping.",
+      "examples": [
+        "Don't forget your sleeping bag."
+      ],
+      "translations": {
+        "uk": "спальний мішок",
+        "de": "Schlafsack",
+        "fr": "sac de couchage",
+        "es": "saco de dormir",
+        "it": "sacco a pelo",
+        "pt": "saco de dormir",
+        "pl": "śpiwór",
+        "ru": "спальный мешок",
+        "zh": "睡袋",
+        "ja": "寝袋"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "campfire",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Travel",
+      "ipa": "/ˈkæmpfaɪɚ/",
+      "definition": "A fire you make outside when you are camping.",
+      "examples": [
+        "We sang songs around the campfire."
+      ],
+      "translations": {
+        "uk": "багаття",
+        "de": "Lagerfeuer",
+        "fr": "feu de camp",
+        "es": "fogata",
+        "it": "falò",
+        "pt": "fogueira",
+        "pl": "ognisko",
+        "ru": "костёр",
+        "zh": "篝火",
+        "ja": "キャンプファイヤー"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "flashlight",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Travel",
+      "ipa": "/ˈflæʃlaɪt/",
+      "definition": "In the US, a small electric light that you carry in your hand.",
+      "examples": [
+        "Take a flashlight — it's dark in the woods."
+      ],
+      "translations": {
+        "uk": "ліхтарик",
+        "de": "Taschenlampe",
+        "fr": "lampe de poche",
+        "es": "linterna",
+        "it": "torcia",
+        "pt": "lanterna",
+        "pl": "latarka",
+        "ru": "фонарик",
+        "zh": "手电筒",
+        "ja": "懐中電灯"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "picnic",
+      "part_of_speech": "noun",
+      "cefr": "A1",
+      "topic": "Travel",
+      "ipa": "/ˈpɪknɪk/",
+      "definition": "A meal that you eat outside, for example in a park.",
+      "examples": [
+        "Let's have a picnic by the lake."
+      ],
+      "translations": {
+        "uk": "пікнік",
+        "de": "Picknick",
+        "fr": "pique-nique",
+        "es": "picnic",
+        "it": "picnic",
+        "pt": "piquenique",
+        "pl": "piknik",
+        "ru": "пикник",
+        "zh": "野餐",
+        "ja": "ピクニック"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "sunscreen",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Travel",
+      "ipa": "/ˈsʌnskriːn/",
+      "definition": "A cream that protects your skin from the sun.",
+      "examples": [
+        "Put on some sunscreen before you go to the beach."
+      ],
+      "translations": {
+        "uk": "сонцезахисний крем",
+        "de": "Sonnencreme",
+        "fr": "crème solaire",
+        "es": "protector solar",
+        "it": "crema solare",
+        "pt": "protetor solar",
+        "pl": "krem z filtrem",
+        "ru": "солнцезащитный крем",
+        "zh": "防晒霜",
+        "ja": "日焼け止め"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "beach towel",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Travel",
+      "ipa": "/ˈbiːtʃ ˌtaʊəl/",
+      "definition": "A large towel for lying on at the beach.",
+      "examples": [
+        "I forgot my beach towel at the hotel."
+      ],
+      "translations": {
+        "uk": "пляжний рушник",
+        "de": "Strandtuch",
+        "fr": "serviette de plage",
+        "es": "toalla de playa",
+        "it": "telo mare",
+        "pt": "toalha de praia",
+        "pl": "ręcznik plażowy",
+        "ru": "пляжное полотенце",
+        "zh": "沙滩巾",
+        "ja": "ビーチタオル"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "sandcastle",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Travel",
+      "ipa": "/ˈsændˌkæsəl/",
+      "definition": "A model of a castle that children make from sand on a beach.",
+      "examples": [
+        "The kids built a huge sandcastle."
+      ],
+      "translations": {
+        "uk": "замок з піску",
+        "de": "Sandburg",
+        "fr": "château de sable",
+        "es": "castillo de arena",
+        "it": "castello di sabbia",
+        "pt": "castelo de areia",
+        "pl": "zamek z piasku",
+        "ru": "замок из песка",
+        "zh": "沙堡",
+        "ja": "砂の城"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "guidebook",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Travel",
+      "ipa": "/ˈɡaɪdbʊk/",
+      "definition": "A book with information for tourists about a place.",
+      "examples": [
+        "The guidebook says the museum is free on Sundays."
+      ],
+      "translations": {
+        "uk": "путівник",
+        "de": "Reiseführer",
+        "fr": "guide touristique",
+        "es": "guía de viaje",
+        "it": "guida turistica",
+        "pt": "guia de viagem",
+        "pl": "przewodnik",
+        "ru": "путеводитель",
+        "zh": "旅游指南",
+        "ja": "ガイドブック"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "ticket office",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Travel",
+      "ipa": "/ˈtɪkɪt ˌɔːfɪs/",
+      "definition": "A place where you buy tickets.",
+      "examples": [
+        "The ticket office opens at eight."
+      ],
+      "translations": {
+        "uk": "каса",
+        "de": "Fahrkartenschalter",
+        "fr": "guichet",
+        "es": "taquilla",
+        "it": "biglietteria",
+        "pt": "bilheteria",
+        "pl": "kasa biletowa",
+        "ru": "билетная касса",
+        "zh": "售票处",
+        "ja": "切符売り場"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "postcard",
+      "part_of_speech": "noun",
+      "cefr": "A1",
+      "topic": "Travel",
+      "ipa": "/ˈpoʊstkɑːrd/",
+      "definition": "A card with a picture on one side that you send by mail.",
+      "examples": [
+        "I sent my friends a postcard from Rome."
+      ],
+      "translations": {
+        "uk": "листівка",
+        "de": "Postkarte",
+        "fr": "carte postale",
+        "es": "postal",
+        "it": "cartolina",
+        "pt": "cartão-postal",
+        "pl": "pocztówka",
+        "ru": "открытка",
+        "zh": "明信片",
+        "ja": "絵はがき"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "stamp",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Travel",
+      "ipa": "/stæmp/",
+      "definition": "A small piece of paper you stick on a letter to pay for sending it.",
+      "examples": [
+        "I need a stamp for this postcard."
+      ],
+      "translations": {
+        "uk": "марка",
+        "de": "Briefmarke",
+        "fr": "timbre",
+        "es": "sello",
+        "it": "francobollo",
+        "pt": "selo",
+        "pl": "znaczek",
+        "ru": "марка",
+        "zh": "邮票",
+        "ja": "切手"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "parcel",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Travel",
+      "ipa": "/ˈpɑːrsəl/",
+      "definition": "Something wrapped in paper or in a box and sent by mail.",
+      "examples": [
+        "A parcel arrived for you this morning."
+      ],
+      "translations": {
+        "uk": "посилка",
+        "de": "Paket",
+        "fr": "colis",
+        "es": "paquete",
+        "it": "pacco",
+        "pt": "encomenda",
+        "pl": "paczka",
+        "ru": "посылка",
+        "zh": "包裹",
+        "ja": "小包"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "starry",
+      "part_of_speech": "adjective",
+      "cefr": "B1",
+      "topic": "Travel",
+      "ipa": "/ˈstɑːri/",
+      "definition": "Full of stars.",
+      "examples": [
+        "We slept outside under a starry sky."
+      ],
+      "translations": {
+        "uk": "зоряний",
+        "de": "sternenklar",
+        "fr": "étoilé",
+        "es": "estrellado",
+        "it": "stellato",
+        "pt": "estrelado",
+        "pl": "gwiaździsty",
+        "ru": "звёздный",
+        "zh": "繁星点点的",
+        "ja": "星の多い"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    }
+  ]
+}

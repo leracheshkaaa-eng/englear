@@ -1,0 +1,432 @@
+{
+  "package": "home-things",
+  "kind": "words",
+  "description": "Things in the home: kitchen machines, bathroom, mail.",
+  "words": [
+    {
+      "word": "closet",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Home",
+      "ipa": "/ˈklɑːzɪt/",
+      "definition": "In the US, a small room or a cupboard where you keep clothes.",
+      "examples": [
+        "Hang your coat in the closet."
+      ],
+      "translations": {
+        "uk": "шафа",
+        "de": "Schrank",
+        "fr": "placard",
+        "es": "armario",
+        "it": "armadio",
+        "pt": "armário",
+        "pl": "szafa",
+        "ru": "шкаф",
+        "zh": "衣柜",
+        "ja": "クローゼット"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "faucet",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Home",
+      "ipa": "/ˈfɔːsɪt/",
+      "definition": "In the US, the thing you turn to get water from a pipe.",
+      "examples": [
+        "The faucet in the bathroom is dripping."
+      ],
+      "translations": {
+        "uk": "кран",
+        "de": "Wasserhahn",
+        "fr": "robinet",
+        "es": "grifo",
+        "it": "rubinetto",
+        "pt": "torneira",
+        "pl": "kran",
+        "ru": "кран",
+        "zh": "水龙头",
+        "ja": "蛇口"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "kettle",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Home",
+      "ipa": "/ˈketəl/",
+      "definition": "A container for boiling water, often electric.",
+      "examples": [
+        "Put the kettle on and make some tea."
+      ],
+      "translations": {
+        "uk": "чайник",
+        "de": "Wasserkocher",
+        "fr": "bouilloire",
+        "es": "hervidor",
+        "it": "bollitore",
+        "pt": "chaleira",
+        "pl": "czajnik",
+        "ru": "чайник",
+        "zh": "水壶",
+        "ja": "やかん"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "toaster",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Home",
+      "ipa": "/ˈtoʊstɚ/",
+      "definition": "An electric machine that makes bread brown and crispy.",
+      "examples": [
+        "The toast is still in the toaster."
+      ],
+      "translations": {
+        "uk": "тостер",
+        "de": "Toaster",
+        "fr": "grille-pain",
+        "es": "tostadora",
+        "it": "tostapane",
+        "pt": "torradeira",
+        "pl": "toster",
+        "ru": "тостер",
+        "zh": "烤面包机",
+        "ja": "トースター"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "freezer",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Home",
+      "ipa": "/ˈfriːzɚ/",
+      "definition": "A machine or part of a fridge that keeps food frozen.",
+      "examples": [
+        "There's ice cream in the freezer."
+      ],
+      "translations": {
+        "uk": "морозильник",
+        "de": "Gefrierschrank",
+        "fr": "congélateur",
+        "es": "congelador",
+        "it": "congelatore",
+        "pt": "freezer",
+        "pl": "zamrażarka",
+        "ru": "морозилка",
+        "zh": "冰柜",
+        "ja": "冷凍庫"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "dishwasher",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Home",
+      "ipa": "/ˈdɪʃˌwɑːʃɚ/",
+      "definition": "A machine that washes plates, cups and pans.",
+      "examples": [
+        "Put the plates in the dishwasher."
+      ],
+      "translations": {
+        "uk": "посудомийна машина",
+        "de": "Spülmaschine",
+        "fr": "lave-vaisselle",
+        "es": "lavavajillas",
+        "it": "lavastoviglie",
+        "pt": "lava-louças",
+        "pl": "zmywarka",
+        "ru": "посудомоечная машина",
+        "zh": "洗碗机",
+        "ja": "食器洗い機"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "air conditioning",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Home",
+      "ipa": "/ˈer kənˌdɪʃənɪŋ/",
+      "definition": "A system that keeps the air in a building cool.",
+      "examples": [
+        "Turn on the air conditioning — it's so hot."
+      ],
+      "translations": {
+        "uk": "кондиціонер",
+        "de": "Klimaanlage",
+        "fr": "climatisation",
+        "es": "aire acondicionado",
+        "it": "aria condizionata",
+        "pt": "ar-condicionado",
+        "pl": "klimatyzacja",
+        "ru": "кондиционер",
+        "zh": "空调",
+        "ja": "エアコン"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "electricity",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Home",
+      "ipa": "/ɪˌlekˈtrɪsəti/",
+      "definition": "Power that makes lights and machines work.",
+      "examples": [
+        "The electricity went off during the storm."
+      ],
+      "translations": {
+        "uk": "електрика",
+        "de": "Strom",
+        "fr": "électricité",
+        "es": "electricidad",
+        "it": "elettricità",
+        "pt": "eletricidade",
+        "pl": "prąd",
+        "ru": "электричество",
+        "zh": "电",
+        "ja": "電気"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "socket",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Home",
+      "ipa": "/ˈsɑːkɪt/",
+      "definition": "A place in a wall where you connect electrical things.",
+      "examples": [
+        "Is there a socket near the bed for my charger?"
+      ],
+      "translations": {
+        "uk": "розетка",
+        "de": "Steckdose",
+        "fr": "prise",
+        "es": "enchufe",
+        "it": "presa",
+        "pt": "tomada",
+        "pl": "gniazdko",
+        "ru": "розетка",
+        "zh": "插座",
+        "ja": "コンセント"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "remote control",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Home",
+      "ipa": "/rɪˌmoʊt kənˈtroʊl/",
+      "definition": "A small device you use to control a TV from a distance.",
+      "examples": [
+        "Where's the remote control?"
+      ],
+      "translations": {
+        "uk": "пульт",
+        "de": "Fernbedienung",
+        "fr": "télécommande",
+        "es": "mando a distancia",
+        "it": "telecomando",
+        "pt": "controle remoto",
+        "pl": "pilot",
+        "ru": "пульт",
+        "zh": "遥控器",
+        "ja": "リモコン"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "hairdryer",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Home",
+      "ipa": "/ˈherˌdraɪɚ/",
+      "definition": "An electric machine that blows hot air to dry your hair.",
+      "examples": [
+        "Can I borrow your hairdryer?"
+      ],
+      "translations": {
+        "uk": "фен",
+        "de": "Föhn",
+        "fr": "sèche-cheveux",
+        "es": "secador de pelo",
+        "it": "asciugacapelli",
+        "pt": "secador de cabelo",
+        "pl": "suszarka do włosów",
+        "ru": "фен",
+        "zh": "吹风机",
+        "ja": "ドライヤー"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "shampoo",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Home",
+      "ipa": "/ʃæmˈpuː/",
+      "definition": "A liquid soap for washing your hair.",
+      "examples": [
+        "We've run out of shampoo."
+      ],
+      "translations": {
+        "uk": "шампунь",
+        "de": "Shampoo",
+        "fr": "shampooing",
+        "es": "champú",
+        "it": "shampoo",
+        "pt": "xampu",
+        "pl": "szampon",
+        "ru": "шампунь",
+        "zh": "洗发水",
+        "ja": "シャンプー"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "toothpaste",
+      "part_of_speech": "noun",
+      "cefr": "A1",
+      "topic": "Home",
+      "ipa": "/ˈtuːθpeɪst/",
+      "definition": "A thick paste you put on a toothbrush to clean your teeth.",
+      "examples": [
+        "Don't forget to buy toothpaste."
+      ],
+      "translations": {
+        "uk": "зубна паста",
+        "de": "Zahnpasta",
+        "fr": "dentifrice",
+        "es": "pasta de dientes",
+        "it": "dentifricio",
+        "pt": "pasta de dente",
+        "pl": "pasta do zębów",
+        "ru": "зубная паста",
+        "zh": "牙膏",
+        "ja": "歯磨き粉"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "comb",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Home",
+      "ipa": "/koʊm/",
+      "definition": "A flat object with thin teeth that you use to tidy your hair.",
+      "examples": [
+        "He keeps a small comb in his pocket."
+      ],
+      "translations": {
+        "uk": "гребінець",
+        "de": "Kamm",
+        "fr": "peigne",
+        "es": "peine",
+        "it": "pettine",
+        "pt": "pente",
+        "pl": "grzebień",
+        "ru": "расчёска",
+        "zh": "梳子",
+        "ja": "くし"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "mailbox",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Home",
+      "ipa": "/ˈmeɪlbɑːks/",
+      "definition": "In the US, a box where letters are delivered to your home.",
+      "examples": [
+        "There's a letter in the mailbox for you."
+      ],
+      "translations": {
+        "uk": "поштова скринька",
+        "de": "Briefkasten",
+        "fr": "boîte aux lettres",
+        "es": "buzón",
+        "it": "cassetta delle lettere",
+        "pt": "caixa de correio",
+        "pl": "skrzynka pocztowa",
+        "ru": "почтовый ящик",
+        "zh": "信箱",
+        "ja": "郵便受け"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "zip code",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Home",
+      "ipa": "/ˈzɪp koʊd/",
+      "definition": "In the US, a group of numbers at the end of an address.",
+      "examples": [
+        "Write your zip code on the form."
+      ],
+      "translations": {
+        "uk": "поштовий індекс",
+        "de": "Postleitzahl",
+        "fr": "code postal",
+        "es": "código postal",
+        "it": "codice postale",
+        "pt": "CEP",
+        "pl": "kod pocztowy",
+        "ru": "почтовый индекс",
+        "zh": "邮政编码",
+        "ja": "郵便番号"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "unlock",
+      "part_of_speech": "verb",
+      "cefr": "A2",
+      "topic": "Home",
+      "ipa": "/ʌnˈlɑːk/",
+      "definition": "To open a lock with a key or a code.",
+      "examples": [
+        "I can't unlock the door."
+      ],
+      "translations": {
+        "uk": "відмикати",
+        "de": "aufschließen",
+        "fr": "déverrouiller",
+        "es": "abrir con llave",
+        "it": "aprire",
+        "pt": "destrancar",
+        "pl": "otworzyć",
+        "ru": "отпирать",
+        "zh": "开锁",
+        "ja": "鍵を開ける"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    }
+  ]
+}

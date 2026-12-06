@@ -1,0 +1,257 @@
+{
+  "package": "devices-phone",
+  "kind": "words",
+  "description": "Devices and phone calls.",
+  "words": [
+    {
+      "word": "headphones",
+      "part_of_speech": "noun",
+      "cefr": "A1",
+      "topic": "Technology",
+      "ipa": "/ˈhedfoʊnz/",
+      "definition": "Small speakers that you wear over or in your ears.",
+      "examples": [
+        "I listen to music on my headphones."
+      ],
+      "translations": {
+        "uk": "навушники",
+        "de": "Kopfhörer",
+        "fr": "écouteurs",
+        "es": "auriculares",
+        "it": "cuffie",
+        "pt": "fones de ouvido",
+        "pl": "słuchawki",
+        "ru": "наушники",
+        "zh": "耳机",
+        "ja": "ヘッドホン"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "charger",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Technology",
+      "ipa": "/ˈtʃɑːrdʒɚ/",
+      "definition": "A device that puts electricity into a phone or laptop battery.",
+      "examples": [
+        "Can I borrow your phone charger?"
+      ],
+      "translations": {
+        "uk": "зарядний пристрій",
+        "de": "Ladegerät",
+        "fr": "chargeur",
+        "es": "cargador",
+        "it": "caricabatterie",
+        "pt": "carregador",
+        "pl": "ładowarka",
+        "ru": "зарядка",
+        "zh": "充电器",
+        "ja": "充電器"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "printer",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Technology",
+      "ipa": "/ˈprɪntɚ/",
+      "definition": "A machine that puts text and pictures from a computer on paper.",
+      "examples": [
+        "The printer has no paper."
+      ],
+      "translations": {
+        "uk": "принтер",
+        "de": "Drucker",
+        "fr": "imprimante",
+        "es": "impresora",
+        "it": "stampante",
+        "pt": "impressora",
+        "pl": "drukarka",
+        "ru": "принтер",
+        "zh": "打印机",
+        "ja": "プリンター"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "tablet",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Technology",
+      "ipa": "/ˈtæblət/",
+      "definition": "A small flat computer with a touch screen.",
+      "examples": [
+        "My little sister watches cartoons on her tablet."
+      ],
+      "translations": {
+        "uk": "планшет",
+        "de": "Tablet",
+        "fr": "tablette",
+        "es": "tableta",
+        "it": "tablet",
+        "pt": "tablet",
+        "pl": "tablet",
+        "ru": "планшет",
+        "zh": "平板电脑",
+        "ja": "タブレット"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "selfie",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Technology",
+      "ipa": "/ˈselfi/",
+      "definition": "A photo you take of yourself, usually with a phone.",
+      "examples": [
+        "Let's take a selfie in front of the tower."
+      ],
+      "translations": {
+        "uk": "селфі",
+        "de": "Selfie",
+        "fr": "selfie",
+        "es": "selfi",
+        "it": "selfie",
+        "pt": "selfie",
+        "pl": "selfie",
+        "ru": "селфи",
+        "zh": "自拍",
+        "ja": "自撮り"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "video call",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Technology",
+      "ipa": "/ˈvɪdioʊ kɔːl/",
+      "definition": "A phone call in which you can see the other person.",
+      "examples": [
+        "I have a video call with my grandma every Sunday."
+      ],
+      "translations": {
+        "uk": "відеодзвінок",
+        "de": "Videoanruf",
+        "fr": "appel vidéo",
+        "es": "videollamada",
+        "it": "videochiamata",
+        "pt": "chamada de vídeo",
+        "pl": "rozmowa wideo",
+        "ru": "видеозвонок",
+        "zh": "视频通话",
+        "ja": "ビデオ通話"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "voicemail",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Technology",
+      "ipa": "/ˈvɔɪsmeɪl/",
+      "definition": "A message you leave on someone's phone when they do not answer.",
+      "examples": [
+        "I left you a voicemail — call me back."
+      ],
+      "translations": {
+        "uk": "голосове повідомлення",
+        "de": "Mailbox-Nachricht",
+        "fr": "messagerie vocale",
+        "es": "buzón de voz",
+        "it": "segreteria telefonica",
+        "pt": "correio de voz",
+        "pl": "poczta głosowa",
+        "ru": "голосовая почта",
+        "zh": "语音信箱",
+        "ja": "留守番電話"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "ringtone",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Technology",
+      "ipa": "/ˈrɪŋtoʊn/",
+      "definition": "The sound your phone makes when someone calls.",
+      "examples": [
+        "I love your new ringtone."
+      ],
+      "translations": {
+        "uk": "рингтон",
+        "de": "Klingelton",
+        "fr": "sonnerie",
+        "es": "tono de llamada",
+        "it": "suoneria",
+        "pt": "toque",
+        "pl": "dzwonek",
+        "ru": "рингтон",
+        "zh": "铃声",
+        "ja": "着信音"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "call back",
+      "part_of_speech": "phrasal verb",
+      "cefr": "A2",
+      "topic": "Technology",
+      "ipa": "/ˌkɔːl ˈbæk/",
+      "definition": "To phone someone again or phone someone who called you.",
+      "examples": [
+        "I'm busy now — can I call you back later?"
+      ],
+      "translations": {
+        "uk": "передзвонити",
+        "de": "zurückrufen",
+        "fr": "rappeler",
+        "es": "devolver la llamada",
+        "it": "richiamare",
+        "pt": "ligar de volta",
+        "pl": "oddzwonić",
+        "ru": "перезвонить",
+        "zh": "回电话",
+        "ja": "折り返し電話する"
+      },
+      "word_type": "phrasal_verb",
+      "ielts_category": null
+    },
+    {
+      "word": "hang up",
+      "part_of_speech": "phrasal verb",
+      "cefr": "A2",
+      "topic": "Technology",
+      "ipa": "/ˌhæŋ ˈʌp/",
+      "definition": "To end a phone call.",
+      "examples": [
+        "She said goodbye and hung up."
+      ],
+      "translations": {
+        "uk": "покласти слухавку",
+        "de": "auflegen",
+        "fr": "raccrocher",
+        "es": "colgar",
+        "it": "riattaccare",
+        "pt": "desligar",
+        "pl": "rozłączyć się",
+        "ru": "повесить трубку",
+        "zh": "挂电话",
+        "ja": "電話を切る"
+      },
+      "word_type": "phrasal_verb",
+      "ielts_category": null
+    }
+  ]
+}

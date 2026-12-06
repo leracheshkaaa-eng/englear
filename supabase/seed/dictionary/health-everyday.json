@@ -1,0 +1,107 @@
+{
+  "package": "health-everyday",
+  "kind": "words",
+  "description": "Everyday health words.",
+  "words": [
+    {
+      "word": "stomachache",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Health",
+      "ipa": "/ˈstʌməkeɪk/",
+      "definition": "A pain in your stomach.",
+      "examples": [
+        "I ate too much and now I have a stomachache."
+      ],
+      "translations": {
+        "uk": "біль у животі",
+        "de": "Bauchschmerzen",
+        "fr": "mal de ventre",
+        "es": "dolor de estómago",
+        "it": "mal di pancia",
+        "pt": "dor de barriga",
+        "pl": "ból brzucha",
+        "ru": "боль в животе",
+        "zh": "胃疼",
+        "ja": "腹痛"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "runny nose",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Health",
+      "ipa": "/ˌrʌni ˈnoʊz/",
+      "definition": "A nose that has liquid coming out of it, usually because of a cold.",
+      "examples": [
+        "I have a cough and a runny nose."
+      ],
+      "translations": {
+        "uk": "нежить",
+        "de": "laufende Nase",
+        "fr": "nez qui coule",
+        "es": "moqueo",
+        "it": "naso che cola",
+        "pt": "nariz escorrendo",
+        "pl": "katar",
+        "ru": "насморк",
+        "zh": "流鼻涕",
+        "ja": "鼻水"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "unhealthy",
+      "part_of_speech": "adjective",
+      "cefr": "A2",
+      "topic": "Health",
+      "ipa": "/ʌnˈhelθi/",
+      "definition": "Bad for your health, or not well.",
+      "examples": [
+        "Fast food every day is unhealthy."
+      ],
+      "translations": {
+        "uk": "шкідливий для здоров'я",
+        "de": "ungesund",
+        "fr": "malsain",
+        "es": "poco saludable",
+        "it": "malsano",
+        "pt": "pouco saudável",
+        "pl": "niezdrowy",
+        "ru": "вредный для здоровья",
+        "zh": "不健康的",
+        "ja": "不健康な"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "vegan",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Health",
+      "ipa": "/ˈviːɡən/",
+      "definition": "A person who does not eat or use anything that comes from animals.",
+      "examples": [
+        "My sister is a vegan, so she doesn't eat cheese or eggs."
+      ],
+      "translations": {
+        "uk": "веган",
+        "de": "Veganer",
+        "fr": "végan",
+        "es": "vegano",
+        "it": "vegano",
+        "pt": "vegano",
+        "pl": "weganin",
+        "ru": "веган",
+        "zh": "纯素食者",
+        "ja": "ヴィーガン"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    }
+  ]
+}
