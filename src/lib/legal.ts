@@ -5,11 +5,11 @@
    ============================================================ */
 export const LEGAL = {
   product: 'EngLean',
-  seller: '[Seller full legal name]',
-  country: '[Country]',
-  address: '[City, Country]',
+  seller: 'Valeriia Balakirieva',
+  country: 'Ukraine',
+  address: 'Kharkiv, Ukraine',
   email: 'hello@englean.app',
-  updated: '[date]',
+  updated: '7 December 2026',
   /** Age from which a person may use the Service without a parent's consent. */
   consentAge: 16,
   /** Merchant of Record that processes payments. */
