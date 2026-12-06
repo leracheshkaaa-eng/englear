@@ -4,9 +4,13 @@ import App from './App'
 import './index.css'
 import './lib/theme'
 import { initI18n } from './i18n'
+import { inject } from '@vercel/analytics'
 
 // Whiteboard fonts are served by this site (see excalidrawFonts in vite.config.ts), not by a public CDN.
 ;(window as unknown as { EXCALIDRAW_ASSET_PATH: string }).EXCALIDRAW_ASSET_PATH = '/excalidraw/'
+
+// Visit counts and referrers in the Vercel dashboard (no cookies). Does nothing in local dev.
+inject()
 
 // After a new deploy an open tab may ask for code files that no longer exist: reload once to get the new ones.
 window.addEventListener('vite:preloadError', (e) => {
