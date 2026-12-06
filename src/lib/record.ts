@@ -4,7 +4,7 @@
 
 const RATE = 16000
 const MAX_SECONDS = 30
-const SILENCE_MS = 1300 // stop this long after the learner stops talking
+const SILENCE_MS = 2500 // stop this long after the learner stops talking (beginners pause mid-sentence)
 const WAIT_MS = 10000 // stop if nothing was said at all
 
 export const canRecord = () =>

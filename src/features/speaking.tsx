@@ -63,22 +63,54 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
   const [feedback, setFeedback] = useState<SpeakingFeedback | null | undefined>(undefined)
   const stopRef = useRef<(() => void) | null>(null)
   const linesRef = useRef<Line[]>([])
+  const micId = useRef(0) // each recording's id; a closed one's late callbacks are ignored
+  /** Close the microphone without sending what it heard (finish, replay, leaving). */
+  const dropMic = () => {
+    if (!stopRef.current) return
+    micId.current++
+    stopRef.current()
+    stopRef.current = null
+    setLevel(0)
+    setHeard('')
+    setPhase((p) => (p === 'listening' ? 'idle' : p))
+  }
   const bottom = useRef<HTMLDivElement>(null)
 
   // braces matter: newer browsers return a promise from scrollIntoView, and React must not get it back
   useEffect(() => {
     bottom.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' })
   }, [lines, phase])
-  useEffect(() => () => (stopRef.current?.(), stopSpeaking()), [])
+  useEffect(() => () => (dropMic(), cutSpeech()), [])
   useEffect(() => {
     linesRef.current = lines // the recorder's callback runs later and needs the latest lines
   }, [lines])
 
   const [mood, setMood] = useState<SpeakingMood>('neutral')
-  const say = (text: string, m?: SpeakingMood) => {
+  // After Lean finishes a line the microphone opens by itself, so the learner just answers.
+  // sayId tells a line that played to the end from one cut short (the mic tap, finish, leaving).
+  const sayId = useRef(0)
+  const autoListen = useRef<() => void>(() => {})
+  autoListen.current = () => {
+    if (session && !typing && !busy && left > 0 && feedback === undefined && serverStt && canRecord()) startListening()
+  }
+  const cutSpeech = () => {
+    sayId.current++
+    stopSpeaking()
+  }
+  const say = (text: string, m?: SpeakingMood, thenListen = true) => {
+    dropMic()
     if (m) setMood(m)
     setPhase('speaking')
-    speak(text, () => setPhase((p) => (p === 'speaking' ? 'idle' : p)), 1, LEAN_VOICE)
+    const id = ++sayId.current
+    speak(
+      text,
+      () => {
+        setPhase((p) => (p === 'speaking' ? 'idle' : p))
+        if (thenListen && id === sayId.current) setTimeout(() => autoListen.current(), 250)
+      },
+      1,
+      LEAN_VOICE,
+    )
   }
 
   async function start() {
@@ -128,7 +160,13 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
       stopRef.current?.()
       return
     }
-    stopSpeaking()
+    startListening()
+  }
+
+  function startListening() {
+    if (stopRef.current) return // already listening
+    cutSpeech()
+    const mic = ++micId.current
     setErr('')
     setHeard('')
     setPhase('listening')
@@ -137,6 +175,7 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
       stopRef.current = record({
         onLevel: setLevel,
         onEnd: async (wav) => {
+          if (mic !== micId.current) return
           stopRef.current = null
           setLevel(0)
           if (!wav) {
@@ -158,6 +197,7 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
           }
         },
         onError: (code) => {
+          if (mic !== micId.current) return
           stopRef.current = null
           setPhase('idle')
           setErr(code === 'not-allowed' ? 'mic_denied' : 'mic_failed')
@@ -168,6 +208,7 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
     stopRef.current = listen({
       onText: setHeard,
       onEnd: (text) => {
+        if (mic !== micId.current) return
         stopRef.current = null
         if (text) send(text)
         else {
@@ -176,7 +217,7 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
         }
       },
       onError: (code) => {
-        if (code === 'no-speech' || code === 'aborted') return
+        if (mic !== micId.current || code === 'no-speech' || code === 'aborted') return
         setPhase('idle')
         setErr(code === 'not-allowed' || code === 'service-not-allowed' ? 'mic_denied' : 'mic_failed')
         if (code === 'not-supported') setTyping(true)
@@ -186,8 +227,8 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
 
   async function finish() {
     if (!session) return
-    stopRef.current?.()
-    stopSpeaking()
+    dropMic()
+    cutSpeech()
     setBusy(true)
     try {
       const res = await api.aiSpeakingEnd(session)
@@ -200,6 +241,8 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
   }
 
   const reset = () => {
+    dropMic()
+    cutSpeech()
     setSession(null)
     setLines([])
     setFeedback(undefined)
@@ -267,7 +310,7 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
             t(`ai.speaking.phase.${phase}`)
           )}
         </p>
-        {current && phase !== 'listening' && phase !== 'thinking' &&
+        {current && phase !== 'thinking' && (phase !== 'listening' || hideText) &&
           (hideText ? (
             <button
               onClick={() => say(current.text, current.mood)}
@@ -302,7 +345,7 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
                   <span>{l.text}</span>
                 )}
                 {l.role === 'lean' && (
-                  <button onClick={() => say(l.text, l.mood)} title={t('ai.speaking.replay')} className="shrink-0 text-plum opacity-60 hover:opacity-100">
+                  <button onClick={() => say(l.text, l.mood, false)} title={t('ai.speaking.replay')} className="shrink-0 text-plum opacity-60 hover:opacity-100">
                     <I.IconSound />
                   </button>
                 )}
