@@ -177,19 +177,24 @@ export function Terms() {
 
       <h3>5. Subscriptions</h3>
       <ul>
-        <li>Subscriptions renew automatically each month or year and are billed in advance until you cancel.</li>
-        <li>You can cancel at any time; access continues until the end of the paid period.</li>
-        <li>We will give at least 30 days’ notice of a price change; the new price applies from the next billing period.</li>
+        <li>
+          Monthly plans are Telegram Star subscriptions: Telegram charges the price in Stars every 30 days until you cancel. You can
+          cancel at any time in Telegram (Settings → My Stars → your EngLean subscription); access continues until the end of the paid
+          period.
+        </li>
+        <li>Yearly plans are a single payment for 12 months and do not renew automatically.</li>
+        <li>We will give at least 30 days’ notice of a price change; the new price applies from the next payment.</li>
       </ul>
 
       <h3>6. Payments</h3>
       <p>
-        Our order process is conducted by our online reseller {LEGAL.processor}. Paddle.com is the Merchant of Record for all our orders.
-        Paddle provides all customer service inquiries and handles returns. Their{' '}
+        Payments are made in Telegram Stars, the digital currency of Telegram, through the official EngLean bot in Telegram. You buy
+        Stars from Telegram (for example through the App Store or Google Play), and Telegram’s{' '}
         <a className="text-plum underline" href={LEGAL.processorUrl} target="_blank" rel="noreferrer">
-          buyer terms
+          Terms of Service for Stars
         </a>{' '}
-        also apply. Prices are shown in EUR; taxes are added at checkout where they apply.
+        apply to those purchases. Prices in euros on the site are shown for reference; the amount in Stars is what you pay. We never
+        see your card or bank details. Coins or the plan are added to your account right after the payment is confirmed.
       </p>
 
       <h3>7. Refunds</h3>
@@ -239,28 +244,24 @@ export function Refund() {
   return (
     <Doc title="Refund Policy">
       <p>
-        Payments are processed by {LEGAL.processor}, our Merchant of Record. Refunds go back to the original payment method.
+        Payments are made in Telegram Stars through the EngLean bot. Refunds are made in Stars, returned to the Telegram account that
+        paid; Telegram does not convert them back to money.
       </p>
 
-      <h3>14-day money-back guarantee</h3>
+      <h3>14-day guarantee</h3>
       <p>
         If you are not satisfied, you can request a full refund within <b>14 days</b> of any purchase — a coin pack or a subscription
-        payment — without giving a reason.
+        payment — without giving a reason. Coins from the pack must not have been spent; if some were, we refund the unspent part.
       </p>
 
       <h3>How to request a refund</h3>
       <ul>
         <li>
-          Write to <Mail /> with the email of your account and the order number, or
+          Write to <Mail /> with the email of your EngLean account and the date of the payment, or
         </li>
-        <li>
-          contact Paddle directly at{' '}
-          <a className="text-plum underline" href="https://paddle.net" target="_blank" rel="noreferrer">
-            paddle.net
-          </a>{' '}
-          using the details from your receipt.
-        </li>
+        <li>send the /paysupport command to the EngLean bot in Telegram.</li>
       </ul>
+      <p>We answer within 2 working days and return the Stars through Telegram.</p>
 
       <h3>What happens after a refund</h3>
       <ul>
@@ -271,8 +272,8 @@ export function Refund() {
 
       <h3>Cancelling a subscription</h3>
       <p>
-        You can cancel at any time from your account or from the link in your receipt. No further payments are taken, and you keep
-        access until the end of the paid period.
+        You can cancel a monthly plan at any time in Telegram: Settings → My Stars → your EngLean subscription. No further payments
+        are taken, and you keep access until the end of the paid period.
       </p>
 
       <h3>Your rights</h3>
@@ -306,7 +307,8 @@ export function Privacy() {
           <b>Teacher–student links and assignments</b>, so teachers can assign work and see their students’ progress. Basis: contract.
         </li>
         <li>
-          <b>Purchases:</b> product, amount, date, status — never card details. Basis: contract and legal obligation.
+          <b>Purchases:</b> product, amount in Stars, date, status, your Telegram user ID and the payment ID from Telegram — never card
+          details. Basis: contract and legal obligation.
         </li>
         <li>
           <b>AI inputs:</b> messages, texts or recordings you submit to AI features, to generate feedback. Basis: contract.
@@ -328,7 +330,7 @@ export function Privacy() {
       <ul>
         <li>Supabase — database and authentication; data is stored in the United States.</li>
         <li>Vercel — website hosting.</li>
-        <li>{LEGAL.processor} — payments, as Merchant of Record, under its own privacy policy.</li>
+        <li>Telegram — payments in Stars through the EngLean bot, under Telegram’s own privacy policy.</li>
         <li>Anthropic — AI features, when you use them.</li>
         <li>Google Cloud Text-to-Speech — pronunciation audio (only lesson and word text is sent).</li>
       </ul>

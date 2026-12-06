@@ -770,8 +770,8 @@
       "AI speaking practice — 50 coins (coming soon)",
       "Avatars, frames and streak freezes in the shop"
     ],
-    "vat": "Prices are in EUR; VAT or sales tax is added at checkout where it applies.",
-    "processor": "Payments are processed by {{name}}, our Merchant of Record."
+    "vat": "Prices in euros are shown for reference; you pay the amount in Stars.",
+    "processor": "Payments are made in {{name}} through the EngLean bot in Telegram."
   },
   "legal": {
     "englishOnly": "This document is available in English. The English version is binding."
@@ -1392,6 +1392,42 @@
       "planned": "Planned",
       "done": "Done",
       "declined": "Declined"
+    }
+  },
+  "placement": {
+    "title": "Level test",
+    "intro": "Answer a few questions and I’ll tell you where to start. It’s optional — you can always pick a level yourself.",
+    "time": "About 5 minutes, up to 30 questions.",
+    "adaptive": "The questions get harder as you go; the test stops when they become too hard.",
+    "noHelp": "Don’t look anything up — an honest result helps you more.",
+    "start": "Start the test",
+    "question": "Question {{n}}",
+    "quit": "Stop",
+    "dontKnow": "I don’t know",
+    "yourLevel": "Your level",
+    "saved": "Saved: {{level}}",
+    "save": "Set my level to {{level}}",
+    "signUp": "Sign up and save my level",
+    "toLessons": "Go to lessons",
+    "again": "Take it again",
+    "currentLevel": "Your current level in settings: {{level}}",
+    "guestHint": "Your result will be saved to your account when you sign up.",
+    "cta": "Not sure about your level? Take a 5-minute test",
+    "names": {
+      "A1": "Beginner",
+      "A2": "Elementary",
+      "B1": "Intermediate",
+      "B2": "Upper intermediate",
+      "C1": "Advanced",
+      "C2": "Proficient"
+    },
+    "about": {
+      "A1": "You know the basics: simple sentences about yourself, your family and everyday things. Start with A1 lessons to build a strong base.",
+      "A2": "You can talk about your day, the past and your plans in simple English. A2 lessons will make it more confident.",
+      "B1": "You can handle most everyday situations and talk about experiences. B1 lessons will help you sound more natural.",
+      "B2": "You can discuss many topics and follow real conversations. B2 lessons focus on accuracy and richer language.",
+      "C1": "You use English flexibly for work and study. C1 lessons polish style, nuance and complex structures.",
+      "C2": "Your English is close to a native speaker’s. C2 materials will keep it sharp."
     }
   }
 }

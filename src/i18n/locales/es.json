@@ -770,8 +770,8 @@
       "Práctica oral con IA — 50 monedas (pronto)",
       "Avatares, marcos y protectores de racha en la tienda"
     ],
-    "vat": "Precios en EUR; el IVA o impuesto sobre ventas se añade al pagar cuando corresponda.",
-    "processor": "Los pagos los procesa {{name}}, nuestro revendedor oficial (Merchant of Record)."
+    "vat": "Los precios en euros son orientativos; pagas el importe en Stars.",
+    "processor": "El pago se hace con {{name}} a través del bot de EngLean en Telegram."
   },
   "legal": {
     "englishOnly": "Este documento está disponible en inglés. La versión en inglés es la vinculante."
@@ -1392,6 +1392,42 @@
       "planned": "Planeado",
       "done": "Hecho",
       "declined": "Rechazado"
+    }
+  },
+  "placement": {
+    "title": "Prueba de nivel",
+    "intro": "Responde unas preguntas y te diré por dónde empezar. Es opcional: siempre puedes elegir tu nivel tú mismo.",
+    "time": "Unos 5 minutos, hasta 30 preguntas.",
+    "adaptive": "Las preguntas se vuelven más difíciles; la prueba termina cuando lo son demasiado.",
+    "noHelp": "No busques nada: un resultado honesto te ayuda más.",
+    "start": "Empezar la prueba",
+    "question": "Pregunta {{n}}",
+    "quit": "Salir",
+    "dontKnow": "No lo sé",
+    "yourLevel": "Tu nivel",
+    "saved": "Guardado: {{level}}",
+    "save": "Poner mi nivel en {{level}}",
+    "signUp": "Registrarme y guardar mi nivel",
+    "toLessons": "Ir a las lecciones",
+    "again": "Repetir",
+    "currentLevel": "Tu nivel actual en ajustes: {{level}}",
+    "guestHint": "Tu resultado se guardará en tu cuenta cuando te registres.",
+    "cta": "¿No sabes tu nivel? Haz la prueba de 5 minutos",
+    "names": {
+      "A1": "Principiante",
+      "A2": "Elemental",
+      "B1": "Intermedio",
+      "B2": "Intermedio alto",
+      "C1": "Avanzado",
+      "C2": "Dominio"
+    },
+    "about": {
+      "A1": "Conoces lo básico: frases sencillas sobre ti, tu familia y la vida diaria. Empieza con las lecciones A1 para tener una base sólida.",
+      "A2": "Puedes hablar de tu día, del pasado y de tus planes en inglés sencillo. Las lecciones A2 te darán más seguridad.",
+      "B1": "Te manejas en la mayoría de situaciones cotidianas y puedes contar experiencias. Las lecciones B1 te ayudarán a sonar más natural.",
+      "B2": "Puedes hablar de muchos temas y seguir conversaciones reales. Las lecciones B2 trabajan la precisión y un lenguaje más rico.",
+      "C1": "Usas el inglés con soltura en el trabajo y los estudios. Las lecciones C1 pulen el estilo, los matices y las estructuras complejas.",
+      "C2": "Tu inglés está cerca del de un nativo. Los materiales C2 lo mantendrán en forma."
     }
   }
 }

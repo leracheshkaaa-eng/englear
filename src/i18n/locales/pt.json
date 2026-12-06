@@ -770,8 +770,8 @@
       "Prática de fala com IA — 50 moedas (em breve)",
       "Avatares, molduras e proteções de sequência na loja"
     ],
-    "vat": "Preços em EUR; IVA ou imposto sobre vendas é adicionado no pagamento quando aplicável.",
-    "processor": "Os pagamentos são processados pela {{name}}, nossa revendedora oficial (Merchant of Record)."
+    "vat": "Os preços em euros são apenas uma referência; você paga o valor em Stars.",
+    "processor": "O pagamento é feito em {{name}} pelo bot do EngLean no Telegram."
   },
   "legal": {
     "englishOnly": "Este documento está disponível em inglês. A versão em inglês é a vinculante."
@@ -1392,6 +1392,42 @@
       "planned": "Planejado",
       "done": "Feito",
       "declined": "Recusado"
+    }
+  },
+  "placement": {
+    "title": "Teste de nível",
+    "intro": "Responda a algumas perguntas e eu digo por onde começar. É opcional — você sempre pode escolher o nível sozinho.",
+    "time": "Cerca de 5 minutos, até 30 perguntas.",
+    "adaptive": "As perguntas ficam mais difíceis; o teste para quando ficam difíceis demais.",
+    "noHelp": "Não pesquise nada — um resultado honesto ajuda mais.",
+    "start": "Começar o teste",
+    "question": "Pergunta {{n}}",
+    "quit": "Sair",
+    "dontKnow": "Não sei",
+    "yourLevel": "Seu nível",
+    "saved": "Salvo: {{level}}",
+    "save": "Definir meu nível como {{level}}",
+    "signUp": "Cadastrar e salvar meu nível",
+    "toLessons": "Ir para as aulas",
+    "again": "Fazer de novo",
+    "currentLevel": "Seu nível atual nas configurações: {{level}}",
+    "guestHint": "Seu resultado será salvo na sua conta quando você se cadastrar.",
+    "cta": "Não sabe seu nível? Faça o teste de 5 minutos",
+    "names": {
+      "A1": "Iniciante",
+      "A2": "Básico",
+      "B1": "Intermediário",
+      "B2": "Intermediário superior",
+      "C1": "Avançado",
+      "C2": "Proficiente"
+    },
+    "about": {
+      "A1": "Você conhece o básico: frases simples sobre você, sua família e o dia a dia. Comece pelas aulas A1 para ter uma base sólida.",
+      "A2": "Você consegue falar do seu dia, do passado e dos seus planos em inglês simples. As aulas A2 vão te dar mais confiança.",
+      "B1": "Você se vira na maioria das situações do dia a dia e consegue contar experiências. As aulas B1 ajudam a soar mais natural.",
+      "B2": "Você consegue discutir muitos temas e acompanhar conversas reais. As aulas B2 focam em precisão e vocabulário mais rico.",
+      "C1": "Você usa o inglês com flexibilidade no trabalho e nos estudos. As aulas C1 refinam estilo, nuances e estruturas complexas.",
+      "C2": "Seu inglês está perto do de um nativo. Os materiais C2 vão mantê-lo afiado."
     }
   }
 }

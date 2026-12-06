@@ -1,6 +1,6 @@
 /* ============================================================
    Seller details shown on the legal pages, the pricing page and the footer.
-   One place to edit: Paddle checks that these match the seller account.
+   One place to edit.
    Values in [brackets] are placeholders and are highlighted on the pages.
    ============================================================ */
 export const LEGAL = {
@@ -12,9 +12,9 @@ export const LEGAL = {
   updated: '7 December 2026',
   /** Age from which a person may use the Service without a parent's consent. */
   consentAge: 16,
-  /** Merchant of Record that processes payments. */
-  processor: 'Paddle.com',
-  processorUrl: 'https://www.paddle.com/legal/checkout-buyer-terms',
+  /** Payments: Telegram Stars through the EngLean bot. */
+  processor: 'Telegram Stars',
+  processorUrl: 'https://telegram.org/tos/stars',
 }
 
 export const isPlaceholder = (v: string) => v.startsWith('[')

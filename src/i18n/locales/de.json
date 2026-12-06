@@ -770,8 +770,8 @@
       "KI-Sprechübung — 50 Münzen (bald)",
       "Avatare, Rahmen und Serien-Schutz im Shop"
     ],
-    "vat": "Preise in EUR; Mehrwert- oder Umsatzsteuer wird an der Kasse hinzugefügt, wo sie anfällt.",
-    "processor": "Zahlungen werden von {{name}} abgewickelt, unserem Merchant of Record."
+    "vat": "Die Preise in Euro dienen zur Orientierung; bezahlt wird der Betrag in Stars.",
+    "processor": "Bezahlt wird mit {{name}} über den EngLean-Bot in Telegram."
   },
   "legal": {
     "englishOnly": "Dieses Dokument ist auf Englisch verfügbar. Verbindlich ist die englische Fassung."
@@ -1392,6 +1392,42 @@
       "planned": "Geplant",
       "done": "Erledigt",
       "declined": "Abgelehnt"
+    }
+  },
+  "placement": {
+    "title": "Einstufungstest",
+    "intro": "Beantworte ein paar Fragen, und ich sage dir, wo du anfangen kannst. Freiwillig — du kannst dein Niveau auch selbst wählen.",
+    "time": "Etwa 5 Minuten, bis zu 30 Fragen.",
+    "adaptive": "Die Fragen werden schwerer; der Test endet, wenn sie zu schwer werden.",
+    "noHelp": "Nichts nachschlagen — ein ehrliches Ergebnis hilft dir mehr.",
+    "start": "Test starten",
+    "question": "Frage {{n}}",
+    "quit": "Beenden",
+    "dontKnow": "Weiß ich nicht",
+    "yourLevel": "Dein Niveau",
+    "saved": "Gespeichert: {{level}}",
+    "save": "Mein Niveau auf {{level}} setzen",
+    "signUp": "Registrieren und Niveau speichern",
+    "toLessons": "Zu den Lektionen",
+    "again": "Noch einmal",
+    "currentLevel": "Aktuell in den Einstellungen: {{level}}",
+    "guestHint": "Dein Ergebnis wird bei der Registrierung in deinem Konto gespeichert.",
+    "cta": "Unsicher, welches Niveau du hast? Mach den 5-Minuten-Test",
+    "names": {
+      "A1": "Anfänger",
+      "A2": "Grundkenntnisse",
+      "B1": "Mittelstufe",
+      "B2": "Obere Mittelstufe",
+      "C1": "Fortgeschritten",
+      "C2": "Kompetent"
+    },
+    "about": {
+      "A1": "Du kennst die Grundlagen: einfache Sätze über dich, deine Familie und Alltägliches. Starte mit A1-Lektionen für eine solide Basis.",
+      "A2": "Du kannst in einfachem Englisch über deinen Tag, die Vergangenheit und Pläne sprechen. A2-Lektionen machen dich sicherer.",
+      "B1": "Du kommst in den meisten Alltagssituationen zurecht und kannst von Erlebnissen erzählen. B1-Lektionen helfen dir, natürlicher zu klingen.",
+      "B2": "Du kannst über viele Themen sprechen und echten Gesprächen folgen. B2-Lektionen setzen auf Genauigkeit und reichere Sprache.",
+      "C1": "Du nutzt Englisch flexibel für Arbeit und Studium. C1-Lektionen verfeinern Stil, Nuancen und komplexe Strukturen.",
+      "C2": "Dein Englisch ist fast muttersprachlich. C2-Material hält es in Form."
     }
   }
 }

@@ -524,6 +524,16 @@ export function Settings() {
             </button>
           ))}
         </div>
+        <button
+          onClick={() => {
+            history.pushState({}, '', '/test')
+            window.dispatchEvent(new PopStateEvent('popstate'))
+            window.scrollTo(0, 0)
+          }}
+          className="mt-3 text-sm font-semibold text-plum underline-offset-4 hover:underline"
+        >
+          📈 {t('placement.cta')}
+        </button>
       </div>
 
       {/* become a teacher */}

@@ -24,10 +24,11 @@ const Settings = lazy(() => import('./features/dictionary').then((m) => ({ defau
 const Flashcards = lazy(() => import('./features/flashcards').then((m) => ({ default: m.Flashcards })))
 const AiTutor = lazy(() => import('./features/ai').then((m) => ({ default: m.AiTutor })))
 const Boards = lazy(() => import('./features/boards').then((m) => ({ default: m.Boards })))
+const PlacementTest = lazy(() => import('./features/placement').then((m) => ({ default: m.PlacementTest })))
 const Inbox = lazy(() => import('./features/messages').then((m) => ({ default: m.Inbox })))
 const AdminDashboard = lazy(() => import('./features/admin').then((m) => ({ default: m.AdminDashboard })))
 
-type View = 'home' | 'study' | 'lessons' | 'practice' | 'player' | 'shop' | 'teacher' | 'flashcards' | 'dictionary' | 'settings' | 'admin' | 'progress' | 'login' | 'ai' | 'boards' | 'inbox' | 'feedback' | 'notfound' | PublicPage
+type View = 'home' | 'study' | 'lessons' | 'practice' | 'player' | 'shop' | 'teacher' | 'flashcards' | 'dictionary' | 'settings' | 'admin' | 'progress' | 'login' | 'ai' | 'boards' | 'inbox' | 'feedback' | 'placement' | 'notfound' | PublicPage
 
 function Shell() {
   const { loading, userId, role, recovering } = useAuth()
@@ -96,10 +97,11 @@ function Shell() {
         const page = pageFromPath(location.pathname)
         const board = location.pathname.match(/^\/boards(?:\/([0-9a-f-]{36}))?\/?$/)
         if (page) setView(page)
+        else if (/^\/test\/?$/.test(location.pathname)) setView('placement')
         else if (board) {
           setView('boards')
           setBoardId(board[1] ?? null)
-        } else if (location.pathname === '/') setView((v) => (pageFromPath('/' + v) || v === 'boards' || v === 'notfound' ? 'home' : v))
+        } else if (location.pathname === '/') setView((v) => (pageFromPath('/' + v) || v === 'boards' || v === 'placement' || v === 'notfound' ? 'home' : v))
         else setView('notfound')
       }
     }
@@ -124,7 +126,7 @@ function Shell() {
     setStudyId(null)
     setTasksPreset(null)
     setInboxUser(null)
-    const path = v === 'boards' ? '/boards' : pageFromPath('/' + v) ? '/' + v : '/'
+    const path = v === 'boards' ? '/boards' : v === 'placement' ? '/test' : pageFromPath('/' + v) ? '/' + v : '/'
     if (location.pathname !== path) history.pushState({}, '', path)
     window.scrollTo(0, 0)
     setDeepLink(null)
@@ -312,6 +314,7 @@ function Shell() {
         {view === 'admin' && role === 'admin' && <AdminDashboard onMessage={(id) => { setInboxUser(id); setView('inbox') }} />}
         {view === 'inbox' && userId && <Inbox openUser={inboxUser} />}
         {view === 'feedback' && userId && <Inbox tab="feedback" />}
+        {view === 'placement' && <PlacementTest go={(v) => go(v as View)} />}
         {view === 'login' && <Login onClose={() => { reload(); setView('home') }} onOpenPage={go} />}
         {view === 'pricing' && <Pricing onStart={() => go('lessons')} />}
         {view === 'terms' && <Terms />}

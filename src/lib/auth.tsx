@@ -3,6 +3,7 @@ import { setSpeechAccent, supabase } from './supabase'
 import { claimAdmin, DEFAULT_SETTINGS, getProfile, getSettings, saveSettings, type Profile, type Role, type Settings } from './api'
 import { currentLanguage, setLanguage, setNativeLanguage } from '../i18n'
 import { isLanguageCode } from '../i18n/languages'
+import { CEFR_LEVELS, PLACEMENT_KEY } from './config'
 
 type AuthState = {
   loading: boolean
@@ -61,6 +62,17 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         p ?? { id: uid, full_name: mail?.split('@')[0] ?? '', role: 'student', avatar: 'cat', teacher_request: 'none' },
       )
       const s = await getSettings(uid)
+      // A placement test taken as a guest: its level goes to the account at sign-in.
+      try {
+        const placed = localStorage.getItem(PLACEMENT_KEY)
+        localStorage.removeItem(PLACEMENT_KEY)
+        if (placed && (CEFR_LEVELS as readonly string[]).includes(placed) && placed !== s.english_level) {
+          s.english_level = placed
+          saveSettings(uid, { english_level: placed }).catch(() => {})
+        }
+      } catch {
+        /* no storage */
+      }
       setNativeLanguage(s.native_language)
       setSpeechAccent(s.accent)
       setSettings(s)

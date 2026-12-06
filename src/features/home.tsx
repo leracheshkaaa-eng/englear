@@ -42,6 +42,9 @@ export function Landing({ go, count }: { go: (v: string) => void; count: number 
               {t('landing.look')}
             </Button>
           </div>
+          <button onClick={() => go('placement')} className="mt-4 font-body text-sm font-semibold text-plum underline-offset-4 hover:underline">
+            📈 {t('placement.cta')}
+          </button>
           <p className="mt-5 font-body text-sm text-mute/80">{t('home.available', { count })}</p>
         </div>
         <div className="relative order-first mx-auto flex flex-col items-center md:order-none">
@@ -153,7 +156,14 @@ export function Dashboard({
 
       <div className="mt-6">{homework}</div>
 
-      <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-5">
+      <button
+        onClick={() => go('placement')}
+        className="mt-3 block w-full rounded-2xl border border-dashed border-line px-4 py-3 text-center text-sm font-semibold text-plum transition hover:border-plum/40"
+      >
+        📈 {t('placement.cta')}
+      </button>
+
+      <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-5">
         {tiles.map((x) => (
           <button key={x.view} onClick={() => go(x.view)} className="rounded-2xl border border-line bg-paper p-4 text-left font-semibold transition hover:border-plum/40">
             <span className="block text-2xl text-plum"><x.icon /></span>

@@ -790,8 +790,8 @@
       "Ćwiczenie mówienia z AI — 50 monet (wkrótce)",
       "Awatary, ramki i ochronę serii w sklepie"
     ],
-    "vat": "Ceny w EUR; VAT lub podatek od sprzedaży jest doliczany przy płatności, jeśli obowiązuje.",
-    "processor": "Płatności obsługuje {{name}}, nasz oficjalny sprzedawca (Merchant of Record)."
+    "vat": "Ceny w euro są orientacyjne; płacisz kwotę w Stars.",
+    "processor": "Płatność odbywa się w {{name}} przez bota EngLean w Telegramie."
   },
   "legal": {
     "englishOnly": "Ten dokument jest dostępny po angielsku. Wiążąca jest wersja angielska."
@@ -1412,6 +1412,42 @@
       "planned": "W planach",
       "done": "Zrobione",
       "declined": "Odrzucone"
+    }
+  },
+  "placement": {
+    "title": "Test poziomujący",
+    "intro": "Odpowiedz na kilka pytań, a podpowiem ci, od czego zacząć. To nieobowiązkowe — poziom zawsze możesz wybrać sam.",
+    "time": "Około 5 minut, do 30 pytań.",
+    "adaptive": "Pytania stają się coraz trudniejsze; test kończy się, gdy są już za trudne.",
+    "noHelp": "Niczego nie sprawdzaj — uczciwy wynik bardziej ci pomoże.",
+    "start": "Zacznij test",
+    "question": "Pytanie {{n}}",
+    "quit": "Wyjdź",
+    "dontKnow": "Nie wiem",
+    "yourLevel": "Twój poziom",
+    "saved": "Zapisano: {{level}}",
+    "save": "Ustaw mój poziom na {{level}}",
+    "signUp": "Zarejestruj się i zapisz poziom",
+    "toLessons": "Do lekcji",
+    "again": "Jeszcze raz",
+    "currentLevel": "Obecny poziom w ustawieniach: {{level}}",
+    "guestHint": "Wynik zapisze się na koncie, gdy się zarejestrujesz.",
+    "cta": "Nie znasz swojego poziomu? Zrób 5-minutowy test",
+    "names": {
+      "A1": "Początkujący",
+      "A2": "Podstawowy",
+      "B1": "Średnio zaawansowany",
+      "B2": "Wyższy średnio zaawansowany",
+      "C1": "Zaawansowany",
+      "C2": "Biegły"
+    },
+    "about": {
+      "A1": "Znasz podstawy: proste zdania o sobie, rodzinie i codziennych sprawach. Zacznij od lekcji A1, by zbudować solidną bazę.",
+      "A2": "Potrafisz opowiedzieć o swoim dniu, przeszłości i planach prostym angielskim. Lekcje A2 dodadzą ci pewności.",
+      "B1": "Radzisz sobie w większości codziennych sytuacji i potrafisz opowiadać o doświadczeniach. Lekcje B1 pomogą ci brzmieć naturalniej.",
+      "B2": "Potrafisz rozmawiać na wiele tematów i rozumieć prawdziwe rozmowy. Lekcje B2 skupiają się na precyzji i bogatszym języku.",
+      "C1": "Swobodnie używasz angielskiego w pracy i na studiach. Lekcje C1 szlifują styl, niuanse i złożone konstrukcje.",
+      "C2": "Twój angielski jest bliski poziomowi rodzimego użytkownika. Materiały C2 pomogą utrzymać formę."
     }
   }
 }

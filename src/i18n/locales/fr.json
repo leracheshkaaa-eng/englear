@@ -770,8 +770,8 @@
       "Pratique de l’oral avec l’IA — 50 pièces (bientôt)",
       "Avatars, cadres et protections de série dans la boutique"
     ],
-    "vat": "Prix en EUR ; la TVA ou la taxe de vente est ajoutée au paiement si elle s’applique.",
-    "processor": "Les paiements sont traités par {{name}}, notre revendeur officiel (Merchant of Record)."
+    "vat": "Les prix en euros sont indicatifs ; vous payez le montant en Stars.",
+    "processor": "Le paiement se fait en {{name}} via le bot EngLean sur Telegram."
   },
   "legal": {
     "englishOnly": "Ce document est disponible en anglais. La version anglaise fait foi."
@@ -1392,6 +1392,42 @@
       "planned": "Prévu",
       "done": "Fait",
       "declined": "Refusé"
+    }
+  },
+  "placement": {
+    "title": "Test de niveau",
+    "intro": "Réponds à quelques questions et je te dirai par où commencer. C’est facultatif — tu peux toujours choisir ton niveau toi-même.",
+    "time": "Environ 5 minutes, jusqu’à 30 questions.",
+    "adaptive": "Les questions deviennent plus difficiles ; le test s’arrête quand elles le sont trop.",
+    "noHelp": "Ne cherche rien — un résultat honnête t’aidera davantage.",
+    "start": "Commencer le test",
+    "question": "Question {{n}}",
+    "quit": "Arrêter",
+    "dontKnow": "Je ne sais pas",
+    "yourLevel": "Ton niveau",
+    "saved": "Enregistré : {{level}}",
+    "save": "Définir mon niveau sur {{level}}",
+    "signUp": "M’inscrire et enregistrer mon niveau",
+    "toLessons": "Aller aux leçons",
+    "again": "Recommencer",
+    "currentLevel": "Ton niveau actuel dans les réglages : {{level}}",
+    "guestHint": "Ton résultat sera enregistré dans ton compte à l’inscription.",
+    "cta": "Tu ne connais pas ton niveau ? Fais le test en 5 minutes",
+    "names": {
+      "A1": "Débutant",
+      "A2": "Élémentaire",
+      "B1": "Intermédiaire",
+      "B2": "Intermédiaire supérieur",
+      "C1": "Avancé",
+      "C2": "Maîtrise"
+    },
+    "about": {
+      "A1": "Tu connais les bases : des phrases simples sur toi, ta famille et le quotidien. Commence par les leçons A1 pour une base solide.",
+      "A2": "Tu peux parler de ta journée, du passé et de tes projets en anglais simple. Les leçons A2 te donneront plus d’assurance.",
+      "B1": "Tu te débrouilles dans la plupart des situations courantes et peux raconter tes expériences. Les leçons B1 t’aideront à parler plus naturellement.",
+      "B2": "Tu peux discuter de nombreux sujets et suivre de vraies conversations. Les leçons B2 visent la précision et un langage plus riche.",
+      "C1": "Tu utilises l’anglais avec aisance pour le travail et les études. Les leçons C1 affinent le style, les nuances et les structures complexes.",
+      "C2": "Ton anglais est proche de celui d’un natif. Les supports C2 l’entretiendront."
     }
   }
 }
