@@ -48,6 +48,8 @@ import {
   Snowflake,
   Sparkles,
   Star,
+  Eye,
+  EyeOff,
   Speech,
   Square,
   Sun,
@@ -100,6 +102,8 @@ export const IconFreeze = wrap(Snowflake)
 export const IconLock = wrap(Lock)
 export const IconSparkle = wrap(Sparkles)
 export const IconStar = wrap(Star)
+export const IconEye = wrap(Eye)
+export const IconEyeOff = wrap(EyeOff)
 export const IconTime = wrap(Clock)
 export const IconBoardPlan = wrap(ClipboardList)
 export const IconDone = wrap(PartyPopper)

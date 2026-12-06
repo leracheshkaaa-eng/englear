@@ -866,7 +866,7 @@
       "typePlaceholder": "Napisz odpowiedź po angielsku…",
       "mic": "Mikrofon",
       "tapToTalk": "Naciśnij i mów",
-      "tapToSend": "Naciśnij, gdy skończysz",
+      "tapToSend": "Mów — sam zauważę, kiedy skończysz",
       "useMic": "Mów do mikrofonu",
       "typeInstead": "Napisz tekstem",
       "finish": "Zakończ i odbierz omówienie",
@@ -912,7 +912,10 @@
         "mic_denied": "Brak dostępu do mikrofonu. Zezwól na niego w ustawieniach przeglądarki.",
         "mic_failed": "Mikrofon nie zadziałał. Spróbuj ponownie albo napisz.",
         "session_over": "Ta rozmowa się skończyła. Zacznij nową!"
-      }
+      },
+      "hideText": "Ukryj tekst",
+      "showText": "Pokaż tekst",
+      "tapToReveal": "Dotknij, aby zobaczyć tekst"
     }
   },
   "classes": {

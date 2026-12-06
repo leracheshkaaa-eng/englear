@@ -846,7 +846,7 @@
       "typePlaceholder": "Scrivi la tua risposta in inglese…",
       "mic": "Microfono",
       "tapToTalk": "Tocca e parla",
-      "tapToSend": "Tocca quando hai finito",
+      "tapToSend": "Parla — capirò da solo quando hai finito",
       "useMic": "Usa il microfono",
       "typeInstead": "Scrivi invece",
       "finish": "Termina e ricevi il resoconto",
@@ -892,7 +892,10 @@
         "mic_denied": "Nessun accesso al microfono. Consentilo nelle impostazioni del browser.",
         "mic_failed": "Il microfono non ha funzionato. Riprova o scrivi.",
         "session_over": "Questa conversazione è finita. Iniziane una nuova!"
-      }
+      },
+      "hideText": "Nascondi testo",
+      "showText": "Mostra testo",
+      "tapToReveal": "Tocca per vedere il testo"
     }
   },
   "classes": {

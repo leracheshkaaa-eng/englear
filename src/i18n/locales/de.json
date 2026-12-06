@@ -846,7 +846,7 @@
       "typePlaceholder": "Schreib deine Antwort auf Englisch…",
       "mic": "Mikrofon",
       "tapToTalk": "Tippen und sprechen",
-      "tapToSend": "Tippen, wenn du fertig bist",
+      "tapToSend": "Sprich — ich merke selbst, wenn du fertig bist",
       "useMic": "Mikrofon benutzen",
       "typeInstead": "Lieber schreiben",
       "finish": "Beenden und Auswertung holen",
@@ -892,7 +892,10 @@
         "mic_denied": "Kein Zugriff aufs Mikrofon. Erlaube es in den Browser-Einstellungen.",
         "mic_failed": "Das Mikrofon hat nicht funktioniert. Versuch es nochmal oder schreib.",
         "session_over": "Dieses Gespräch ist vorbei. Starte ein neues!"
-      }
+      },
+      "hideText": "Text ausblenden",
+      "showText": "Text anzeigen",
+      "tapToReveal": "Tippen, um den Text zu sehen"
     }
   },
   "classes": {

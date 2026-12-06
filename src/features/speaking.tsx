@@ -39,6 +39,25 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
   const [typed, setTyped] = useState('')
   const [typing, setTyping] = useState(!canTalk())
   const [level, setLevel] = useState(0)
+  // listening practice: Lean's lines are hidden (blurred) until tapped; remembered on this device
+  const [hideText, setHideText] = useState(() => {
+    try {
+      return localStorage.getItem('englean.speaking.hideText') === '1'
+    } catch {
+      return false
+    }
+  })
+  const [revealed, setRevealed] = useState<Set<number>>(new Set())
+  const toggleHide = () =>
+    setHideText((v) => {
+      try {
+        localStorage.setItem('englean.speaking.hideText', v ? '0' : '1')
+      } catch {
+        // private mode: just for this visit
+      }
+      setRevealed(new Set())
+      return !v
+    })
   const [err, setErr] = useState('')
   const [busy, setBusy] = useState(false)
   const [feedback, setFeedback] = useState<SpeakingFeedback | null | undefined>(undefined)
@@ -243,9 +262,20 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
             t(`ai.speaking.phase.${phase}`)
           )}
         </p>
-        {current && phase !== 'listening' && phase !== 'thinking' && (
-          <p className="z-10 mt-3 w-full rounded-2xl bg-paper/90 px-4 py-2.5 text-center text-[15px] leading-relaxed shadow-sm md:text-base">{current.text}</p>
-        )}
+        {current && phase !== 'listening' && phase !== 'thinking' &&
+          (hideText ? (
+            <button
+              onClick={() => say(current.text, current.mood)}
+              className="z-10 mt-3 inline-flex items-center gap-2 rounded-2xl bg-paper/90 px-4 py-2.5 text-[15px] text-plum shadow-sm hover:bg-paper"
+            >
+              <I.IconSound /> {t('ai.speaking.replay')}
+            </button>
+          ) : (
+            <p className="z-10 mt-3 w-full rounded-2xl bg-paper/90 px-4 py-2.5 text-center text-[15px] leading-relaxed shadow-sm md:text-base">{current.text}</p>
+          ))}
+        <button onClick={toggleHide} className="z-10 mt-3 inline-flex items-center gap-1.5 text-xs text-mute hover:text-ink">
+          {hideText ? <I.IconEye /> : <I.IconEyeOff />} {hideText ? t('ai.speaking.showText') : t('ai.speaking.hideText')}
+        </button>
         {phase === 'listening' && <p className="z-10 mt-3 w-full rounded-2xl bg-plum/90 px-4 py-2.5 text-center text-[15px] italic text-paper">{heard || '…'}</p>}
       </aside>
 
@@ -254,7 +284,18 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
           {lines.map((l, i) => (
             <div key={i} className={`flex flex-col ${l.role === 'learner' ? 'items-end' : 'items-start'}`}>
               <div className={`flex max-w-[85%] items-start gap-2 rounded-2xl px-4 py-2 text-[15px] leading-relaxed ${l.role === 'learner' ? 'bg-plum text-paper' : 'bg-lilac/60 text-ink'}`}>
-                <span>{l.text}</span>
+                {l.role === 'lean' && hideText && !revealed.has(i) ? (
+                  <button
+                    onClick={() => setRevealed((r) => new Set(r).add(i))}
+                    title={t('ai.speaking.tapToReveal')}
+                    className="select-none text-left blur-[5px]"
+                    aria-label={t('ai.speaking.tapToReveal')}
+                  >
+                    {l.text}
+                  </button>
+                ) : (
+                  <span>{l.text}</span>
+                )}
                 {l.role === 'lean' && (
                   <button onClick={() => say(l.text, l.mood)} title={t('ai.speaking.replay')} className="shrink-0 text-plum opacity-60 hover:opacity-100">
                     <I.IconSound />

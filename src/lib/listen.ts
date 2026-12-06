@@ -32,7 +32,7 @@ export function listen(o: { onText: (text: string) => void; onEnd: (text: string
   }
   const r = new C()
   r.lang = 'en-US'
-  r.continuous = true
+  r.continuous = false // ends by itself after a pause
   r.interimResults = true
   r.maxAlternatives = 1
   let finalText = ''

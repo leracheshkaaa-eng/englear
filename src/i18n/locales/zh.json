@@ -836,7 +836,7 @@
       "typePlaceholder": "用英语输入你的回答……",
       "mic": "麦克风",
       "tapToTalk": "点一下开始说",
-      "tapToSend": "说完再点一下",
+      "tapToSend": "说吧——你说完我会自己知道",
       "useMic": "使用麦克风",
       "typeInstead": "改为打字",
       "finish": "结束并查看点评",
@@ -882,7 +882,10 @@
         "mic_denied": "无法使用麦克风。请在浏览器设置中允许访问。",
         "mic_failed": "麦克风没有工作。请再试一次或改为打字。",
         "session_over": "这次对话已经结束，开始新的吧！"
-      }
+      },
+      "hideText": "隐藏文字",
+      "showText": "显示文字",
+      "tapToReveal": "点击查看文字"
     }
   },
   "classes": {

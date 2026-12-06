@@ -4,11 +4,14 @@
 
 const RATE = 16000
 const MAX_SECONDS = 30
+const SILENCE_MS = 1300 // stop this long after the learner stops talking
+const WAIT_MS = 10000 // stop if nothing was said at all
 
 export const canRecord = () =>
   typeof window !== 'undefined' && !!navigator.mediaDevices?.getUserMedia && !!(window.AudioContext || (window as unknown as { webkitAudioContext?: unknown }).webkitAudioContext)
 
-/** Start recording. `onLevel` gets 0–1 loudness for a meter; `onEnd` gets the WAV (null if nothing was said). */
+/** Start recording. It stops by itself after a pause in speech (or call the returned stop).
+    `onLevel` gets 0–1 loudness for a meter; `onEnd` gets the WAV (null if nothing was said). */
 export function record(o: { onLevel?: (level: number) => void; onEnd: (wav: Blob | null) => void; onError: (code: string) => void }) {
   let stopped = false
   let finish = () => {}
@@ -33,6 +36,12 @@ export function record(o: { onLevel?: (level: number) => void; onEnd: (wav: Blob
     const node = ctx.createScriptProcessor(4096, 1, 1)
     const chunks: Float32Array[] = []
     let loudest = 0
+    // Voice activity: the room's noise level is learned from the first blocks; speech is clearly
+    // above it. After speech, a pause of SILENCE_MS ends the recording.
+    let noise = -1
+    let spoke = false
+    let quietSince = 0
+    const startedAt = performance.now()
     node.onaudioprocess = (e) => {
       if (stopped) return
       const data = new Float32Array(e.inputBuffer.getChannelData(0))
@@ -42,6 +51,17 @@ export function record(o: { onLevel?: (level: number) => void; onEnd: (wav: Blob
       const level = Math.min(1, Math.sqrt(sum / data.length) * 6)
       loudest = Math.max(loudest, level)
       o.onLevel?.(level)
+
+      const now = performance.now()
+      noise = noise < 0 ? level : level < noise * 1.5 ? noise * 0.9 + level * 0.1 : noise
+      if (level > Math.max(0.08, noise * 3)) {
+        spoke = true
+        quietSince = 0
+      } else if (spoke && level < Math.max(0.05, noise * 2)) {
+        if (!quietSince) quietSince = now
+        else if (now - quietSince > SILENCE_MS) stop()
+      }
+      if (!spoke && now - startedAt > WAIT_MS) stop()
     }
     source.connect(node)
     node.connect(ctx.destination)
@@ -54,7 +74,7 @@ export function record(o: { onLevel?: (level: number) => void; onEnd: (wav: Blob
       stream.getTracks().forEach((t) => t.stop())
       const rate = ctx.sampleRate
       ctx.close().catch(() => {})
-      if (loudest < 0.04) return o.onEnd(null) // silence: nothing to recognise
+      if (!spoke && loudest < 0.08) return o.onEnd(null) // silence: nothing to recognise
       o.onEnd(toWav(downsample(join(chunks), rate, RATE), RATE))
     }
     if (stopped) finish() // stop() came while the microphone was starting
