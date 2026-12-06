@@ -1,0 +1,857 @@
+{
+  "package": "c2-words-2",
+  "kind": "words",
+  "description": "More C2 words for essays, news and literature.",
+  "words": [
+    {
+      "word": "repudiate",
+      "part_of_speech": "verb",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/rɪˈpjuːdieɪt/",
+      "definition": "To refuse to accept or be connected with something.",
+      "examples": [
+        "The minister repudiated the claims in the article."
+      ],
+      "translations": {
+        "uk": "відкидати",
+        "de": "zurückweisen",
+        "fr": "répudier",
+        "es": "repudiar",
+        "it": "ripudiare",
+        "pt": "repudiar",
+        "pl": "odrzucać",
+        "ru": "отвергать",
+        "zh": "否认",
+        "ja": "否認する"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "delineate",
+      "part_of_speech": "verb",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/dɪˈlɪnieɪt/",
+      "definition": "To describe or show something in exact detail.",
+      "examples": [
+        "The contract delineates each person's duties."
+      ],
+      "translations": {
+        "uk": "окреслювати",
+        "de": "darlegen",
+        "fr": "délimiter",
+        "es": "delinear",
+        "it": "delineare",
+        "pt": "delinear",
+        "pl": "nakreślić",
+        "ru": "очерчивать",
+        "zh": "描述",
+        "ja": "詳しく説明する"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "tenet",
+      "part_of_speech": "noun",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/ˈtenɪt/",
+      "definition": "One of the main beliefs or principles of a theory or group.",
+      "examples": [
+        "Free speech is a basic tenet of democracy."
+      ],
+      "translations": {
+        "uk": "принцип",
+        "de": "Grundsatz",
+        "fr": "principe",
+        "es": "principio",
+        "it": "principio",
+        "pt": "princípio",
+        "pl": "zasada",
+        "ru": "принцип",
+        "zh": "信条",
+        "ja": "主義"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "juncture",
+      "part_of_speech": "noun",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/ˈdʒʌŋktʃɚ/",
+      "definition": "A particular point in time, especially an important one.",
+      "examples": [
+        "At this juncture, we need to make a decision."
+      ],
+      "translations": {
+        "uk": "момент",
+        "de": "Zeitpunkt",
+        "fr": "conjoncture",
+        "es": "coyuntura",
+        "it": "frangente",
+        "pt": "conjuntura",
+        "pl": "moment",
+        "ru": "момент",
+        "zh": "关头",
+        "ja": "局面"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "usurp",
+      "part_of_speech": "verb",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/juːˈsɝːp/",
+      "definition": "To take someone's power or position without the right to do so.",
+      "examples": [
+        "The general tried to usurp the throne."
+      ],
+      "translations": {
+        "uk": "узурпувати",
+        "de": "an sich reißen",
+        "fr": "usurper",
+        "es": "usurpar",
+        "it": "usurpare",
+        "pt": "usurpar",
+        "pl": "uzurpować",
+        "ru": "узурпировать",
+        "zh": "篡夺",
+        "ja": "奪う"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "stoic",
+      "part_of_speech": "adjective",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/ˈstoʊɪk/",
+      "definition": "Not complaining or showing feelings when things are difficult.",
+      "examples": [
+        "She remained stoic throughout the long illness."
+      ],
+      "translations": {
+        "uk": "стоїчний",
+        "de": "stoisch",
+        "fr": "stoïque",
+        "es": "estoico",
+        "it": "stoico",
+        "pt": "estoico",
+        "pl": "stoicki",
+        "ru": "стойкий",
+        "zh": "坚忍的",
+        "ja": "ストイックな"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "perfunctory",
+      "part_of_speech": "adjective",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/pɚˈfʌŋktəri/",
+      "definition": "Done quickly and without real interest or care.",
+      "examples": [
+        "He gave a perfunctory nod and walked away."
+      ],
+      "translations": {
+        "uk": "формальний",
+        "de": "oberflächlich",
+        "fr": "machinal",
+        "es": "superficial",
+        "it": "superficiale",
+        "pt": "superficial",
+        "pl": "zdawkowy",
+        "ru": "формальный",
+        "zh": "敷衍的",
+        "ja": "おざなりな"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "negate",
+      "part_of_speech": "verb",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/nɪˈɡeɪt/",
+      "definition": "To make something have no effect.",
+      "examples": [
+        "The new tax negates the benefits of the pay rise."
+      ],
+      "translations": {
+        "uk": "зводити нанівець",
+        "de": "zunichtemachen",
+        "fr": "annuler",
+        "es": "anular",
+        "it": "annullare",
+        "pt": "anular",
+        "pl": "niweczyć",
+        "ru": "сводить на нет",
+        "zh": "抵消",
+        "ja": "無効にする"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "supersede",
+      "part_of_speech": "verb",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/ˌsuːpɚˈsiːd/",
+      "definition": "To take the place of something older or less useful.",
+      "examples": [
+        "Streaming has largely superseded DVDs."
+      ],
+      "translations": {
+        "uk": "витісняти",
+        "de": "ablösen",
+        "fr": "supplanter",
+        "es": "reemplazar",
+        "it": "soppiantare",
+        "pt": "substituir",
+        "pl": "zastępować",
+        "ru": "вытеснять",
+        "zh": "取代",
+        "ja": "取って代わる"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "waive",
+      "part_of_speech": "verb",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/weɪv/",
+      "definition": "To officially decide not to use a right or not to charge a fee.",
+      "examples": [
+        "The bank agreed to waive the fee."
+      ],
+      "translations": {
+        "uk": "відмовлятися від",
+        "de": "verzichten auf",
+        "fr": "renoncer à",
+        "es": "eximir",
+        "it": "rinunciare a",
+        "pt": "dispensar",
+        "pl": "uchylić",
+        "ru": "отказываться от",
+        "zh": "免除",
+        "ja": "免除する"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "forgo",
+      "part_of_speech": "verb",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/fɔːrˈɡoʊ/",
+      "definition": "To decide not to have or do something you would like.",
+      "examples": [
+        "Many students forgo sleep before exams."
+      ],
+      "translations": {
+        "uk": "відмовитися від",
+        "de": "verzichten auf",
+        "fr": "renoncer à",
+        "es": "renunciar a",
+        "it": "rinunciare a",
+        "pt": "abrir mão de",
+        "pl": "zrezygnować z",
+        "ru": "отказаться от",
+        "zh": "放弃",
+        "ja": "見送る"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "propensity",
+      "part_of_speech": "noun",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/prəˈpensəti/",
+      "definition": "A natural tendency to behave in a particular way.",
+      "examples": [
+        "He has a propensity to exaggerate."
+      ],
+      "translations": {
+        "uk": "схильність",
+        "de": "Neigung",
+        "fr": "propension",
+        "es": "propensión",
+        "it": "propensione",
+        "pt": "propensão",
+        "pl": "skłonność",
+        "ru": "склонность",
+        "zh": "倾向",
+        "ja": "傾向"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "vilify",
+      "part_of_speech": "verb",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/ˈvɪləfaɪ/",
+      "definition": "To say very bad, unfair things about someone.",
+      "examples": [
+        "The newspapers vilified the referee after the match."
+      ],
+      "translations": {
+        "uk": "паплюжити",
+        "de": "verunglimpfen",
+        "fr": "dénigrer",
+        "es": "vilipendiar",
+        "it": "diffamare",
+        "pt": "difamar",
+        "pl": "oczerniać",
+        "ru": "поносить",
+        "zh": "诋毁",
+        "ja": "中傷する"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "elucidate",
+      "part_of_speech": "verb",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/iˈluːsədeɪt/",
+      "definition": "To explain something clearly.",
+      "examples": [
+        "The teacher elucidated the difficult passage."
+      ],
+      "translations": {
+        "uk": "роз'яснювати",
+        "de": "erläutern",
+        "fr": "élucider",
+        "es": "esclarecer",
+        "it": "chiarire",
+        "pt": "elucidar",
+        "pl": "wyjaśniać",
+        "ru": "разъяснять",
+        "zh": "阐明",
+        "ja": "解明する"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "epitome",
+      "part_of_speech": "noun",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/ɪˈpɪtəmi/",
+      "definition": "A perfect example of a quality or type of thing.",
+      "examples": [
+        "She is the epitome of good taste."
+      ],
+      "translations": {
+        "uk": "втілення",
+        "de": "Inbegriff",
+        "fr": "incarnation",
+        "es": "epítome",
+        "it": "emblema",
+        "pt": "epítome",
+        "pl": "uosobienie",
+        "ru": "воплощение",
+        "zh": "典范",
+        "ja": "典型"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "austere",
+      "part_of_speech": "adjective",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/ɔːˈstɪr/",
+      "definition": "Very simple, plain and without comfort or decoration.",
+      "examples": [
+        "The monks lived in an austere stone building."
+      ],
+      "translations": {
+        "uk": "суворий",
+        "de": "karg",
+        "fr": "austère",
+        "es": "austero",
+        "it": "austero",
+        "pt": "austero",
+        "pl": "surowy",
+        "ru": "аскетичный",
+        "zh": "朴素的",
+        "ja": "簡素な"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "abate",
+      "part_of_speech": "verb",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/əˈbeɪt/",
+      "definition": "To become less strong.",
+      "examples": [
+        "We waited for the storm to abate."
+      ],
+      "translations": {
+        "uk": "вщухати",
+        "de": "nachlassen",
+        "fr": "s'apaiser",
+        "es": "amainar",
+        "it": "placarsi",
+        "pt": "diminuir",
+        "pl": "słabnąć",
+        "ru": "утихать",
+        "zh": "减弱",
+        "ja": "和らぐ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "quandary",
+      "part_of_speech": "noun",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/ˈkwɑːndəri/",
+      "definition": "A state of not being able to decide what to do.",
+      "examples": [
+        "I'm in a quandary about which offer to accept."
+      ],
+      "translations": {
+        "uk": "дилема",
+        "de": "Dilemma",
+        "fr": "dilemme",
+        "es": "dilema",
+        "it": "dilemma",
+        "pt": "dilema",
+        "pl": "rozterka",
+        "ru": "затруднение",
+        "zh": "困惑",
+        "ja": "板挟み"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "fallacy",
+      "part_of_speech": "noun",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/ˈfæləsi/",
+      "definition": "A false idea that many people believe.",
+      "examples": [
+        "It's a fallacy that you need to be rich to be happy."
+      ],
+      "translations": {
+        "uk": "хибна думка",
+        "de": "Trugschluss",
+        "fr": "idée fausse",
+        "es": "falacia",
+        "it": "fallacia",
+        "pt": "falácia",
+        "pl": "błędne przekonanie",
+        "ru": "заблуждение",
+        "zh": "谬论",
+        "ja": "誤った考え"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "wane",
+      "part_of_speech": "verb",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/weɪn/",
+      "definition": "To become weaker or less important.",
+      "examples": [
+        "Interest in the show began to wane after the first season."
+      ],
+      "translations": {
+        "uk": "слабшати",
+        "de": "schwinden",
+        "fr": "décliner",
+        "es": "menguar",
+        "it": "calare",
+        "pt": "diminuir",
+        "pl": "słabnąć",
+        "ru": "ослабевать",
+        "zh": "减弱",
+        "ja": "衰える"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "eradicate",
+      "part_of_speech": "verb",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/ɪˈrædəkeɪt/",
+      "definition": "To get rid of something bad completely.",
+      "examples": [
+        "The vaccine helped eradicate the disease."
+      ],
+      "translations": {
+        "uk": "викорінювати",
+        "de": "ausrotten",
+        "fr": "éradiquer",
+        "es": "erradicar",
+        "it": "sradicare",
+        "pt": "erradicar",
+        "pl": "wykorzenić",
+        "ru": "искоренять",
+        "zh": "根除",
+        "ja": "根絶する"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "placate",
+      "part_of_speech": "verb",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/ˈpleɪkeɪt/",
+      "definition": "To make someone less angry.",
+      "examples": [
+        "He bought her flowers to placate her."
+      ],
+      "translations": {
+        "uk": "заспокоювати",
+        "de": "beschwichtigen",
+        "fr": "apaiser",
+        "es": "aplacar",
+        "it": "placare",
+        "pt": "apaziguar",
+        "pl": "udobruchać",
+        "ru": "умиротворять",
+        "zh": "安抚",
+        "ja": "なだめる"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "reticent",
+      "part_of_speech": "adjective",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/ˈretəsənt/",
+      "definition": "Not wanting to talk about your feelings or private life.",
+      "examples": [
+        "He's reticent about his past."
+      ],
+      "translations": {
+        "uk": "стриманий",
+        "de": "zurückhaltend",
+        "fr": "réservé",
+        "es": "reservado",
+        "it": "riservato",
+        "pt": "reservado",
+        "pl": "powściągliwy",
+        "ru": "сдержанный",
+        "zh": "沉默寡言的",
+        "ja": "寡黙な"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "upheaval",
+      "part_of_speech": "noun",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/ʌpˈhiːvəl/",
+      "definition": "A big change that causes a lot of confusion or trouble.",
+      "examples": [
+        "Moving house is always an upheaval."
+      ],
+      "translations": {
+        "uk": "потрясіння",
+        "de": "Umbruch",
+        "fr": "bouleversement",
+        "es": "agitación",
+        "it": "sconvolgimento",
+        "pt": "reviravolta",
+        "pl": "przewrót",
+        "ru": "потрясение",
+        "zh": "剧变",
+        "ja": "激変"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "bequeath",
+      "part_of_speech": "verb",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/bɪˈkwiːð/",
+      "definition": "To officially leave money or property to someone after you die.",
+      "examples": [
+        "She bequeathed her house to her nephew."
+      ],
+      "translations": {
+        "uk": "заповідати",
+        "de": "vermachen",
+        "fr": "léguer",
+        "es": "legar",
+        "it": "lasciare in eredità",
+        "pt": "legar",
+        "pl": "zapisać w testamencie",
+        "ru": "завещать",
+        "zh": "遗赠",
+        "ja": "遺贈する"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "nuanced",
+      "part_of_speech": "adjective",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/ˈnuːɑːnst/",
+      "definition": "Showing small but important differences.",
+      "examples": [
+        "The film gives a nuanced picture of family life."
+      ],
+      "translations": {
+        "uk": "багатогранний",
+        "de": "differenziert",
+        "fr": "nuancé",
+        "es": "matizado",
+        "it": "sfumato",
+        "pt": "matizado",
+        "pl": "zniuansowany",
+        "ru": "тонкий",
+        "zh": "细致入微的",
+        "ja": "微妙な"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "stifle",
+      "part_of_speech": "verb",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/ˈstaɪfəl/",
+      "definition": "To stop something from happening or developing.",
+      "examples": [
+        "Too many rules can stifle creativity."
+      ],
+      "translations": {
+        "uk": "придушувати",
+        "de": "ersticken",
+        "fr": "étouffer",
+        "es": "sofocar",
+        "it": "soffocare",
+        "pt": "sufocar",
+        "pl": "tłumić",
+        "ru": "подавлять",
+        "zh": "扼杀",
+        "ja": "抑える"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "arduous",
+      "part_of_speech": "adjective",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/ˈɑːrdʒuəs/",
+      "definition": "Very difficult and needing a lot of effort.",
+      "examples": [
+        "It was an arduous climb to the top."
+      ],
+      "translations": {
+        "uk": "виснажливий",
+        "de": "mühsam",
+        "fr": "ardu",
+        "es": "arduo",
+        "it": "arduo",
+        "pt": "árduo",
+        "pl": "żmudny",
+        "ru": "изнурительный",
+        "zh": "艰巨的",
+        "ja": "骨の折れる"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "impetuous",
+      "part_of_speech": "adjective",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/ɪmˈpetʃuəs/",
+      "definition": "Acting quickly without thinking about the results.",
+      "examples": [
+        "It was an impetuous decision that he later regretted."
+      ],
+      "translations": {
+        "uk": "поривчастий",
+        "de": "ungestüm",
+        "fr": "impétueux",
+        "es": "impetuoso",
+        "it": "impetuoso",
+        "pt": "impetuoso",
+        "pl": "porywczy",
+        "ru": "порывистый",
+        "zh": "冲动的",
+        "ja": "衝動的な"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "dichotomy",
+      "part_of_speech": "noun",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/daɪˈkɑːtəmi/",
+      "definition": "A difference between two completely opposite ideas or things.",
+      "examples": [
+        "The book explores the dichotomy between city and country life."
+      ],
+      "translations": {
+        "uk": "дихотомія",
+        "de": "Gegensatz",
+        "fr": "dichotomie",
+        "es": "dicotomía",
+        "it": "dicotomia",
+        "pt": "dicotomia",
+        "pl": "dychotomia",
+        "ru": "дихотомия",
+        "zh": "二分法",
+        "ja": "二分法"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "tenuous",
+      "part_of_speech": "adjective",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/ˈtenjuəs/",
+      "definition": "Very weak or slight; not convincing.",
+      "examples": [
+        "The link between the two events is tenuous."
+      ],
+      "translations": {
+        "uk": "хиткий",
+        "de": "schwach",
+        "fr": "ténu",
+        "es": "tenue",
+        "it": "tenue",
+        "pt": "tênue",
+        "pl": "wątły",
+        "ru": "слабый",
+        "zh": "微弱的",
+        "ja": "希薄な"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "ostracize",
+      "part_of_speech": "verb",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/ˈɑːstrəsaɪz/",
+      "definition": "To exclude someone from a group and refuse to talk to them.",
+      "examples": [
+        "He was ostracized by his classmates after the incident."
+      ],
+      "translations": {
+        "uk": "бойкотувати",
+        "de": "ausgrenzen",
+        "fr": "ostraciser",
+        "es": "marginar",
+        "it": "ostracizzare",
+        "pt": "excluir",
+        "pl": "wykluczać",
+        "ru": "подвергать остракизму",
+        "zh": "排斥",
+        "ja": "仲間はずれにする"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "insidious",
+      "part_of_speech": "adjective",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/ɪnˈsɪdiəs/",
+      "definition": "Spreading slowly and secretly in a harmful way.",
+      "examples": [
+        "Stress can have an insidious effect on your health."
+      ],
+      "translations": {
+        "uk": "підступний",
+        "de": "heimtückisch",
+        "fr": "insidieux",
+        "es": "insidioso",
+        "it": "insidioso",
+        "pt": "insidioso",
+        "pl": "podstępny",
+        "ru": "коварный",
+        "zh": "潜伏的",
+        "ja": "じわじわと進む"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "acumen",
+      "part_of_speech": "noun",
+      "cefr": "C2",
+      "topic": "Advanced Words",
+      "ipa": "/ˈækjəmən/",
+      "definition": "The ability to judge situations well and make good decisions.",
+      "examples": [
+        "Her business acumen made the company a success."
+      ],
+      "translations": {
+        "uk": "кмітливість",
+        "de": "Geschäftssinn",
+        "fr": "sens aigu",
+        "es": "perspicacia",
+        "it": "acume",
+        "pt": "perspicácia",
+        "pl": "zmysł",
+        "ru": "проницательность",
+        "zh": "敏锐",
+        "ja": "洞察力"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    }
+  ]
+}

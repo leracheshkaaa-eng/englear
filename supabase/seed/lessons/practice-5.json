@@ -1,0 +1,459 @@
+{
+  "package": "practice-5",
+  "description": "Six more practices where the library was thinnest: A1 and A2 listening, A2 reading, C1 and C2 reading.",
+  "lessons": [
+    {
+      "kind": "practice",
+      "skill": "listening",
+      "cefr": "A1",
+      "sequence": 30,
+      "topic": "Animals",
+      "title": "Monologue: my pets",
+      "description": "Ella talks about her three pets and what they do every day.",
+      "material": {
+        "type": "monologue",
+        "segments": [
+          { "speaker": "Ella", "text": "Hi, I'm Ella, and I have three pets. My dog is called Max. He is big and brown, and he loves the park. I walk him every morning before school." },
+          { "speaker": "Ella", "text": "My cat is called Luna. She is small and black. She sleeps all day on my bed, and at night she plays with a ball." },
+          { "speaker": "Ella", "text": "And I have a hamster. His name is Bob. He is orange and white, and he is very fast. He runs in his wheel all night. It's very noisy!" },
+          { "speaker": "Ella", "text": "Max eats meat, Luna eats fish, and Bob eats seeds and carrots. I love my pets!" }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Before you listen: match the pets with their names.",
+          "pairs": {
+            "dog": "Max",
+            "cat": "Luna",
+            "hamster": "Bob"
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "How many pets does Ella have?",
+          "options": ["two", "three", "four"],
+          "answer": "three",
+          "explanation": "“I have three pets”"
+        },
+        {
+          "type": "choice",
+          "prompt": "What color is Max?",
+          "options": ["black", "brown", "orange and white"],
+          "answer": "brown",
+          "explanation": "“He is big and brown”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Ella walks Max in the evening.",
+          "answer": "false",
+          "explanation": "“I walk him every morning before school.”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Luna sleeps on Ella's bed.",
+          "answer": "true",
+          "explanation": "“She sleeps all day on my bed”"
+        },
+        {
+          "type": "fill",
+          "prompt": "Bob runs in his wheel all ___.",
+          "answer": "night",
+          "explanation": "“He runs in his wheel all night.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "What does Luna eat?",
+          "options": ["meat", "fish", "carrots"],
+          "answer": "fish",
+          "explanation": "“Luna eats fish”"
+        },
+        {
+          "type": "listen",
+          "text": "I walk him every morning before school"
+        }
+      ]
+    },
+    {
+      "kind": "practice",
+      "skill": "listening",
+      "cefr": "A1",
+      "sequence": 31,
+      "topic": "Transport",
+      "title": "Dialogue: which bus to the museum?",
+      "description": "A tourist asks a woman at a bus stop how to get to the museum.",
+      "material": {
+        "type": "dialogue",
+        "segments": [
+          { "speaker": "Tourist", "text": "Excuse me. Which bus goes to the museum?" },
+          { "speaker": "Woman", "text": "The number twelve. It stops right in front of the museum." },
+          { "speaker": "Tourist", "text": "Great. How often does it come?" },
+          { "speaker": "Woman", "text": "Every ten minutes. Look, here's the timetable." },
+          { "speaker": "Tourist", "text": "Thank you. How much is a ticket?" },
+          { "speaker": "Woman", "text": "Two dollars. You buy it from the driver." },
+          { "speaker": "Tourist", "text": "And how long is the trip?" },
+          { "speaker": "Woman", "text": "About fifteen minutes. Get off at the big square." },
+          { "speaker": "Tourist", "text": "Thanks a lot!" },
+          { "speaker": "Woman", "text": "You're welcome. Oh, here it is now!" }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Before you listen: match the words with their meanings.",
+          "pairs": {
+            "timetable": "a list of times when buses leave",
+            "driver": "the person who drives the bus",
+            "get off": "to leave a bus",
+            "trip": "a journey from one place to another"
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "Which bus goes to the museum?",
+          "options": ["number two", "number ten", "number twelve"],
+          "answer": "number twelve",
+          "explanation": "“The number twelve.”"
+        },
+        {
+          "type": "fill",
+          "prompt": "The bus comes every ___ minutes.",
+          "answer": "ten",
+          "accept": ["10"],
+          "explanation": "“Every ten minutes.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "How much is a ticket?",
+          "options": ["one dollar", "two dollars", "fifteen dollars"],
+          "answer": "two dollars",
+          "explanation": "“Two dollars.”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "You buy the ticket from the driver.",
+          "answer": "true",
+          "explanation": "“You buy it from the driver.”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "The trip takes about an hour.",
+          "answer": "false",
+          "explanation": "“About fifteen minutes.”"
+        },
+        {
+          "type": "fill",
+          "prompt": "Get off at the big ___.",
+          "answer": "square",
+          "explanation": "“Get off at the big square.”"
+        },
+        {
+          "type": "listen",
+          "text": "Which bus goes to the museum"
+        }
+      ]
+    },
+    {
+      "kind": "practice",
+      "skill": "listening",
+      "cefr": "A2",
+      "sequence": 32,
+      "topic": "Weather",
+      "title": "Radio: the weekend weather",
+      "description": "A local radio weather report for Friday, Saturday and Sunday.",
+      "material": {
+        "type": "radio",
+        "segments": [
+          { "speaker": "Presenter", "text": "Good morning! Here's the weather for the weekend. Friday starts foggy, so please drive carefully this morning. By lunchtime the fog will go, and the afternoon will be mild and dry, with temperatures around fifteen degrees." },
+          { "speaker": "Presenter", "text": "On Saturday, bring your umbrella. It will rain for most of the day, and in the evening there may be thunder. It will also be windy near the coast, so the ferry to the island is cancelled on Saturday." },
+          { "speaker": "Presenter", "text": "But don't worry — Sunday looks lovely. It will be sunny all day, with a light breeze, and it'll be the warmest day of the week at nineteen degrees. A perfect day for the beach or a picnic in the park." },
+          { "speaker": "Presenter", "text": "That's all from me. Have a great weekend!" }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Before you listen: match the words with their meanings.",
+          "pairs": {
+            "foggy": "with thick cloud near the ground",
+            "mild": "not too hot and not too cold",
+            "breeze": "a light, nice wind",
+            "cancelled": "not happening any more"
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "What is the weather like on Friday morning?",
+          "options": ["foggy", "rainy", "sunny"],
+          "answer": "foggy",
+          "explanation": "“Friday starts foggy”"
+        },
+        {
+          "type": "fill",
+          "prompt": "On Friday afternoon it will be around ___ degrees.",
+          "answer": "fifteen",
+          "accept": ["15"],
+          "explanation": "“temperatures around fifteen degrees”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "There may be thunder on Saturday evening.",
+          "answer": "true",
+          "explanation": "“in the evening there may be thunder”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Why is the ferry cancelled on Saturday?",
+          "options": ["because of fog", "because it will be windy", "because it's too hot"],
+          "answer": "because it will be windy",
+          "explanation": "“It will also be windy near the coast, so the ferry … is cancelled”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Which is the warmest day?",
+          "options": ["Friday", "Saturday", "Sunday"],
+          "answer": "Sunday",
+          "explanation": "“it'll be the warmest day of the week at nineteen degrees”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "The presenter says Sunday is good for a picnic.",
+          "answer": "true",
+          "explanation": "“A perfect day for the beach or a picnic in the park.”"
+        },
+        {
+          "type": "listen",
+          "text": "It will rain for most of the day"
+        }
+      ]
+    },
+    {
+      "kind": "practice",
+      "skill": "reading",
+      "cefr": "A2",
+      "sequence": 33,
+      "topic": "Places",
+      "title": "Notice: summer at the city aquarium",
+      "description": "An information page about opening times, tickets and events at the city aquarium.",
+      "material": {
+        "type": "notice",
+        "body": "CITY AQUARIUM — SUMMER INFORMATION\n\nOpening times\nMonday to Friday: 9 am – 6 pm\nSaturday and Sunday: 9 am – 8 pm\nThe aquarium is closed on the first Monday of every month for cleaning.\n\nTickets\nAdults: $18\nChildren (4–15): $10\nChildren under 4: free\nFamily ticket (2 adults + 2 children): $50\nBuy your tickets online and skip the line!\n\nWhat's on this summer\n• Feeding time: watch our divers feed the sharks every day at 11 am and 3 pm.\n• Penguin Beach: our new penguin area opens on 1 July. Come and meet our twelve penguins!\n• Night at the Aquarium: on Friday nights in August, children aged 8–12 can sleep next to the big tank. Bring a sleeping bag. Places are limited, so book early.\n\nPlease remember\n• Do not knock on the glass — it scares the animals.\n• Photos are welcome, but please turn off your camera flash.\n• Food and drinks are only allowed in the café."
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Before you read: match the words with their meanings.",
+          "pairs": {
+            "aquarium": "a place where you can see fish and sea animals",
+            "tank": "a big glass box with water for fish",
+            "diver": "a person who swims under water",
+            "skip the line": "go in without waiting"
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "What time does the aquarium close on Saturday?",
+          "options": ["6 pm", "8 pm", "9 pm"],
+          "answer": "8 pm",
+          "explanation": "“Saturday and Sunday: 9 am – 8 pm”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "The aquarium is closed on every Monday.",
+          "answer": "false",
+          "explanation": "“closed on the first Monday of every month”"
+        },
+        {
+          "type": "choice",
+          "prompt": "How much does a ticket cost for a 3-year-old child?",
+          "options": ["nothing", "$10", "$18"],
+          "answer": "nothing",
+          "explanation": "“Children under 4: free”"
+        },
+        {
+          "type": "fill",
+          "prompt": "The divers feed the sharks at 11 am and ___ pm.",
+          "answer": "3",
+          "accept": ["three"],
+          "explanation": "“every day at 11 am and 3 pm”"
+        },
+        {
+          "type": "fill",
+          "prompt": "There are ___ penguins at Penguin Beach.",
+          "answer": "twelve",
+          "accept": ["12"],
+          "explanation": "“Come and meet our twelve penguins!”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "A 14-year-old can sleep at the aquarium on a Friday night in August.",
+          "answer": "false",
+          "explanation": "“children aged 8–12 can sleep next to the big tank”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Where can you eat and drink?",
+          "options": ["next to the big tank", "only in the café", "at Penguin Beach"],
+          "answer": "only in the café",
+          "explanation": "“Food and drinks are only allowed in the café.”"
+        }
+      ]
+    },
+    {
+      "kind": "practice",
+      "skill": "reading",
+      "cefr": "C1",
+      "sequence": 34,
+      "topic": "Daily Life",
+      "title": "Why we procrastinate — and why it isn't laziness",
+      "description": "A magazine article on what psychologists now think procrastination really is.",
+      "material": {
+        "type": "article",
+        "body": "Ask most people why they procrastinate and they will blame themselves: they are lazy, disorganized or simply lack willpower. Yet over the past two decades, psychologists have largely abandoned that explanation. Procrastination, they argue, is not primarily a problem of time management at all. It is a problem of emotion management.\n\nThe idea is straightforward. When a task makes us feel anxious, bored, insecure or overwhelmed, putting it off brings immediate relief. That relief is real, and the brain remembers it, which is precisely why the habit is so hard to break. The cost, of course, arrives later — usually with interest — in the form of stress, guilt and rushed work.\n\nThis also explains a paradox that puzzles many chronic procrastinators: they often delay the tasks that matter most to them. A dull form can be filled in without a second thought, but a job application or a novel we care deeply about carries the risk of failure, and with it the threat of feeling inadequate. The more we care, the more daunting the task can feel.\n\nIf procrastination is emotional, then the most effective remedies are emotional too. Researchers have found that people who forgive themselves for procrastinating on one task are less likely to procrastinate on the next — the opposite of what most of us assume. Harsh self-criticism, it seems, simply adds another unpleasant feeling to avoid.\n\nOther strategies aim to make starting less threatening. Breaking a task into steps so small that they seem almost trivial — open the document, write one sentence — lowers the emotional barrier. So does being curious about the feeling itself: noticing the urge to check your phone, naming the discomfort behind it, and starting anyway.\n\nNone of this means that deadlines and planners are useless. But in hindsight, telling a procrastinator to simply try harder may have been rather like telling an anxious person to calm down."
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Before you read: match the words with their meanings.",
+          "pairs": {
+            "procrastinate": "to keep delaying something you should do",
+            "relief": "a pleasant feeling when something unpleasant stops",
+            "daunting": "making you nervous because it seems difficult",
+            "remedy": "a way of solving or treating a problem"
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "According to psychologists today, procrastination is mainly a problem of…",
+          "options": ["time management", "managing emotions", "intelligence"],
+          "answer": "managing emotions",
+          "explanation": "“It is a problem of emotion management.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Why is the habit so hard to break?",
+          "options": [
+            "Because the relief of putting a task off is real and the brain remembers it.",
+            "Because most tasks are too difficult.",
+            "Because people do not know about deadlines."
+          ],
+          "answer": "Because the relief of putting a task off is real and the brain remembers it.",
+          "explanation": "“That relief is real, and the brain remembers it, which is precisely why the habit is so hard to break.”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "People tend to delay unimportant tasks more than important ones.",
+          "answer": "false",
+          "explanation": "“they often delay the tasks that matter most to them”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Forgiving yourself for procrastinating makes you more likely to do it again.",
+          "answer": "false",
+          "explanation": "“people who forgive themselves … are less likely to procrastinate on the next”"
+        },
+        {
+          "type": "fill",
+          "prompt": "Harsh self-criticism adds another unpleasant ___ to avoid.",
+          "answer": "feeling",
+          "explanation": "“Harsh self-criticism, it seems, simply adds another unpleasant feeling to avoid.”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "The writer used to be a chronic procrastinator.",
+          "answer": "not_given",
+          "explanation": "The article never talks about the writer's own habits."
+        },
+        {
+          "type": "choice",
+          "prompt": "What does the writer suggest in the final paragraph?",
+          "options": [
+            "Planners and deadlines are completely useless.",
+            "Simply telling procrastinators to try harder misunderstands the problem.",
+            "Anxious people should learn to calm down."
+          ],
+          "answer": "Simply telling procrastinators to try harder misunderstands the problem.",
+          "explanation": "“telling a procrastinator to simply try harder may have been rather like telling an anxious person to calm down”"
+        }
+      ]
+    },
+    {
+      "kind": "practice",
+      "skill": "reading",
+      "cefr": "C2",
+      "sequence": 35,
+      "topic": "Culture",
+      "title": "Essay: in defense of being bored",
+      "description": "A reflective essay arguing that boredom, far from being a waste of time, is where some of our best thinking begins.",
+      "material": {
+        "type": "article",
+        "body": "There was a time, not so long ago, when boredom was simply part of the texture of daily life. One waited — for buses, in line at the bank, in doctors' waiting rooms — with nothing to do but look around and think. Today that experience has been all but eradicated. The moment a pause threatens, a phone appears, and the faint discomfort of having nothing to do is dissolved before it can properly take shape.\n\nIt would be easy to dismiss this as a trivial change, or to fall into the familiar fallacy that every new technology is ruining us. That is not my argument. My point is narrower and, I think, harder to refute: in eliminating boredom, we may have quietly forgone something of genuine value.\n\nBoredom is, at heart, a signal. It tells us that our current situation offers too little stimulation and nudges us to seek something better. Crucially, when there is nothing external to reach for, the mind turns inward. It wanders, replays conversations, makes unlikely connections. Psychologists have found that people given a deliberately tedious task beforehand — copying numbers from a telephone directory, in one well-known study — subsequently came up with more inventive ideas than those who had not been bored. The mind, deprived of input, begins to generate its own.\n\nThe smartphone does not merely interrupt this process; it pre-empts it. Each small dose of novelty resets the clock, so the restlessness that might have led somewhere never has the chance to build. We are rarely bored now, but we are also rarely left alone with our thoughts long enough for them to become interesting.\n\nNone of this calls for an austere renunciation of technology. It calls, rather, for a modest kind of tolerance: the willingness to let a pause remain a pause, to sit on the train without reaching for anything, and to see what surfaces. Boredom, endured rather than avoided, may turn out to be less a void than a doorway."
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Before you read: match the words with their meanings.",
+          "pairs": {
+            "eradicate": "to get rid of something completely",
+            "fallacy": "a false idea that many people believe",
+            "tedious": "boring and too long",
+            "pre-empt": "to stop something by acting before it can happen"
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "What does the writer say is NOT their argument?",
+          "options": [
+            "that every new technology is ruining us",
+            "that boredom has become rarer",
+            "that boredom can be valuable"
+          ],
+          "answer": "that every new technology is ruining us",
+          "explanation": "“or to fall into the familiar fallacy that every new technology is ruining us. That is not my argument.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "According to the essay, what happens when there is nothing external to reach for?",
+          "options": ["The mind turns inward.", "People fall asleep.", "People become angry."],
+          "answer": "The mind turns inward.",
+          "explanation": "“when there is nothing external to reach for, the mind turns inward”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "In the study mentioned, people who were bored first produced more inventive ideas.",
+          "answer": "true",
+          "explanation": "“subsequently came up with more inventive ideas than those who had not been bored”"
+        },
+        {
+          "type": "fill",
+          "prompt": "The writer says the smartphone does not merely interrupt the process; it ___ it.",
+          "answer": "pre-empts",
+          "explanation": "“The smartphone does not merely interrupt this process; it pre-empts it.”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "The writer recommends giving up smartphones completely.",
+          "answer": "false",
+          "explanation": "“None of this calls for an austere renunciation of technology.”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "The writer was a teacher before becoming an essayist.",
+          "answer": "not_given",
+          "explanation": "The essay says nothing about the writer's career."
+        },
+        {
+          "type": "choice",
+          "prompt": "What does the final image, \"less a void than a doorway\", suggest?",
+          "options": [
+            "Boredom is empty and should be avoided.",
+            "Boredom can lead somewhere new and valuable.",
+            "Boredom is a sign of illness."
+          ],
+          "answer": "Boredom can lead somewhere new and valuable.",
+          "explanation": "A doorway leads somewhere; a void is empty."
+        }
+      ]
+    }
+  ]
+}

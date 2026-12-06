@@ -1,0 +1,1207 @@
+{
+  "package": "c1-words-3",
+  "kind": "words",
+  "description": "More C1 words: character, change, difficulty and argument.",
+  "words": [
+    {
+      "word": "obstinate",
+      "part_of_speech": "adjective",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˈɑːbstənət/",
+      "definition": "Refusing to change your opinion or behavior, even when you should.",
+      "examples": [
+        "He was too obstinate to admit he was wrong."
+      ],
+      "translations": {
+        "uk": "упертий",
+        "de": "stur",
+        "fr": "obstiné",
+        "es": "obstinado",
+        "it": "ostinato",
+        "pt": "obstinado",
+        "pl": "uparty",
+        "ru": "упрямый",
+        "zh": "固执的",
+        "ja": "頑固な"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "repercussion",
+      "part_of_speech": "noun",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˌriːpɚˈkʌʃən/",
+      "definition": "An effect of an action or event, usually a bad one that comes later.",
+      "examples": [
+        "The decision had serious repercussions for the town."
+      ],
+      "translations": {
+        "uk": "наслідок",
+        "de": "Auswirkung",
+        "fr": "répercussion",
+        "es": "repercusión",
+        "it": "ripercussione",
+        "pt": "repercussão",
+        "pl": "reperkusja",
+        "ru": "последствие",
+        "zh": "后果",
+        "ja": "影響"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "allude",
+      "part_of_speech": "verb",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/əˈluːd/",
+      "definition": "To mention something in an indirect way.",
+      "examples": [
+        "She alluded to problems at home but didn't explain."
+      ],
+      "translations": {
+        "uk": "натякати",
+        "de": "anspielen",
+        "fr": "faire allusion",
+        "es": "aludir",
+        "it": "alludere",
+        "pt": "aludir",
+        "pl": "nawiązywać",
+        "ru": "намекать",
+        "zh": "暗指",
+        "ja": "ほのめかす"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "embellish",
+      "part_of_speech": "verb",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ɪmˈbelɪʃ/",
+      "definition": "To make a story more interesting by adding details that may not be true.",
+      "examples": [
+        "He tends to embellish his travel stories."
+      ],
+      "translations": {
+        "uk": "прикрашати",
+        "de": "ausschmücken",
+        "fr": "enjoliver",
+        "es": "adornar",
+        "it": "abbellire",
+        "pt": "enfeitar",
+        "pl": "ubarwiać",
+        "ru": "приукрашивать",
+        "zh": "渲染",
+        "ja": "脚色する"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "succumb",
+      "part_of_speech": "verb",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/səˈkʌm/",
+      "definition": "To stop resisting something, such as pressure, temptation or illness.",
+      "examples": [
+        "In the end, I succumbed to temptation and ate the cake."
+      ],
+      "translations": {
+        "uk": "піддатися",
+        "de": "erliegen",
+        "fr": "succomber",
+        "es": "sucumbir",
+        "it": "soccombere",
+        "pt": "sucumbir",
+        "pl": "ulec",
+        "ru": "поддаться",
+        "zh": "屈服",
+        "ja": "屈する"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "emulate",
+      "part_of_speech": "verb",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˈemjəleɪt/",
+      "definition": "To try to be like someone you admire.",
+      "examples": [
+        "Young players try to emulate their heroes."
+      ],
+      "translations": {
+        "uk": "наслідувати",
+        "de": "nacheifern",
+        "fr": "imiter",
+        "es": "emular",
+        "it": "emulare",
+        "pt": "imitar",
+        "pl": "naśladować",
+        "ru": "подражать",
+        "zh": "效仿",
+        "ja": "見習う"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "replenish",
+      "part_of_speech": "verb",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/rɪˈplenɪʃ/",
+      "definition": "To fill something again or bring it back to the level it was before.",
+      "examples": [
+        "Drink water to replenish the fluids you lost."
+      ],
+      "translations": {
+        "uk": "поповнювати",
+        "de": "auffüllen",
+        "fr": "réapprovisionner",
+        "es": "reponer",
+        "it": "rifornire",
+        "pt": "reabastecer",
+        "pl": "uzupełniać",
+        "ru": "пополнять",
+        "zh": "补充",
+        "ja": "補充する"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "mediate",
+      "part_of_speech": "verb",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˈmiːdieɪt/",
+      "definition": "To help two sides who disagree to reach an agreement.",
+      "examples": [
+        "A teacher mediated between the two students."
+      ],
+      "translations": {
+        "uk": "бути посередником",
+        "de": "vermitteln",
+        "fr": "servir de médiateur",
+        "es": "mediar",
+        "it": "mediare",
+        "pt": "mediar",
+        "pl": "pośredniczyć",
+        "ru": "быть посредником",
+        "zh": "调解",
+        "ja": "仲裁する"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "instigate",
+      "part_of_speech": "verb",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˈɪnstəɡeɪt/",
+      "definition": "To make something start, especially something bad.",
+      "examples": [
+        "Who instigated the fight?"
+      ],
+      "translations": {
+        "uk": "підбурювати",
+        "de": "anstiften",
+        "fr": "provoquer",
+        "es": "instigar",
+        "it": "istigare",
+        "pt": "instigar",
+        "pl": "wszczynać",
+        "ru": "подстрекать",
+        "zh": "煽动",
+        "ja": "扇動する"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "galvanize",
+      "part_of_speech": "verb",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˈɡælvənaɪz/",
+      "definition": "To make people suddenly act with energy.",
+      "examples": [
+        "The speech galvanized the students into action."
+      ],
+      "translations": {
+        "uk": "спонукати до дії",
+        "de": "aufrütteln",
+        "fr": "galvaniser",
+        "es": "galvanizar",
+        "it": "galvanizzare",
+        "pt": "galvanizar",
+        "pl": "zmobilizować",
+        "ru": "воодушевить",
+        "zh": "激励",
+        "ja": "奮い立たせる"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "nonchalant",
+      "part_of_speech": "adjective",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˌnɑːnʃəˈlɑːnt/",
+      "definition": "Calm and seeming not to care or worry.",
+      "examples": [
+        "She was nonchalant about the exam, but I was nervous."
+      ],
+      "translations": {
+        "uk": "безтурботний",
+        "de": "lässig",
+        "fr": "nonchalant",
+        "es": "despreocupado",
+        "it": "disinvolto",
+        "pt": "despreocupado",
+        "pl": "nonszalancki",
+        "ru": "невозмутимый",
+        "zh": "若无其事的",
+        "ja": "平然とした"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "lavish",
+      "part_of_speech": "adjective",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˈlævɪʃ/",
+      "definition": "Very expensive, large or generous.",
+      "examples": [
+        "They had a lavish wedding with three hundred guests."
+      ],
+      "translations": {
+        "uk": "розкішний",
+        "de": "üppig",
+        "fr": "somptueux",
+        "es": "lujoso",
+        "it": "sontuoso",
+        "pt": "luxuoso",
+        "pl": "wystawny",
+        "ru": "роскошный",
+        "zh": "奢华的",
+        "ja": "豪華な"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "vindictive",
+      "part_of_speech": "adjective",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/vɪnˈdɪktɪv/",
+      "definition": "Wanting to hurt someone because you think they hurt you.",
+      "examples": [
+        "His vindictive comments surprised everyone."
+      ],
+      "translations": {
+        "uk": "мстивий",
+        "de": "rachsüchtig",
+        "fr": "vindicatif",
+        "es": "vengativo",
+        "it": "vendicativo",
+        "pt": "vingativo",
+        "pl": "mściwy",
+        "ru": "мстительный",
+        "zh": "报复心强的",
+        "ja": "執念深い"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "predicament",
+      "part_of_speech": "noun",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/prɪˈdɪkəmənt/",
+      "definition": "A difficult situation that is hard to get out of.",
+      "examples": [
+        "Missing the last bus left us in a predicament."
+      ],
+      "translations": {
+        "uk": "скрутне становище",
+        "de": "Zwickmühle",
+        "fr": "situation difficile",
+        "es": "aprieto",
+        "it": "situazione difficile",
+        "pt": "apuro",
+        "pl": "kłopotliwe położenie",
+        "ru": "затруднительное положение",
+        "zh": "困境",
+        "ja": "苦境"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "dubious",
+      "part_of_speech": "adjective",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˈduːbiəs/",
+      "definition": "Probably not true, honest or good; or feeling doubt.",
+      "examples": [
+        "I'm dubious about his excuse."
+      ],
+      "translations": {
+        "uk": "сумнівний",
+        "de": "zweifelhaft",
+        "fr": "douteux",
+        "es": "dudoso",
+        "it": "dubbio",
+        "pt": "duvidoso",
+        "pl": "wątpliwy",
+        "ru": "сомнительный",
+        "zh": "可疑的",
+        "ja": "疑わしい"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "hamper",
+      "part_of_speech": "verb",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˈhæmpɚ/",
+      "definition": "To make it difficult for something to happen or move.",
+      "examples": [
+        "Heavy snow hampered the rescue."
+      ],
+      "translations": {
+        "uk": "заважати",
+        "de": "behindern",
+        "fr": "entraver",
+        "es": "obstaculizar",
+        "it": "ostacolare",
+        "pt": "dificultar",
+        "pl": "utrudniać",
+        "ru": "мешать",
+        "zh": "阻碍",
+        "ja": "妨げる"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "relinquish",
+      "part_of_speech": "verb",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/rɪˈlɪŋkwɪʃ/",
+      "definition": "To give up power, control or something you own.",
+      "examples": [
+        "He refused to relinquish control of the company."
+      ],
+      "translations": {
+        "uk": "відмовлятися",
+        "de": "aufgeben",
+        "fr": "renoncer à",
+        "es": "ceder",
+        "it": "cedere",
+        "pt": "renunciar a",
+        "pl": "zrzec się",
+        "ru": "отказываться",
+        "zh": "放弃",
+        "ja": "手放す"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "ramification",
+      "part_of_speech": "noun",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˌræməfəˈkeɪʃən/",
+      "definition": "A possible result of an action, often one that is hard to see at first.",
+      "examples": [
+        "We hadn't thought about the legal ramifications."
+      ],
+      "translations": {
+        "uk": "наслідок",
+        "de": "Konsequenz",
+        "fr": "conséquence",
+        "es": "ramificación",
+        "it": "implicazione",
+        "pt": "implicação",
+        "pl": "konsekwencja",
+        "ru": "последствие",
+        "zh": "后果",
+        "ja": "波紋"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "salient",
+      "part_of_speech": "adjective",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˈseɪliənt/",
+      "definition": "Most important or most noticeable.",
+      "examples": [
+        "She summed up the salient points of the report."
+      ],
+      "translations": {
+        "uk": "ключовий",
+        "de": "wesentlich",
+        "fr": "saillant",
+        "es": "destacado",
+        "it": "saliente",
+        "pt": "relevante",
+        "pl": "najistotniejszy",
+        "ru": "основной",
+        "zh": "显著的",
+        "ja": "顕著な"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "premise",
+      "part_of_speech": "noun",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˈpremɪs/",
+      "definition": "An idea that an argument or a story is based on.",
+      "examples": [
+        "The film's premise is simple: a dog runs a hotel."
+      ],
+      "translations": {
+        "uk": "передумова",
+        "de": "Prämisse",
+        "fr": "prémisse",
+        "es": "premisa",
+        "it": "premessa",
+        "pt": "premissa",
+        "pl": "założenie",
+        "ru": "предпосылка",
+        "zh": "前提",
+        "ja": "前提"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "underpin",
+      "part_of_speech": "verb",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˌʌndɚˈpɪn/",
+      "definition": "To support or form the basis of an idea or system.",
+      "examples": [
+        "Trust underpins every good friendship."
+      ],
+      "translations": {
+        "uk": "бути основою",
+        "de": "untermauern",
+        "fr": "sous-tendre",
+        "es": "sustentar",
+        "it": "sostenere",
+        "pt": "sustentar",
+        "pl": "stanowić podstawę",
+        "ru": "лежать в основе",
+        "zh": "支撑",
+        "ja": "支える"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "futile",
+      "part_of_speech": "adjective",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˈfjuːtəl/",
+      "definition": "Having no chance of success.",
+      "examples": [
+        "It's futile to argue with him."
+      ],
+      "translations": {
+        "uk": "марний",
+        "de": "zwecklos",
+        "fr": "futile",
+        "es": "inútil",
+        "it": "inutile",
+        "pt": "inútil",
+        "pl": "daremny",
+        "ru": "тщетный",
+        "zh": "徒劳的",
+        "ja": "無駄な"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "leeway",
+      "part_of_speech": "noun",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˈliːweɪ/",
+      "definition": "Freedom to do things in the way you want.",
+      "examples": [
+        "Our teacher gives us some leeway with deadlines."
+      ],
+      "translations": {
+        "uk": "свобода дій",
+        "de": "Spielraum",
+        "fr": "marge de manœuvre",
+        "es": "margen",
+        "it": "margine",
+        "pt": "margem",
+        "pl": "swoboda",
+        "ru": "свобода действий",
+        "zh": "余地",
+        "ja": "裁量"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "conscientious",
+      "part_of_speech": "adjective",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˌkɑːnʃiˈenʃəs/",
+      "definition": "Careful to do your work well and correctly.",
+      "examples": [
+        "She's a conscientious student who never misses a deadline."
+      ],
+      "translations": {
+        "uk": "сумлінний",
+        "de": "gewissenhaft",
+        "fr": "consciencieux",
+        "es": "concienzudo",
+        "it": "coscienzioso",
+        "pt": "consciencioso",
+        "pl": "sumienny",
+        "ru": "добросовестный",
+        "zh": "认真的",
+        "ja": "良心的な"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "callous",
+      "part_of_speech": "adjective",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˈkæləs/",
+      "definition": "Not caring about other people's feelings.",
+      "examples": [
+        "It was callous of him to laugh at her mistake."
+      ],
+      "translations": {
+        "uk": "черствий",
+        "de": "herzlos",
+        "fr": "insensible",
+        "es": "insensible",
+        "it": "insensibile",
+        "pt": "insensível",
+        "pl": "bezduszny",
+        "ru": "бессердечный",
+        "zh": "冷漠的",
+        "ja": "冷淡な"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "paradox",
+      "part_of_speech": "noun",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˈperədɑːks/",
+      "definition": "A situation or statement that seems impossible because it contains two opposite facts.",
+      "examples": [
+        "It's a paradox that the more choice we have, the less happy we feel."
+      ],
+      "translations": {
+        "uk": "парадокс",
+        "de": "Paradox",
+        "fr": "paradoxe",
+        "es": "paradoja",
+        "it": "paradosso",
+        "pt": "paradoxo",
+        "pl": "paradoks",
+        "ru": "парадокс",
+        "zh": "悖论",
+        "ja": "逆説"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "perpetuate",
+      "part_of_speech": "verb",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/pɚˈpetʃueɪt/",
+      "definition": "To make something, usually something bad, continue.",
+      "examples": [
+        "Jokes like that perpetuate old stereotypes."
+      ],
+      "translations": {
+        "uk": "увічнювати",
+        "de": "aufrechterhalten",
+        "fr": "perpétuer",
+        "es": "perpetuar",
+        "it": "perpetuare",
+        "pt": "perpetuar",
+        "pl": "utrwalać",
+        "ru": "увековечивать",
+        "zh": "使延续",
+        "ja": "永続させる"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "frugal",
+      "part_of_speech": "adjective",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˈfruːɡəl/",
+      "definition": "Careful not to spend much money.",
+      "examples": [
+        "My grandparents lived a frugal life."
+      ],
+      "translations": {
+        "uk": "ощадливий",
+        "de": "sparsam",
+        "fr": "frugal",
+        "es": "austero",
+        "it": "parsimonioso",
+        "pt": "frugal",
+        "pl": "oszczędny",
+        "ru": "бережливый",
+        "zh": "节俭的",
+        "ja": "倹約な"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "thwart",
+      "part_of_speech": "verb",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/θwɔːrt/",
+      "definition": "To stop someone from doing what they planned.",
+      "examples": [
+        "The police thwarted the robbery."
+      ],
+      "translations": {
+        "uk": "зірвати",
+        "de": "vereiteln",
+        "fr": "contrecarrer",
+        "es": "frustrar",
+        "it": "sventare",
+        "pt": "frustrar",
+        "pl": "udaremnić",
+        "ru": "сорвать",
+        "zh": "挫败",
+        "ja": "阻止する"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "squander",
+      "part_of_speech": "verb",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˈskwɑːndɚ/",
+      "definition": "To waste money, time or a chance.",
+      "examples": [
+        "Don't squander your savings on things you don't need."
+      ],
+      "translations": {
+        "uk": "розтринькувати",
+        "de": "verschwenden",
+        "fr": "gaspiller",
+        "es": "despilfarrar",
+        "it": "sperperare",
+        "pt": "desperdiçar",
+        "pl": "trwonić",
+        "ru": "растрачивать",
+        "zh": "挥霍",
+        "ja": "浪費する"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "diligent",
+      "part_of_speech": "adjective",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˈdɪlədʒənt/",
+      "definition": "Working hard and carefully.",
+      "examples": [
+        "After months of diligent practice, she passed the exam."
+      ],
+      "translations": {
+        "uk": "старанний",
+        "de": "fleißig",
+        "fr": "assidu",
+        "es": "diligente",
+        "it": "diligente",
+        "pt": "diligente",
+        "pl": "pilny",
+        "ru": "усердный",
+        "zh": "勤奋的",
+        "ja": "勤勉な"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "hindsight",
+      "part_of_speech": "noun",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˈhaɪndsaɪt/",
+      "definition": "Understanding a situation only after it has happened.",
+      "examples": [
+        "In hindsight, we should have left earlier."
+      ],
+      "translations": {
+        "uk": "заднім числом",
+        "de": "im Nachhinein",
+        "fr": "avec du recul",
+        "es": "en retrospectiva",
+        "it": "col senno di poi",
+        "pt": "em retrospecto",
+        "pl": "z perspektywy czasu",
+        "ru": "задним числом",
+        "zh": "事后看来",
+        "ja": "後から考えると"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "daunting",
+      "part_of_speech": "adjective",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˈdɔːntɪŋ/",
+      "definition": "Making you feel nervous because it seems difficult.",
+      "examples": [
+        "Moving to a new country can be daunting."
+      ],
+      "translations": {
+        "uk": "лякливий",
+        "de": "entmutigend",
+        "fr": "intimidant",
+        "es": "desalentador",
+        "it": "scoraggiante",
+        "pt": "assustador",
+        "pl": "przytłaczający",
+        "ru": "пугающий",
+        "zh": "令人生畏的",
+        "ja": "気が遠くなるような"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "procrastinate",
+      "part_of_speech": "verb",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/proʊˈkræstəneɪt/",
+      "definition": "To keep delaying something you should do.",
+      "examples": [
+        "I always procrastinate when I have an essay to write."
+      ],
+      "translations": {
+        "uk": "відкладати на потім",
+        "de": "aufschieben",
+        "fr": "procrastiner",
+        "es": "procrastinar",
+        "it": "procrastinare",
+        "pt": "procrastinar",
+        "pl": "odkładać na później",
+        "ru": "откладать на потом",
+        "zh": "拖延",
+        "ja": "先延ばしにする"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "impede",
+      "part_of_speech": "verb",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ɪmˈpiːd/",
+      "definition": "To make it harder for something to move or progress.",
+      "examples": [
+        "Fallen trees impeded traffic."
+      ],
+      "translations": {
+        "uk": "перешкоджати",
+        "de": "behindern",
+        "fr": "entraver",
+        "es": "impedir",
+        "it": "impedire",
+        "pt": "impedir",
+        "pl": "utrudniać",
+        "ru": "препятствовать",
+        "zh": "妨碍",
+        "ja": "妨げる"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "caveat",
+      "part_of_speech": "noun",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˈkæviæt/",
+      "definition": "A warning that something must be considered.",
+      "examples": [
+        "The offer comes with one caveat: you must pay in advance."
+      ],
+      "translations": {
+        "uk": "застереження",
+        "de": "Vorbehalt",
+        "fr": "mise en garde",
+        "es": "advertencia",
+        "it": "avvertenza",
+        "pt": "ressalva",
+        "pl": "zastrzeżenie",
+        "ru": "оговорка",
+        "zh": "警告",
+        "ja": "但し書き"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "imminent",
+      "part_of_speech": "adjective",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˈɪmənənt/",
+      "definition": "About to happen very soon.",
+      "examples": [
+        "The storm is imminent — get inside."
+      ],
+      "translations": {
+        "uk": "неминучий",
+        "de": "unmittelbar bevorstehend",
+        "fr": "imminent",
+        "es": "inminente",
+        "it": "imminente",
+        "pt": "iminente",
+        "pl": "nieuchronny",
+        "ru": "неминуемый",
+        "zh": "即将发生的",
+        "ja": "差し迫った"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "conspicuous",
+      "part_of_speech": "adjective",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/kənˈspɪkjuəs/",
+      "definition": "Very easy to see or notice.",
+      "examples": [
+        "He felt conspicuous in his bright yellow coat."
+      ],
+      "translations": {
+        "uk": "помітний",
+        "de": "auffällig",
+        "fr": "voyant",
+        "es": "llamativo",
+        "it": "vistoso",
+        "pt": "chamativo",
+        "pl": "rzucający się w oczy",
+        "ru": "заметный",
+        "zh": "显眼的",
+        "ja": "目立つ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "volatile",
+      "part_of_speech": "adjective",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˈvɑːlətəl/",
+      "definition": "Likely to change suddenly and without warning.",
+      "examples": [
+        "Prices on the market are very volatile."
+      ],
+      "translations": {
+        "uk": "нестабільний",
+        "de": "unbeständig",
+        "fr": "volatil",
+        "es": "volátil",
+        "it": "volatile",
+        "pt": "volátil",
+        "pl": "niestabilny",
+        "ru": "неустойчивый",
+        "zh": "不稳定的",
+        "ja": "不安定な"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "reiterate",
+      "part_of_speech": "verb",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/riˈɪtəreɪt/",
+      "definition": "To say something again to make it clear.",
+      "examples": [
+        "Let me reiterate: the exam starts at nine."
+      ],
+      "translations": {
+        "uk": "повторювати",
+        "de": "wiederholen",
+        "fr": "réitérer",
+        "es": "reiterar",
+        "it": "ribadire",
+        "pt": "reiterar",
+        "pl": "powtarzać",
+        "ru": "повторять",
+        "zh": "重申",
+        "ja": "繰り返す"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "cumbersome",
+      "part_of_speech": "adjective",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˈkʌmbɚsəm/",
+      "definition": "Large, heavy and difficult to carry or use.",
+      "examples": [
+        "The old system was slow and cumbersome."
+      ],
+      "translations": {
+        "uk": "громіздкий",
+        "de": "umständlich",
+        "fr": "encombrant",
+        "es": "engorroso",
+        "it": "ingombrante",
+        "pt": "incômodo",
+        "pl": "nieporęczny",
+        "ru": "громоздкий",
+        "zh": "笨重的",
+        "ja": "扱いにくい"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "anomaly",
+      "part_of_speech": "noun",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/əˈnɑːməli/",
+      "definition": "Something that is different from what is usual or expected.",
+      "examples": [
+        "The warm day in January was an anomaly."
+      ],
+      "translations": {
+        "uk": "аномалія",
+        "de": "Anomalie",
+        "fr": "anomalie",
+        "es": "anomalía",
+        "it": "anomalia",
+        "pt": "anomalia",
+        "pl": "anomalia",
+        "ru": "аномалия",
+        "zh": "异常",
+        "ja": "異常"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "loathe",
+      "part_of_speech": "verb",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/loʊð/",
+      "definition": "To hate something very much.",
+      "examples": [
+        "I loathe waking up early."
+      ],
+      "translations": {
+        "uk": "ненавидіти",
+        "de": "verabscheuen",
+        "fr": "détester",
+        "es": "detestar",
+        "it": "detestare",
+        "pt": "detestar",
+        "pl": "nienawidzić",
+        "ru": "ненавидеть",
+        "zh": "厌恶",
+        "ja": "ひどく嫌う"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "aloof",
+      "part_of_speech": "adjective",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/əˈluːf/",
+      "definition": "Unfriendly and not wanting to be close to other people.",
+      "examples": [
+        "At first he seemed aloof, but he's just shy."
+      ],
+      "translations": {
+        "uk": "відсторонений",
+        "de": "distanziert",
+        "fr": "distant",
+        "es": "distante",
+        "it": "distaccato",
+        "pt": "distante",
+        "pl": "zdystansowany",
+        "ru": "отчуждённый",
+        "zh": "冷淡的",
+        "ja": "よそよそしい"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "yearn",
+      "part_of_speech": "verb",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/jɝːn/",
+      "definition": "To want something very much, especially something hard to get.",
+      "examples": [
+        "She yearned to see her family again."
+      ],
+      "translations": {
+        "uk": "прагнути",
+        "de": "sich sehnen",
+        "fr": "aspirer",
+        "es": "anhelar",
+        "it": "desiderare ardentemente",
+        "pt": "ansiar",
+        "pl": "tęsknić",
+        "ru": "тосковать",
+        "zh": "渴望",
+        "ja": "切望する"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "elusive",
+      "part_of_speech": "adjective",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/iˈluːsɪv/",
+      "definition": "Difficult to find, catch or achieve.",
+      "examples": [
+        "Success remained elusive for years."
+      ],
+      "translations": {
+        "uk": "невловимий",
+        "de": "schwer fassbar",
+        "fr": "insaisissable",
+        "es": "esquivo",
+        "it": "sfuggente",
+        "pt": "evasivo",
+        "pl": "nieuchwytny",
+        "ru": "неуловимый",
+        "zh": "难以捉摸的",
+        "ja": "捉えどころのない"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "stigma",
+      "part_of_speech": "noun",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ˈstɪɡmə/",
+      "definition": "A feeling that people disapprove of something, often unfairly.",
+      "examples": [
+        "There is still a stigma around asking for help."
+      ],
+      "translations": {
+        "uk": "стигма",
+        "de": "Stigma",
+        "fr": "stigmatisation",
+        "es": "estigma",
+        "it": "stigma",
+        "pt": "estigma",
+        "pl": "piętno",
+        "ru": "клеймо",
+        "zh": "污名",
+        "ja": "偏見"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "indifferent",
+      "part_of_speech": "adjective",
+      "cefr": "C1",
+      "topic": "Advanced Words",
+      "ipa": "/ɪnˈdɪfrənt/",
+      "definition": "Not interested or not caring about something.",
+      "examples": [
+        "He seemed indifferent to the result."
+      ],
+      "translations": {
+        "uk": "байдужий",
+        "de": "gleichgültig",
+        "fr": "indifférent",
+        "es": "indiferente",
+        "it": "indifferente",
+        "pt": "indiferente",
+        "pl": "obojętny",
+        "ru": "равнодушный",
+        "zh": "漠不关心的",
+        "ja": "無関心な"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    }
+  ]
+}
