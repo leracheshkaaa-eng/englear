@@ -5,6 +5,7 @@ import * as api from '../lib/api'
 import type { AiKindStatus, SpeakingFeedback, SpeakingFix, SpeakingMood, SpeakingScenario } from '../lib/api'
 import { LeanSays, leanImage, type LeanPose } from '../lib/lean'
 import { canListen, listen } from '../lib/listen'
+import { canRecord, record } from '../lib/record'
 import { LEAN_VOICE, speak, stopSpeaking } from '../lib/supabase'
 import { Button, inputCls } from '../lib/ui'
 import { CostLine, ErrorLine } from './ai'
@@ -22,6 +23,11 @@ function ScenarioIcon({ s, className }: { s: SpeakingScenario; className?: strin
 type Line = { role: 'lean' | 'learner'; text: string; fix?: SpeakingFix | null; mood?: SpeakingMood }
 type Phase = 'idle' | 'listening' | 'thinking' | 'speaking'
 
+// Answers are recorded and recognised by Google on the server (far better with accents); if that is
+// not configured, the browser's own recognition is used for the rest of the visit.
+let serverStt = true
+const canTalk = () => canRecord() || canListen()
+
 export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStatus | null; plus: boolean; onSpent: () => void; onShop: () => void }) {
   const { t } = useTranslation()
   const [scenario, setScenario] = useState<SpeakingScenario>('free')
@@ -31,7 +37,8 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
   const [phase, setPhase] = useState<Phase>('idle')
   const [heard, setHeard] = useState('')
   const [typed, setTyped] = useState('')
-  const [typing, setTyping] = useState(!canListen())
+  const [typing, setTyping] = useState(!canTalk())
+  const [level, setLevel] = useState(0)
   const [err, setErr] = useState('')
   const [busy, setBusy] = useState(false)
   const [feedback, setFeedback] = useState<SpeakingFeedback | null | undefined>(undefined)
@@ -102,6 +109,38 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
     setErr('')
     setHeard('')
     setPhase('listening')
+    if (serverStt && canRecord()) {
+      setLevel(0)
+      stopRef.current = record({
+        onLevel: setLevel,
+        onEnd: async (wav) => {
+          stopRef.current = null
+          setLevel(0)
+          if (!wav) {
+            setPhase('idle')
+            setErr('not_heard')
+            return
+          }
+          setPhase('thinking')
+          try {
+            const text = await api.transcribe(wav)
+            if (text) return send(text)
+            setPhase('idle')
+            setErr('not_heard')
+          } catch (e) {
+            setPhase('idle')
+            if (e instanceof api.AiError && e.code === 'stt_not_configured') serverStt = false
+            setErr('not_heard')
+          }
+        },
+        onError: (code) => {
+          stopRef.current = null
+          setPhase('idle')
+          setErr(code === 'not-allowed' ? 'mic_denied' : 'mic_failed')
+        },
+      })
+      return
+    }
     stopRef.current = listen({
       onText: setHeard,
       onEnd: (text) => {
@@ -170,7 +209,7 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
           </Button>
           <CostLine s={status} plus={plus} kind="speaking" />
         </div>
-        {!canListen() && <p className="text-sm text-mute">{t('ai.speaking.noMic')}</p>}
+        {!canTalk() && <p className="text-sm text-mute">{t('ai.speaking.noMic')}</p>}
         {err && <SpeakErr code={err} onShop={onShop} />}
       </div>
     )
@@ -255,7 +294,8 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
               <button
                 onClick={toggleMic}
                 disabled={phase === 'thinking'}
-                className={`grid h-16 w-16 place-items-center rounded-full text-2xl text-paper shadow-lg transition ${phase === 'listening' ? 'animate-pulse bg-warn' : 'bg-plum hover:scale-105'} disabled:opacity-50`}
+                style={phase === 'listening' ? { boxShadow: `0 0 0 ${4 + Math.round(level * 18)}px rgba(180, 85, 47, 0.25)` } : undefined}
+                className={`grid h-16 w-16 place-items-center rounded-full text-2xl text-paper shadow-lg transition ${phase === 'listening' ? 'bg-warn' : 'bg-plum hover:scale-105'} disabled:opacity-50`}
                 aria-label={t('ai.speaking.mic')}
               >
                 {phase === 'listening' ? <I.IconStop /> : <I.IconMic />}
@@ -264,7 +304,7 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
             </div>
           )}
           <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
-            {canListen() && (
+            {canTalk() && (
               <button onClick={() => setTyping((v) => !v)} className="text-mute hover:text-ink">
                 {typing ? <><I.IconMic /> {t('ai.speaking.useMic')}</> : <><I.IconKeyboard /> {t('ai.speaking.typeInstead')}</>}
               </button>
