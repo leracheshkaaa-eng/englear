@@ -1346,5 +1346,52 @@
     "register": "Dove suona naturale",
     "moreTasks": "Altri esercizi di grammatica",
     "levelTasks": "Esercizi di grammatica {{level}}"
+  },
+  "inbox": {
+    "title": "Messaggi",
+    "unread": "Messaggi non letti: {{count}}",
+    "hint": "Scrivi al team di EngLean: una domanda, un'idea, qualcosa che non funziona. Leggiamo tutto e rispondiamo qui.",
+    "emptyUser": "Ancora nessun messaggio. Salutaci — risponderemo qui.",
+    "emptyAdmin": "Ancora nessun messaggio in questa conversazione. Scrivi il primo.",
+    "team": "Team EngLean",
+    "read": "letto",
+    "placeholder": "Scrivi un messaggio…",
+    "send": "Invia",
+    "toAll": "Messaggio a tutti",
+    "toAllHint": "Ogni utente lo riceverà nei suoi messaggi ({{count}} persone). Le risposte ti arriveranno come conversazioni separate.",
+    "toAllConfirm": "Inviare questo messaggio a tutti gli utenti ({{count}})?",
+    "sentToAll": "Inviato a {{count}} utenti.",
+    "noConversations": "Ancora nessuna conversazione.",
+    "you": "Tu",
+    "back": "Indietro",
+    "pick": "Scegli una conversazione a sinistra o scrivi a tutti.",
+    "write": "Scrivi"
+  },
+  "feedback": {
+    "title": "Idee e reclami",
+    "hint": "Hai un'idea per EngLean, qualcosa ti dà fastidio o hai trovato un bug? Raccontacelo: leggiamo tutto e segniamo cosa ne facciamo.",
+    "send": "Invia",
+    "thanks": "Grazie! L'abbiamo ricevuto.",
+    "mine": "Cosa hai inviato",
+    "empty": "Qui non c'è ancora niente.",
+    "all": "Tutti",
+    "save": "Salva",
+    "answerPlaceholder": "Una breve risposta per l'utente (facoltativa)",
+    "kind": {
+      "idea": "Idea",
+      "complaint": "Reclamo",
+      "bug": "Bug"
+    },
+    "placeholder": {
+      "idea": "Cosa renderebbe EngLean migliore per te?",
+      "complaint": "Cosa non ha funzionato o ti dà fastidio?",
+      "bug": "Cosa è successo e dove sul sito?"
+    },
+    "status": {
+      "new": "Nuovo",
+      "planned": "In programma",
+      "done": "Fatto",
+      "declined": "Rifiutato"
+    }
   }
 }

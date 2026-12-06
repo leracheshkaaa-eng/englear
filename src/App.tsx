@@ -24,9 +24,10 @@ const Settings = lazy(() => import('./features/dictionary').then((m) => ({ defau
 const Flashcards = lazy(() => import('./features/flashcards').then((m) => ({ default: m.Flashcards })))
 const AiTutor = lazy(() => import('./features/ai').then((m) => ({ default: m.AiTutor })))
 const Boards = lazy(() => import('./features/boards').then((m) => ({ default: m.Boards })))
+const Inbox = lazy(() => import('./features/messages').then((m) => ({ default: m.Inbox })))
 const AdminDashboard = lazy(() => import('./features/admin').then((m) => ({ default: m.AdminDashboard })))
 
-type View = 'home' | 'study' | 'lessons' | 'practice' | 'player' | 'shop' | 'teacher' | 'flashcards' | 'dictionary' | 'settings' | 'admin' | 'progress' | 'login' | 'ai' | 'boards' | 'notfound' | PublicPage
+type View = 'home' | 'study' | 'lessons' | 'practice' | 'player' | 'shop' | 'teacher' | 'flashcards' | 'dictionary' | 'settings' | 'admin' | 'progress' | 'login' | 'ai' | 'boards' | 'inbox' | 'feedback' | 'notfound' | PublicPage
 
 function Shell() {
   const { loading, userId, role, recovering } = useAuth()
@@ -44,6 +45,7 @@ function Shell() {
   const [boardId, setBoardId] = useState<string | null>(null) // open whiteboard
   const [studyId, setStudyId] = useState<string | null>(null) // open full lesson
   const [lessonBoardId, setLessonBoardId] = useState<string | null>(null) // board attached to the open lesson
+  const [inboxUser, setInboxUser] = useState<string | null>(null) // admin: conversation to open
   const [tasksPreset, setTasksPreset] = useState<{ level: string; grammarId: string | null } | null>(null) // Tasks opened from a grammar topic
 
   const reload = useCallback(async () => {
@@ -121,6 +123,7 @@ function Shell() {
     setBoardId(null)
     setStudyId(null)
     setTasksPreset(null)
+    setInboxUser(null)
     const path = v === 'boards' ? '/boards' : pageFromPath('/' + v) ? '/' + v : '/'
     if (location.pathname !== path) history.pushState({}, '', path)
     window.scrollTo(0, 0)
@@ -306,7 +309,9 @@ function Shell() {
         )}
         {view === 'settings' && userId && <Settings />}
         {view === 'shop' && userId && <Shop wallet={wallet} onWallet={setWallet} />}
-        {view === 'admin' && role === 'admin' && <AdminDashboard />}
+        {view === 'admin' && role === 'admin' && <AdminDashboard onMessage={(id) => { setInboxUser(id); setView('inbox') }} />}
+        {view === 'inbox' && userId && <Inbox openUser={inboxUser} />}
+        {view === 'feedback' && userId && <Inbox tab="feedback" />}
         {view === 'login' && <Login onClose={() => { reload(); setView('home') }} onOpenPage={go} />}
         {view === 'pricing' && <Pricing onStart={() => go('lessons')} />}
         {view === 'terms' && <Terms />}

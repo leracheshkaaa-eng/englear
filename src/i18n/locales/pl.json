@@ -1366,5 +1366,52 @@
     "register": "Gdzie tak się mówi",
     "moreTasks": "Więcej zadań z gramatyki",
     "levelTasks": "Zadania z gramatyki {{level}}"
+  },
+  "inbox": {
+    "title": "Wiadomości",
+    "unread": "Nieprzeczytane wiadomości: {{count}}",
+    "hint": "Napisz do zespołu EngLean: pytanie, pomysł, coś nie działa. Czytamy wszystko i odpowiadamy tutaj.",
+    "emptyUser": "Na razie brak wiadomości. Przywitaj się — odpowiemy tutaj.",
+    "emptyAdmin": "W tej rozmowie nie ma jeszcze wiadomości. Napisz pierwszą.",
+    "team": "Zespół EngLean",
+    "read": "przeczytano",
+    "placeholder": "Napisz wiadomość…",
+    "send": "Wyślij",
+    "toAll": "Wiadomość do wszystkich",
+    "toAllHint": "Każdy użytkownik dostanie ją w wiadomościach ({{count}} osób). Odpowiedzi przyjdą do ciebie jako osobne rozmowy.",
+    "toAllConfirm": "Wysłać tę wiadomość do wszystkich użytkowników ({{count}})?",
+    "sentToAll": "Wysłano do użytkowników: {{count}}.",
+    "noConversations": "Na razie brak rozmów.",
+    "you": "Ty",
+    "back": "Wstecz",
+    "pick": "Wybierz rozmowę po lewej lub napisz do wszystkich.",
+    "write": "Napisz"
+  },
+  "feedback": {
+    "title": "Pomysły i skargi",
+    "hint": "Masz pomysł na EngLean, coś cię denerwuje albo znalazłeś błąd? Napisz nam — czytamy wszystko i zaznaczamy, co z tym zrobiliśmy.",
+    "send": "Wyślij",
+    "thanks": "Dziękujemy! Otrzymaliśmy.",
+    "mine": "Co wysłałeś(-aś)",
+    "empty": "Na razie pusto.",
+    "all": "Wszystkie",
+    "save": "Zapisz",
+    "answerPlaceholder": "Krótka odpowiedź dla użytkownika (opcjonalnie)",
+    "kind": {
+      "idea": "Pomysł",
+      "complaint": "Skarga",
+      "bug": "Błąd"
+    },
+    "placeholder": {
+      "idea": "Co sprawiłoby, że EngLean byłby dla ciebie lepszy?",
+      "complaint": "Co poszło nie tak albo cię denerwuje?",
+      "bug": "Co się stało i gdzie na stronie?"
+    },
+    "status": {
+      "new": "Nowe",
+      "planned": "W planach",
+      "done": "Zrobione",
+      "declined": "Odrzucone"
+    }
   }
 }

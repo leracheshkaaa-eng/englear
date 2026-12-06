@@ -1892,3 +1892,101 @@ export async function grammarExplanation(topicId: string, lang: string): Promise
   if (error || !res?.content) throw error ?? new Error('grammar_failed')
   return res.content as GrammarExplanation
 }
+
+/* ============================================================
+   Messages: every user has one conversation with the site team (admins).
+   ============================================================ */
+export type Message = { id: number; user_id: string; from_admin: boolean; body: string; created_at: string; read_at: string | null }
+export type Conversation = {
+  user_id: string
+  full_name: string | null
+  avatar: string | null
+  last_body: string
+  last_at: string
+  last_from_admin: boolean
+  unread: number
+}
+
+/** The conversation of one user (your own, or any user's for an admin), oldest first. */
+export async function listMessages(userId: string): Promise<Message[]> {
+  const { data, error } = await supabase
+    .from('messages')
+    .select('id, user_id, from_admin, body, created_at, read_at')
+    .eq('user_id', userId)
+    .order('created_at')
+    .order('id')
+  if (error) throw error
+  return (data ?? []) as Message[]
+}
+/** Unread messages for the bell (for admins: also unread messages from users). */
+export async function unreadMessages(): Promise<number> {
+  const { data, error } = await supabase.rpc('unread_messages')
+  if (error) throw error
+  return (data as number) ?? 0
+}
+/** Mark the other side's messages as read: your own conversation, or (admin) one user's. */
+export async function markMessagesRead(userId?: string) {
+  const { error } = await supabase.rpc('mark_messages_read', { p_user: userId ?? null })
+  if (error) throw error
+  window.dispatchEvent(new Event('englean:messages'))
+}
+export async function sendMessageToTeam(body: string) {
+  const { error } = await supabase.rpc('send_message_to_team', { p_body: body })
+  if (error) throw error
+}
+/** Admin: write to one user, or to everyone with userId = null. Returns how many received it. */
+export async function adminSendMessage(userId: string | null, body: string): Promise<number> {
+  const { data, error } = await supabase.rpc('admin_send_message', { p_user: userId, p_body: body })
+  if (error) throw error
+  return (data as number) ?? 0
+}
+export async function adminConversations(): Promise<Conversation[]> {
+  const { data, error } = await supabase.rpc('admin_conversations')
+  if (error) throw error
+  return (data ?? []) as Conversation[]
+}
+
+/* Suggestion box: ideas, complaints and bug reports with a status set by the team. */
+export type FeedbackKind = 'idea' | 'complaint' | 'bug'
+export type FeedbackStatus = 'new' | 'planned' | 'done' | 'declined'
+export type Feedback = {
+  id: number
+  user_id: string
+  kind: FeedbackKind
+  body: string
+  status: FeedbackStatus
+  answer: string | null
+  user_seen: boolean
+  created_at: string
+}
+export type AdminFeedback = Omit<Feedback, 'user_seen'> & { full_name: string | null; avatar: string | null }
+
+export async function myFeedback(userId: string): Promise<Feedback[]> {
+  const { data, error } = await supabase
+    .from('feedback')
+    .select('id, user_id, kind, body, status, answer, user_seen, created_at')
+    .eq('user_id', userId)
+    .order('created_at', { ascending: false })
+  if (error) throw error
+  return (data ?? []) as Feedback[]
+}
+export async function submitFeedback(kind: FeedbackKind, body: string) {
+  const { error } = await supabase.rpc('submit_feedback', { p_kind: kind, p_body: body })
+  if (error) throw error
+  window.dispatchEvent(new Event('englean:messages'))
+}
+export async function markFeedbackSeen() {
+  const { error } = await supabase.rpc('mark_feedback_seen')
+  if (error) throw error
+  window.dispatchEvent(new Event('englean:messages'))
+}
+export async function adminFeedback(): Promise<AdminFeedback[]> {
+  const { data, error } = await supabase.rpc('admin_feedback')
+  if (error) throw error
+  return (data ?? []) as AdminFeedback[]
+}
+export async function adminUpdateFeedback(id: number, status: FeedbackStatus, answer: string) {
+  const { error } = await supabase.rpc('admin_update_feedback', { p_id: id, p_status: status, p_answer: answer })
+  if (error) throw error
+  window.dispatchEvent(new Event('englean:messages'))
+}

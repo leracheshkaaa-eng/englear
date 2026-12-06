@@ -1346,5 +1346,52 @@
     "register": "Dónde suena natural",
     "moreTasks": "Más ejercicios de gramática",
     "levelTasks": "Ejercicios de gramática {{level}}"
+  },
+  "inbox": {
+    "title": "Mensajes",
+    "unread": "Mensajes sin leer: {{count}}",
+    "hint": "Escribe al equipo de EngLean: una pregunta, una idea, algo que no funciona. Leemos todo y respondemos aquí.",
+    "emptyUser": "Aún no hay mensajes. Salúdanos — responderemos aquí.",
+    "emptyAdmin": "Aún no hay mensajes en esta conversación. Escribe el primero.",
+    "team": "Equipo EngLean",
+    "read": "leído",
+    "placeholder": "Escribe un mensaje…",
+    "send": "Enviar",
+    "toAll": "Mensaje a todos",
+    "toAllHint": "Cada usuario lo recibirá en sus mensajes ({{count}} personas). Sus respuestas te llegarán como conversaciones aparte.",
+    "toAllConfirm": "¿Enviar este mensaje a todos los usuarios ({{count}})?",
+    "sentToAll": "Enviado a {{count}} usuarios.",
+    "noConversations": "Aún no hay conversaciones.",
+    "you": "Tú",
+    "back": "Atrás",
+    "pick": "Elige una conversación a la izquierda o escribe a todos.",
+    "write": "Escribir"
+  },
+  "feedback": {
+    "title": "Ideas y quejas",
+    "hint": "¿Tienes una idea para EngLean, algo te molesta o encontraste un error? Cuéntanoslo: leemos todo y marcamos qué hacemos con ello.",
+    "send": "Enviar",
+    "thanks": "¡Gracias! Lo hemos recibido.",
+    "mine": "Lo que enviaste",
+    "empty": "Aquí todavía no hay nada.",
+    "all": "Todo",
+    "save": "Guardar",
+    "answerPlaceholder": "Una respuesta corta para el usuario (opcional)",
+    "kind": {
+      "idea": "Idea",
+      "complaint": "Queja",
+      "bug": "Error"
+    },
+    "placeholder": {
+      "idea": "¿Qué haría EngLean mejor para ti?",
+      "complaint": "¿Qué salió mal o te molesta?",
+      "bug": "¿Qué pasó y en qué parte del sitio?"
+    },
+    "status": {
+      "new": "Nuevo",
+      "planned": "Planeado",
+      "done": "Hecho",
+      "declined": "Rechazado"
+    }
   }
 }

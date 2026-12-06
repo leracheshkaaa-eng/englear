@@ -1346,5 +1346,52 @@
     "register": "Où ça sonne naturel",
     "moreTasks": "Plus d’exercices de grammaire",
     "levelTasks": "Exercices de grammaire {{level}}"
+  },
+  "inbox": {
+    "title": "Messages",
+    "unread": "Messages non lus : {{count}}",
+    "hint": "Écris à l'équipe EngLean : une question, une idée, quelque chose qui ne marche pas. Nous lisons tout et répondons ici.",
+    "emptyUser": "Pas encore de messages. Dis bonjour — nous répondrons ici.",
+    "emptyAdmin": "Pas encore de messages dans cette conversation. Écris le premier.",
+    "team": "Équipe EngLean",
+    "read": "lu",
+    "placeholder": "Écris un message…",
+    "send": "Envoyer",
+    "toAll": "Message à tous",
+    "toAllHint": "Chaque utilisateur le recevra dans ses messages ({{count}} personnes). Leurs réponses t'arrivent comme conversations séparées.",
+    "toAllConfirm": "Envoyer ce message à tous les utilisateurs ({{count}}) ?",
+    "sentToAll": "Envoyé à {{count}} utilisateurs.",
+    "noConversations": "Pas encore de conversations.",
+    "you": "Toi",
+    "back": "Retour",
+    "pick": "Choisis une conversation à gauche ou écris à tous.",
+    "write": "Écrire"
+  },
+  "feedback": {
+    "title": "Idées et réclamations",
+    "hint": "Une idée pour EngLean, quelque chose qui t'agace ou un bug ? Dis-le-nous — nous lisons tout et indiquons ce que nous en faisons.",
+    "send": "Envoyer",
+    "thanks": "Merci ! C'est bien reçu.",
+    "mine": "Ce que tu as envoyé",
+    "empty": "Rien pour l'instant.",
+    "all": "Tout",
+    "save": "Enregistrer",
+    "answerPlaceholder": "Une courte réponse pour l'utilisateur (facultatif)",
+    "kind": {
+      "idea": "Idée",
+      "complaint": "Réclamation",
+      "bug": "Bug"
+    },
+    "placeholder": {
+      "idea": "Qu'est-ce qui rendrait EngLean meilleur pour toi ?",
+      "complaint": "Qu'est-ce qui n'a pas marché ou t'agace ?",
+      "bug": "Que s'est-il passé, et où sur le site ?"
+    },
+    "status": {
+      "new": "Nouveau",
+      "planned": "Prévu",
+      "done": "Fait",
+      "declined": "Refusé"
+    }
   }
 }

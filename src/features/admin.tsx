@@ -8,7 +8,7 @@ import { errorMessage } from '../i18n/errors'
 import { prewarmSpeech } from '../lib/supabase'
 import { AdminDaily } from './daily'
 
-export function AdminDashboard() {
+export function AdminDashboard({ onMessage }: { onMessage?: (userId: string) => void }) {
   const { t } = useTranslation()
   const [users, setUsers] = useState<Profile[]>([])
   const [subs, setSubs] = useState<Record<string, api.Subscription>>({})
@@ -121,6 +121,11 @@ export function AdminDashboard() {
                   </>
                 )
               })()}
+              {u.role !== 'admin' && onMessage && (
+                <button onClick={() => onMessage(u.id)} className="rounded-full border border-line px-3 py-1 text-xs font-semibold text-mute hover:border-lavender">
+                  {t('inbox.write')}
+                </button>
+              )}
               {u.role === 'admin' && <Badge>{t('roles.admin')}</Badge>}
               {u.role !== 'admin' &&
                 (['student', 'teacher'] as Role[]).map((r) => (

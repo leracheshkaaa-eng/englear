@@ -1346,5 +1346,52 @@
     "register": "Onde soa natural",
     "moreTasks": "Mais exercícios de gramática",
     "levelTasks": "Exercícios de gramática {{level}}"
+  },
+  "inbox": {
+    "title": "Mensagens",
+    "unread": "Mensagens não lidas: {{count}}",
+    "hint": "Escreva para a equipe EngLean: uma dúvida, uma ideia, algo que não funciona. Lemos tudo e respondemos aqui.",
+    "emptyUser": "Ainda não há mensagens. Diga oi — responderemos aqui.",
+    "emptyAdmin": "Ainda não há mensagens nesta conversa. Escreva a primeira.",
+    "team": "Equipe EngLean",
+    "read": "lida",
+    "placeholder": "Escreva uma mensagem…",
+    "send": "Enviar",
+    "toAll": "Mensagem para todos",
+    "toAllHint": "Cada usuário vai recebê-la nas mensagens ({{count}} pessoas). As respostas chegam para você como conversas separadas.",
+    "toAllConfirm": "Enviar esta mensagem para todos os usuários ({{count}})?",
+    "sentToAll": "Enviada para {{count}} usuários.",
+    "noConversations": "Ainda não há conversas.",
+    "you": "Você",
+    "back": "Voltar",
+    "pick": "Escolha uma conversa à esquerda ou escreva para todos.",
+    "write": "Escrever"
+  },
+  "feedback": {
+    "title": "Ideias e reclamações",
+    "hint": "Tem uma ideia para o EngLean, algo te incomoda ou encontrou um erro? Conte para nós — lemos tudo e marcamos o que fizemos com isso.",
+    "send": "Enviar",
+    "thanks": "Obrigado! Recebemos.",
+    "mine": "O que você enviou",
+    "empty": "Ainda não há nada aqui.",
+    "all": "Todos",
+    "save": "Salvar",
+    "answerPlaceholder": "Uma resposta curta para o usuário (opcional)",
+    "kind": {
+      "idea": "Ideia",
+      "complaint": "Reclamação",
+      "bug": "Erro"
+    },
+    "placeholder": {
+      "idea": "O que tornaria o EngLean melhor para você?",
+      "complaint": "O que deu errado ou te incomoda?",
+      "bug": "O que aconteceu e onde no site?"
+    },
+    "status": {
+      "new": "Novo",
+      "planned": "Planejado",
+      "done": "Feito",
+      "declined": "Recusado"
+    }
   }
 }

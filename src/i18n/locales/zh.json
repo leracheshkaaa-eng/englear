@@ -1336,5 +1336,52 @@
     "register": "在哪里听起来自然",
     "moreTasks": "更多语法练习",
     "levelTasks": "{{level}} 语法练习"
+  },
+  "inbox": {
+    "title": "消息",
+    "unread": "未读消息：{{count}}",
+    "hint": "给 EngLean 团队留言：问题、想法、哪里出了故障都可以。我们会阅读每条消息并在这里回复。",
+    "emptyUser": "还没有消息。打个招呼吧，我们会在这里回复。",
+    "emptyAdmin": "这个对话还没有消息。写下第一条吧。",
+    "team": "EngLean 团队",
+    "read": "已读",
+    "placeholder": "输入消息…",
+    "send": "发送",
+    "toAll": "群发消息",
+    "toAllHint": "每位用户都会在消息中收到它（共 {{count}} 人）。他们的回复会作为单独的对话发给你。",
+    "toAllConfirm": "要把这条消息发送给所有用户（{{count}}）吗？",
+    "sentToAll": "已发送给 {{count}} 位用户。",
+    "noConversations": "还没有对话。",
+    "you": "你",
+    "back": "返回",
+    "pick": "在左侧选择一个对话，或给所有人发消息。",
+    "write": "发消息"
+  },
+  "feedback": {
+    "title": "建议与投诉",
+    "hint": "对 EngLean 有想法、有不满意的地方，或者发现了 bug？告诉我们吧——我们会阅读每一条，并标明处理结果。",
+    "send": "发送",
+    "thanks": "谢谢！我们已收到。",
+    "mine": "你提交的内容",
+    "empty": "这里还没有内容。",
+    "all": "全部",
+    "save": "保存",
+    "answerPlaceholder": "给用户的简短回复（可选）",
+    "kind": {
+      "idea": "建议",
+      "complaint": "投诉",
+      "bug": "错误"
+    },
+    "placeholder": {
+      "idea": "什么能让 EngLean 对你更好用？",
+      "complaint": "哪里出了问题或让你不满意？",
+      "bug": "发生了什么？在网站的哪个位置？"
+    },
+    "status": {
+      "new": "新",
+      "planned": "计划中",
+      "done": "已完成",
+      "declined": "已拒绝"
+    }
   }
 }

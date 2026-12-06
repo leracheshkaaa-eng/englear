@@ -1346,5 +1346,52 @@
     "register": "Wo es natürlich klingt",
     "moreTasks": "Mehr Grammatikaufgaben",
     "levelTasks": "Grammatikaufgaben {{level}}"
+  },
+  "inbox": {
+    "title": "Nachrichten",
+    "unread": "Ungelesene Nachrichten: {{count}}",
+    "hint": "Schreib dem EngLean-Team: eine Frage, eine Idee, etwas funktioniert nicht. Wir lesen alles und antworten hier.",
+    "emptyUser": "Noch keine Nachrichten. Sag Hallo — wir antworten hier.",
+    "emptyAdmin": "In diesem Chat gibt es noch keine Nachrichten. Schreib die erste.",
+    "team": "EngLean-Team",
+    "read": "gelesen",
+    "placeholder": "Nachricht schreiben…",
+    "send": "Senden",
+    "toAll": "Nachricht an alle",
+    "toAllHint": "Alle Nutzer erhalten sie in ihren Nachrichten ({{count}} Personen). Antworten kommen als einzelne Chats zu dir.",
+    "toAllConfirm": "Diese Nachricht an alle Nutzer senden ({{count}})?",
+    "sentToAll": "An {{count}} Nutzer gesendet.",
+    "noConversations": "Noch keine Chats.",
+    "you": "Du",
+    "back": "Zurück",
+    "pick": "Wähle links einen Chat oder schreib allen.",
+    "write": "Schreiben"
+  },
+  "feedback": {
+    "title": "Ideen und Beschwerden",
+    "hint": "Hast du eine Idee für EngLean, stört dich etwas oder hast du einen Fehler gefunden? Erzähl es uns — wir lesen alles und markieren, was wir damit machen.",
+    "send": "Senden",
+    "thanks": "Danke! Ist angekommen.",
+    "mine": "Was du gesendet hast",
+    "empty": "Hier ist noch nichts.",
+    "all": "Alle",
+    "save": "Speichern",
+    "answerPlaceholder": "Kurze Antwort an den Nutzer (optional)",
+    "kind": {
+      "idea": "Idee",
+      "complaint": "Beschwerde",
+      "bug": "Fehler"
+    },
+    "placeholder": {
+      "idea": "Was würde EngLean für dich besser machen?",
+      "complaint": "Was ist schiefgelaufen oder stört dich?",
+      "bug": "Was ist passiert und wo auf der Seite?"
+    },
+    "status": {
+      "new": "Neu",
+      "planned": "Geplant",
+      "done": "Erledigt",
+      "declined": "Abgelehnt"
+    }
   }
 }

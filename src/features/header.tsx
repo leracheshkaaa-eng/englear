@@ -8,6 +8,7 @@ import { Button } from '../lib/ui'
 import * as I from '../lib/icons'
 import { WalletChip } from './shop'
 import { toggleTheme, useTheme } from '../lib/theme'
+import { BellButton, useUnreadMessages } from './messages'
 
 /* ============================================================
    The site header: logo with Lean, the main sections, an "More" menu, the account menu;
@@ -32,6 +33,7 @@ export function Header({
   const [moreOpen, setMoreOpen] = useState(false)
   const [accountOpen, setAccountOpen] = useState(false)
   const [sheet, setSheet] = useState(false)
+  const unread = useUnreadMessages(!!userId)
 
   const main: NavItem[] = [
     { view: 'home', label: t('nav.home'), icon: I.IconHome },
@@ -46,6 +48,7 @@ export function Header({
         { view: 'flashcards', label: t('nav.flashcards'), icon: I.IconCards },
         { view: 'dictionary', label: t('nav.dictionary'), icon: I.IconDictionary },
         { view: 'progress', label: t('nav.progress'), icon: I.IconProgress },
+        { view: 'feedback', label: t('feedback.title'), icon: I.IconIdea },
         ...(isTeacher ? [{ view: 'teacher', label: t('nav.teacher'), icon: I.IconTeacher }] : []),
         ...(role === 'admin' ? [{ view: 'admin', label: t('nav.admin'), icon: I.IconSettings }] : []),
       ]
@@ -107,6 +110,7 @@ export function Header({
             </button>
             {userId ? (
               <>
+                <BellButton count={unread} active={view === 'inbox'} onClick={() => pick('inbox')} />
                 <WalletChip wallet={wallet} onClick={() => pick('shop')} />
                 <Dropdown
                   open={accountOpen}
@@ -122,6 +126,8 @@ export function Header({
                   <MenuItem onClick={() => pick('settings')}><I.IconSettings className="text-plum" /> {t('nav.settings')}</MenuItem>
                   <MenuItem onClick={() => pick('shop')}><I.IconCoin /> {t('shop.title')}</MenuItem>
                   <MenuItem onClick={() => pick('progress')}><I.IconProgress className="text-plum" /> {t('nav.progress')}</MenuItem>
+                  <MenuItem onClick={() => pick('inbox')}><I.IconBell className="text-plum" /> {t('inbox.title')}{unread > 0 && ` (${unread})`}</MenuItem>
+                  <MenuItem onClick={() => pick('feedback')}><I.IconIdea className="text-plum" /> {t('feedback.title')}</MenuItem>
                   <MenuItem
                     onClick={() => {
                       setAccountOpen(false)

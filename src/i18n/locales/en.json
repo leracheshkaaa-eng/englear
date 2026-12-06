@@ -1346,5 +1346,52 @@
     "register": "Where it sounds natural",
     "moreTasks": "More grammar tasks",
     "levelTasks": "Grammar tasks for {{level}}"
+  },
+  "inbox": {
+    "title": "Messages",
+    "unread": "Unread messages: {{count}}",
+    "hint": "Write to the EngLean team: a question, an idea, something that doesn't work. We read everything and reply here.",
+    "emptyUser": "No messages yet. Say hi — we'll answer here.",
+    "emptyAdmin": "No messages in this conversation yet. Write the first one.",
+    "team": "EngLean team",
+    "read": "read",
+    "placeholder": "Write a message…",
+    "send": "Send",
+    "toAll": "Message to everyone",
+    "toAllHint": "Every user gets it in their messages ({{count}} people). Their replies come to you as separate conversations.",
+    "toAllConfirm": "Send this message to all users ({{count}})?",
+    "sentToAll": "Sent to {{count}} users.",
+    "noConversations": "No conversations yet.",
+    "you": "You",
+    "back": "Back",
+    "pick": "Choose a conversation on the left or write to everyone.",
+    "write": "Message"
+  },
+  "feedback": {
+    "title": "Ideas and complaints",
+    "hint": "Have an idea for EngLean, something that annoys you, or found a bug? Tell us — we read everything and mark what we do with it.",
+    "send": "Send",
+    "thanks": "Thank you! We got it.",
+    "mine": "What you sent",
+    "empty": "Nothing here yet.",
+    "all": "All",
+    "save": "Save",
+    "answerPlaceholder": "A short answer for the user (optional)",
+    "kind": {
+      "idea": "Idea",
+      "complaint": "Complaint",
+      "bug": "Bug"
+    },
+    "placeholder": {
+      "idea": "What would make EngLean better for you?",
+      "complaint": "What went wrong or annoyed you?",
+      "bug": "What happened, and where on the site?"
+    },
+    "status": {
+      "new": "New",
+      "planned": "Planned",
+      "done": "Done",
+      "declined": "Declined"
+    }
   }
 }

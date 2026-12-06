@@ -63,6 +63,8 @@ import {
   Users,
   Volume2,
   X,
+  Bell,
+  Send,
 } from 'lucide-react'
 
 /* ============================================================
@@ -124,6 +126,8 @@ export const IconSpeak = wrap(Speech)
 export const IconIdea = wrap(Lightbulb)
 export const IconSun = wrap(Sun)
 export const IconMoon = wrap(Moon)
+export const IconBell = wrap(Bell)
+export const IconSend = wrap(Send)
 export const IconMonitor = wrap(Monitor)
 export const IconLaugh = wrap(Laugh)
 export const IconPoll = wrap(ChartColumn)
