@@ -11,7 +11,7 @@ import 'jsr:@supabase/functions-js/edge-runtime.d.ts'
 import Anthropic from 'npm:@anthropic-ai/sdk'
 import { createClient } from 'npm:@supabase/supabase-js@2'
 import { LANGUAGE_NAMES, LEVELS, WRITING_SCHEMA, feedbackLanguage, tutorSystem, writingSystem } from './prompts.ts'
-import { FEEDBACK_SCHEMA, MAX_TURNS, SCENARIOS, SESSION_MINUTES, SPEAK_SCHEMA, feedbackSystem, speakingSystem, toMessages, transcriptText, type Line } from './speaking.ts'
+import { FEEDBACK_SCHEMA, MAX_TURNS, SCENARIOS, SESSION_MINUTES, SPEAK_SCHEMA, feedbackSystem, moodOf, speakingSystem, toMessages, transcriptText, type Line } from './speaking.ts'
 import { GEN_TYPES, LESSON_SCHEMA, SOLVE_SCHEMA, agrees, lessonSystem, lessonUser, ruleProblem, solverPrompt, toEditorLine, type GenExercise, type GenRequest } from './lesson.ts'
 
 // Lean's chat and voice: the free taste runs on the fast, cheap model; paid requests (Plus or coins)
@@ -132,13 +132,14 @@ Deno.serve(async (req) => {
         messages: toMessages(next),
       } as Anthropic.MessageCreateParamsNonStreaming)
       if (res.stop_reason === 'refusal') throw new Error('refused')
-      const out = JSON.parse(textOf(res)) as { reply: string; said: string; better: string; why: string }
+      const out = JSON.parse(textOf(res)) as { reply: string; mood: string; said: string; better: string; why: string }
+      const mood = moodOf(out.mood)
       const fix = out.said && out.better ? { said: out.said.slice(0, 200), better: out.better.slice(0, 200), why: out.why.slice(0, 300) } : null
       if (fix) next[next.length - 1] = { ...next[next.length - 1], ...fix }
-      next.push({ role: 'lean', text: out.reply.slice(0, 600) })
+      next.push({ role: 'lean', text: out.reply.slice(0, 600), mood })
       await admin.from('speaking_sessions').update({ transcript: next, turns: ses.turns + 1 }).eq('id', ses.id)
       await addTokens(res)
-      return json({ reply: out.reply.slice(0, 600), fix, turns_left: MAX_TURNS - ses.turns - 1 })
+      return json({ reply: out.reply.slice(0, 600), mood, fix, turns_left: MAX_TURNS - ses.turns - 1 })
     } catch (e) {
       console.error('speaking failed', action, e instanceof Anthropic.APIError ? `${e.status} ${e.message}` : e)
       return json({ error: isBusy(e) ? 'ai_busy' : 'ai_failed' }, isBusy(e) ? 503 : 502)
@@ -236,16 +237,18 @@ Deno.serve(async (req) => {
         messages: toMessages([]),
       } as Anthropic.MessageCreateParamsNonStreaming)
       if (res.stop_reason === 'refusal') throw new Error('refused')
-      const reply = String(JSON.parse(textOf(res)).reply ?? '').slice(0, 600)
+      const first = JSON.parse(textOf(res))
+      const reply = String(first.reply ?? '').slice(0, 600)
+      const mood = moodOf(first.mood)
       if (!reply) throw new Error('empty')
       const { data: ses, error } = await admin
         .from('speaking_sessions')
-        .insert({ user_id: user.id, scenario, level, usage_id: usageId, mode: charge.mode, transcript: [{ role: 'lean', text: reply }] })
+        .insert({ user_id: user.id, scenario, level, usage_id: usageId, mode: charge.mode, transcript: [{ role: 'lean', text: reply, mood }] })
         .select('id')
         .single()
       if (error) throw error
       await admin.rpc('ai_finish', { p_usage: usageId, p_model: res.model, p_in: res.usage.input_tokens, p_out: res.usage.output_tokens })
-      return json({ session_id: ses.id, reply, turns_left: MAX_TURNS, mode: charge.mode, coins: charge.coins })
+      return json({ session_id: ses.id, reply, mood, turns_left: MAX_TURNS, mode: charge.mode, coins: charge.coins })
     }
 
     if (action === 'lesson' && gen) {

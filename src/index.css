@@ -82,11 +82,30 @@ body {
   from { opacity: 0; transform: translateY(6px) scale(0.96); }
   to { opacity: 1; transform: none; }
 }
+@keyframes lean-talk {
+  0%, 100% { transform: translateY(0) rotate(0deg) scale(1); }
+  25% { transform: translateY(-4px) rotate(-1.2deg) scale(1.01); }
+  50% { transform: translateY(-1px) rotate(0.6deg) scale(1.02); }
+  75% { transform: translateY(-5px) rotate(1.2deg) scale(1.01); }
+}
+@keyframes lean-listen {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(-3deg) translateY(-2px); }
+}
+@keyframes lean-dots {
+  0%, 80%, 100% { opacity: 0.25; transform: translateY(0); }
+  40% { opacity: 1; transform: translateY(-3px); }
+}
 .lean-breathe { animation: lean-breathe 3.2s ease-in-out infinite; transform-origin: 50% 100%; }
+.lean-talk { animation: lean-talk 0.7s ease-in-out infinite; transform-origin: 50% 100%; }
+.lean-listen { animation: lean-listen 1.6s ease-in-out infinite; transform-origin: 50% 100%; }
+.lean-dots span { display: inline-block; animation: lean-dots 1.2s ease-in-out infinite; }
+.lean-dots span:nth-child(2) { animation-delay: 0.15s; }
+.lean-dots span:nth-child(3) { animation-delay: 0.3s; }
 .lean-hop { animation: lean-hop 0.9s ease-out 1; }
 .lean-pop { animation: lean-pop 0.35s ease-out both; }
 @media (prefers-reduced-motion: reduce) {
-  .lean-breathe, .lean-hop, .lean-pop { animation: none; }
+  .lean-breathe, .lean-hop, .lean-pop, .lean-talk, .lean-listen, .lean-dots span { animation: none; }
 }
 
 /* Whiteboard: the colour / stroke panel can be folded away (button in the board's top bar) */

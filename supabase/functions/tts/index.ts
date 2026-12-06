@@ -8,11 +8,14 @@
 import { createClient } from 'npm:@supabase/supabase-js@2'
 
 // Voices of the accents in src/lib/accents.ts; the client picks one, anything else
-// falls back to the default. RATE must match src/lib/supabase.ts (voice + rate + text form the cache key).
-const VOICES = ['en-US-Neural2-F', 'en-GB-Neural2-A', 'en-AU-Neural2-A']
+// falls back to the default. The rate must match src/lib/supabase.ts (voice + rate + text form the cache key).
+// LEAN_VOICE is Lean himself on the speaking screen: a Chirp 3 HD voice (much more human, a young
+// playful male voice) at normal speed, and his lines are longer than lesson phrases.
+const LEAN_VOICE = 'en-US-Chirp3-HD-Puck'
+const VOICES = ['en-US-Neural2-F', 'en-GB-Neural2-A', 'en-AU-Neural2-A', LEAN_VOICE]
 const DEFAULT_VOICE = VOICES[0]
-const RATE = 0.9
-const MAX_CHARS = 200
+const rateOf = (voice: string) => (voice === LEAN_VOICE ? 1 : 0.9)
+const maxChars = (voice: string) => (voice === LEAN_VOICE ? 600 : 200)
 const BUCKET = 'tts-audio'
 
 const cors = {
@@ -27,7 +30,7 @@ function json(body: unknown, status = 200) {
 
 // Must match ttsKey() in src/lib/supabase.ts.
 async function cacheKey(voice: string, text: string) {
-  const bytes = new TextEncoder().encode(`${voice}|${RATE}|${text}`)
+  const bytes = new TextEncoder().encode(`${voice}|${rateOf(voice)}|${text}`)
   const hash = await crypto.subtle.digest('SHA-256', bytes)
   return Array.from(new Uint8Array(hash), (b) => b.toString(16).padStart(2, '0')).join('')
 }
@@ -40,7 +43,7 @@ Deno.serve(async (req) => {
     const { text, voice: requested } = await req.json().catch(() => ({ text: '', voice: '' }))
     const clean = String(text ?? '').trim().replace(/\s+/g, ' ')
     const voice = VOICES.includes(requested) ? requested : DEFAULT_VOICE
-    if (!clean || clean.length > MAX_CHARS || !/[a-z]/i.test(clean)) return json({ error: 'invalid text' }, 400)
+    if (!clean || clean.length > maxChars(voice) || !/[a-z]/i.test(clean)) return json({ error: 'invalid text' }, 400)
 
     const url = Deno.env.get('SUPABASE_URL')!
     // Only signed-in users may create new audio (protects the TTS quota).
@@ -66,7 +69,7 @@ Deno.serve(async (req) => {
       body: JSON.stringify({
         input: { text: clean },
         voice: { languageCode: voice.slice(0, 5), name: voice },
-        audioConfig: { audioEncoding: 'MP3', speakingRate: RATE },
+        audioConfig: { audioEncoding: 'MP3', speakingRate: rateOf(voice) },
       }),
     })
     if (!res.ok) {

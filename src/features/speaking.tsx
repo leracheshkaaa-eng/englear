@@ -2,10 +2,10 @@ import * as I from '../lib/icons'
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import * as api from '../lib/api'
-import type { AiKindStatus, SpeakingFeedback, SpeakingFix, SpeakingScenario } from '../lib/api'
-import { Lean, LeanSays, type LeanPose } from '../lib/lean'
+import type { AiKindStatus, SpeakingFeedback, SpeakingFix, SpeakingMood, SpeakingScenario } from '../lib/api'
+import { LeanSays, leanImage, type LeanPose } from '../lib/lean'
 import { canListen, listen } from '../lib/listen'
-import { speak, stopSpeaking } from '../lib/supabase'
+import { LEAN_VOICE, speak, stopSpeaking } from '../lib/supabase'
 import { Button, inputCls } from '../lib/ui'
 import { CostLine, ErrorLine } from './ai'
 
@@ -19,7 +19,7 @@ function ScenarioIcon({ s, className }: { s: SpeakingScenario; className?: strin
   const C = SCENARIO_ICONS[s]
   return <C className={className} />
 }
-type Line = { role: 'lean' | 'learner'; text: string; fix?: SpeakingFix | null }
+type Line = { role: 'lean' | 'learner'; text: string; fix?: SpeakingFix | null; mood?: SpeakingMood }
 type Phase = 'idle' | 'listening' | 'thinking' | 'speaking'
 
 export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStatus | null; plus: boolean; onSpent: () => void; onShop: () => void }) {
@@ -44,9 +44,11 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
   }, [lines, phase])
   useEffect(() => () => (stopRef.current?.(), stopSpeaking()), [])
 
-  const say = (text: string) => {
+  const [mood, setMood] = useState<SpeakingMood>('neutral')
+  const say = (text: string, m?: SpeakingMood) => {
+    if (m) setMood(m)
     setPhase('speaking')
-    speak(text, () => setPhase((p) => (p === 'speaking' ? 'idle' : p)))
+    speak(text, () => setPhase((p) => (p === 'speaking' ? 'idle' : p)), 1, LEAN_VOICE)
   }
 
   async function start() {
@@ -55,11 +57,11 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
     try {
       const res = await api.aiSpeakingStart(scenario)
       setSession(res.session_id)
-      setLines([{ role: 'lean', text: res.reply }])
+      setLines([{ role: 'lean', text: res.reply, mood: res.mood }])
       setLeft(res.turns_left)
       setFeedback(undefined)
       onSpent()
-      say(res.reply)
+      say(res.reply, res.mood ?? 'happy')
     } catch (e) {
       setErr(e instanceof api.AiError ? e.code : 'ai_failed')
     } finally {
@@ -80,10 +82,10 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
       setLines((l) => {
         const next = [...l]
         next[next.length - 1] = { ...next[next.length - 1], fix: res.fix }
-        return [...next, { role: 'lean', text: res.reply }]
+        return [...next, { role: 'lean', text: res.reply, mood: res.mood }]
       })
       setLeft(res.turns_left)
-      say(res.reply)
+      say(res.reply, res.mood ?? 'neutral')
     } catch (e) {
       setPhase('idle')
       setLines((l) => l.slice(0, -1))
@@ -183,17 +185,29 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
     )
 
   /* ---------- the conversation ---------- */
-  const pose: LeanPose = phase === 'listening' ? 'curious' : phase === 'thinking' ? 'sly' : phase === 'speaking' ? 'happy' : 'neutral'
+  // Lean's face: his mood while he talks (and right after), curious while listening, sly while thinking
+  const pose: LeanPose = phase === 'listening' ? 'curious' : phase === 'thinking' ? 'sly' : mood
+  const current = [...lines].reverse().find((l) => l.role === 'lean')
   return (
-    <div className="mt-5 grid gap-4 md:grid-cols-[220px_1fr]">
-      <aside className="flex flex-row items-center gap-4 rounded-3xl border border-line bg-gradient-to-b from-cream to-mist/50 p-4 md:flex-col md:justify-center">
-        <Lean pose={pose} size={120} motion={phase === 'idle' ? 'breathe' : 'pop'} key={pose} />
-        <div className="text-sm md:text-center">
-          <p className="font-semibold">{t(`ai.speaking.phase.${phase}`)}</p>
-          <p className="text-mute">
-            <ScenarioIcon s={scenario} className="text-plum" /> {t(`ai.speaking.scenarios.${scenario}.title`)} · {t('ai.speaking.turnsLeft', { n: left })}
-          </p>
-        </div>
+    <div className="mt-5 grid gap-4 md:grid-cols-[minmax(260px,360px)_1fr]">
+      <aside className="relative flex flex-col items-center overflow-hidden rounded-3xl border border-line bg-gradient-to-b from-[#f8f5fd] to-[#fbf1f2] px-4 pt-5 pb-4">
+        <p className="z-10 text-xs text-mute">
+          <ScenarioIcon s={scenario} className="text-plum" /> {t(`ai.speaking.scenarios.${scenario}.title`)} · {t('ai.speaking.turnsLeft', { n: left })}
+        </p>
+        <LeanStage pose={pose} phase={phase} />
+        <p className="z-10 -mt-1 text-sm font-semibold text-plum">
+          {phase === 'thinking' ? (
+            <span className="lean-dots text-xl leading-none" aria-label={t(`ai.speaking.phase.${phase}`)}>
+              <span>•</span><span>•</span><span>•</span>
+            </span>
+          ) : (
+            t(`ai.speaking.phase.${phase}`)
+          )}
+        </p>
+        {current && phase !== 'listening' && phase !== 'thinking' && (
+          <p className="z-10 mt-3 w-full rounded-2xl bg-paper/90 px-4 py-2.5 text-center text-[15px] leading-relaxed shadow-sm md:text-base">{current.text}</p>
+        )}
+        {phase === 'listening' && <p className="z-10 mt-3 w-full rounded-2xl bg-plum/90 px-4 py-2.5 text-center text-[15px] italic text-paper">{heard || '…'}</p>}
       </aside>
 
       <div className="flex min-h-[50vh] flex-col rounded-2xl border border-line bg-paper">
@@ -203,7 +217,7 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
               <div className={`flex max-w-[85%] items-start gap-2 rounded-2xl px-4 py-2 text-[15px] leading-relaxed ${l.role === 'learner' ? 'bg-plum text-paper' : 'bg-lilac/60 text-ink'}`}>
                 <span>{l.text}</span>
                 {l.role === 'lean' && (
-                  <button onClick={() => say(l.text)} title={t('ai.speaking.replay')} className="shrink-0 text-plum opacity-60 hover:opacity-100">
+                  <button onClick={() => say(l.text, l.mood)} title={t('ai.speaking.replay')} className="shrink-0 text-plum opacity-60 hover:opacity-100">
                     <I.IconSound />
                   </button>
                 )}
@@ -215,7 +229,6 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
               )}
             </div>
           ))}
-          {phase === 'listening' && <p className="text-right text-sm italic text-mute">{heard || '…'}</p>}
           {phase === 'thinking' && <p className="text-sm text-mute">{t('ai.thinking')}</p>}
           <div ref={bottom} />
         </div>
@@ -261,6 +274,30 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
             </Button>
           </div>
         </div>
+      </div>
+    </div>
+  )
+}
+
+/* Lean on the speaking screen: every face is stacked and preloaded, the current one fades in, so his
+   emotion changes smoothly. He bobs while talking and tilts his ears while listening. */
+const STAGE_POSES: LeanPose[] = ['neutral', 'happy', 'sly', 'surprised', 'curious', 'angry']
+function LeanStage({ pose, phase }: { pose: LeanPose; phase: Phase }) {
+  const motion = phase === 'speaking' ? 'lean-talk' : phase === 'listening' ? 'lean-listen' : 'lean-breathe'
+  return (
+    <div className="relative my-2 grid h-[190px] w-full place-items-center md:h-[260px]">
+      <div className="absolute bottom-1 h-[150px] w-[150px] rounded-full bg-[#a593d6]/80 md:h-[210px] md:w-[210px]" />
+      <div className={`relative h-full w-full ${motion}`}>
+        {STAGE_POSES.map((p) => (
+          <img
+            key={p}
+            src={leanImage(p)}
+            alt={p === pose ? 'Lean' : ''}
+            aria-hidden={p !== pose}
+            draggable={false}
+            className={`pointer-events-none absolute bottom-0 left-1/2 h-[175px] w-auto -translate-x-1/2 select-none transition-all duration-300 ease-out md:h-[240px] ${p === pose ? 'scale-100 opacity-100' : 'scale-95 opacity-0'}`}
+          />
+        ))}
       </div>
     </div>
   )

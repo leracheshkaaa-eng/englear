@@ -34,8 +34,11 @@ export async function callFunction(path: string, options: RequestInit = {}) {
    2. Fallback: the browser's own speech synthesis with a consistently chosen
       voice (used for guests on new texts, offline, or before TTS is configured). */
 
-// Must match RATE in supabase/functions/tts/index.ts (voice + rate + text form the cache key).
+// Must match rateOf() in supabase/functions/tts/index.ts (voice + rate + text form the cache key).
 const TTS_RATE = 0.9
+/** Lean's own voice on the speaking screen (Google Chirp 3 HD), at normal speed. */
+export const LEAN_VOICE = 'en-US-Chirp3-HD-Puck'
+const rateOf = (voice: string) => (voice === LEAN_VOICE ? 1 : TTS_RATE)
 let accent: Accent = DEFAULT_ACCENT
 
 /** Use the voice of this accent (user_settings.accent) from now on. */
@@ -96,8 +99,9 @@ if (typeof window !== 'undefined') {
   for (const ev of ['pointerdown', 'touchend', 'keydown']) window.addEventListener(ev, onFirstTap, true)
 }
 
-/** Speak English text. `onEnd` fires once when playback ends, fails or is replaced. `rate` = speed, 1 is normal. */
-export function speak(text: string, onEnd?: () => void, rate = 1) {
+/** Speak English text. `onEnd` fires once when playback ends, fails or is replaced. `rate` = speed, 1 is normal.
+    `voice` overrides the accent's voice (Lean speaks with LEAN_VOICE). */
+export function speak(text: string, onEnd?: () => void, rate = 1, voice?: string) {
   speed = rate
   if (typeof window === 'undefined') return onEnd?.()
   unlockAudio() // we are inside the tap here
@@ -113,8 +117,9 @@ export function speak(text: string, onEnd?: () => void, rate = 1) {
   }
   currentEnd = end
   const seq = ++playSeq
-  playRecorded(clean, seq, end)
-    .catch(() => (seq === playSeq ? playCloud(clean, seq, end) : end()))
+  const v = voice ?? accent.ttsVoice
+  ;(voice ? Promise.reject(new Error('own voice')) : playRecorded(clean, seq, end))
+    .catch(() => (seq === playSeq ? playCloud(clean, v, seq, end) : end()))
     .catch(() => {
       if (seq === playSeq) speakWithBrowser(clean, end)
       else end()
@@ -162,20 +167,20 @@ function stopSpeech() {
   currentEnd?.()
 }
 
-async function ttsKey(text: string) {
-  const hash = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`${accent.ttsVoice}|${TTS_RATE}|${text}`))
+async function ttsKey(voice: string, text: string) {
+  const hash = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`${voice}|${rateOf(voice)}|${text}`))
   return Array.from(new Uint8Array(hash), (b) => b.toString(16).padStart(2, '0')).join('')
 }
 
-async function playCloud(text: string, seq: number, onEnd: () => void) {
+async function playCloud(text: string, voice: string, seq: number, onEnd: () => void) {
   if (cloudDisabled || noCloudAudio.has(text)) throw new Error('no cloud audio')
-  const cacheKey = `${accent.ttsVoice}|${text}`
-  let url = audioUrls.get(cacheKey) ?? `${TTS_FILES_URL}${await ttsKey(text)}.mp3`
+  const cacheKey = `${voice}|${text}`
+  let url = audioUrls.get(cacheKey) ?? `${TTS_FILES_URL}${await ttsKey(voice, text)}.mp3`
   try {
     await playUrl(url, seq, onEnd)
   } catch {
     if (seq !== playSeq) return onEnd()
-    url = await generateAudio(text) // not cached yet: create it once
+    url = await generateAudio(text, voice) // not cached yet: create it once
     await playUrl(url, seq, onEnd)
   }
   audioUrls.set(cacheKey, url)
@@ -199,7 +204,7 @@ async function playUrl(url: string, seq: number, onEnd: () => void) {
   }
 }
 
-async function generateAudio(text: string): Promise<string> {
+async function generateAudio(text: string, voice: string): Promise<string> {
   const { data } = await supabase.auth.getSession()
   const token = data.session?.access_token
   if (!token) {
@@ -209,7 +214,7 @@ async function generateAudio(text: string): Promise<string> {
   const res = await fetch(TTS_FUNCTION_URL, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}`, apikey: publicAnonKey },
-    body: JSON.stringify({ text, voice: accent.ttsVoice }),
+    body: JSON.stringify({ text, voice }),
   })
   if (res.status === 503) cloudDisabled = true
   if (!res.ok) throw new Error(`tts ${res.status}`)
@@ -265,11 +270,11 @@ export async function prewarmSpeech(texts: string[], onProgress?: (done: number,
     while (next < unique.length && !result.notConfigured) {
       const text = unique[next++]
       try {
-        const url = `${TTS_FILES_URL}${await ttsKey(text)}.mp3`
+        const url = `${TTS_FILES_URL}${await ttsKey(accent.ttsVoice, text)}.mp3`
         const head = await fetch(url, { method: 'HEAD' })
         if (head.ok) result.ready++
         else {
-          await generateAudio(text)
+          await generateAudio(text, accent.ttsVoice)
           result.created++
           result.ready++
         }

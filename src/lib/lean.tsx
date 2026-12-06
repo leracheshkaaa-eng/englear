@@ -18,6 +18,8 @@ import paw from '../assets/mascot/lean-paw.png'
 
 const POSES = { front, side, back, neutral, sly, happy, surprised, angry, lying, curious, paw }
 export type LeanPose = keyof typeof POSES
+/** The picture file of a pose (for stacking several poses and fading between them). */
+export const leanImage = (pose: LeanPose) => POSES[pose]
 
 export function Lean({
   pose = 'neutral',

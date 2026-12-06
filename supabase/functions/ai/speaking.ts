@@ -14,13 +14,24 @@ export const SCENARIOS: Record<string, string> = {
 export const MAX_TURNS = 16
 export const SESSION_MINUTES = 60
 
-export type Line = { role: 'lean' | 'learner'; text: string; said?: string; better?: string; why?: string }
+export type Line = { role: 'lean' | 'learner'; text: string; said?: string; better?: string; why?: string; mood?: Mood }
+
+/** Lean's face while he says a line (the pictures on the speaking screen). */
+export const MOODS = ['neutral', 'happy', 'sly', 'surprised', 'curious', 'angry'] as const
+export type Mood = (typeof MOODS)[number]
+export const moodOf = (m: unknown): Mood => (MOODS.includes(m as Mood) ? (m as Mood) : 'neutral')
 
 export const SPEAK_SCHEMA = {
   type: 'object',
   additionalProperties: false,
-  required: ['reply', 'said', 'better', 'why'],
-  properties: { reply: { type: 'string' }, said: { type: 'string' }, better: { type: 'string' }, why: { type: 'string' } },
+  required: ['reply', 'mood', 'said', 'better', 'why'],
+  properties: {
+    reply: { type: 'string' },
+    mood: { type: 'string', enum: [...MOODS] },
+    said: { type: 'string' },
+    better: { type: 'string' },
+    why: { type: 'string' },
+  },
 }
 
 export const FEEDBACK_SCHEMA = {
@@ -53,9 +64,12 @@ THIS IS A SPOKEN ROLE-PLAY
 Scene: ${SCENARIOS[o.scenario] ?? SCENARIOS.free}
 Learner: ${o.name || 'unknown'}, English level ${o.level} (CEFR), their language: ${o.lang}. Things they like: ${likes || 'not known'}.
 
-How to answer (your "reply" is read aloud by a text-to-speech voice):
+How to answer (your "reply" is read aloud by a natural voice, so write how a real person TALKS, not how a text is written):
 - Stay in the scene, in character as Lean. 1–2 short sentences, at most about 30 words. ${levelStyle(o.level)}.
-- Plain spoken English only: no Markdown, no emoji, no lists, no stage directions.
+- Sound like a person on a call, not an assistant: contractions (I'm, don't, gonna at B1+), small reactions before the answer ("Oh, nice.", "Wait, really?", "Hmm.", "Ha, okay."), an occasional filler ("well", "I mean", "y'know" at B2+), sometimes a short unfinished thought or a self-correction. Vary how you start — never two replies in a row with the same opener.
+- React to what they actually said first (a feeling, a joke, a follow-up), then move the scene on. No praise formulas ("Great job!", "Good answer!"), no repeating their sentence back to them.
+- Write for the ear: commas and full stops where you'd pause, "..." for a short hesitation, a question mark that sounds like a question. Plain words only: no Markdown, no emoji, no lists, no stage directions, no sound effects.
+- "mood": the face you make while saying this line — happy (pleased, laughing), sly (teasing, joking), surprised (didn't expect that), curious (asking, interested), angry (mock drama about a mistake — never really angry), neutral (calm). Pick what fits THIS line and change it as the talk goes.
 - Keep the conversation going: usually end with a question or something they must react to.
 - The learner's words come from speech recognition: ignore punctuation and capital letters, and quietly guess obvious recognition slips (words that sound alike). Never correct those.
 - If they speak their own language, say they don't understand, or are clearly stuck: say it again more simply, or offer two options to choose from.
@@ -85,7 +99,7 @@ ${SAFETY}`
 /** The conversation as API messages: Lean's lines are the assistant, the learner's lines the user. */
 export function toMessages(lines: Line[]) {
   const msgs: { role: 'user' | 'assistant'; content: string }[] = [{ role: 'user', content: '(The learner pressed "Start". Open the scene with one short line in character.)' }]
-  for (const l of lines) msgs.push({ role: l.role === 'lean' ? 'assistant' : 'user', content: l.role === 'lean' ? JSON.stringify({ reply: l.text, said: '', better: '', why: '' }) : l.text })
+  for (const l of lines) msgs.push({ role: l.role === 'lean' ? 'assistant' : 'user', content: l.role === 'lean' ? JSON.stringify({ reply: l.text, mood: l.mood ?? 'neutral', said: '', better: '', why: '' }) : l.text })
   return msgs
 }
 

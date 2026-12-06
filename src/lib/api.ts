@@ -1395,12 +1395,14 @@ export async function deleteConversation(id: string) {
 export const SPEAKING_SCENARIOS = ['free', 'cafe', 'friend', 'interview', 'airport', 'fandom'] as const
 export type SpeakingScenario = (typeof SPEAKING_SCENARIOS)[number]
 export type SpeakingFix = { said: string; better: string; why: string }
+/** Lean's face while he says a line (sent by the server with every reply). */
+export type SpeakingMood = 'neutral' | 'happy' | 'sly' | 'surprised' | 'curious' | 'angry'
 export type SpeakingFeedback = { summary: string; strengths: string[]; fixes: SpeakingFix[]; phrases: { phrase: string; meaning: string }[]; next: string }
 export function aiSpeakingStart(scenario: SpeakingScenario) {
-  return callAi<{ session_id: string; reply: string; turns_left: number } & AiPayment>({ action: 'speaking_start', scenario })
+  return callAi<{ session_id: string; reply: string; mood?: SpeakingMood; turns_left: number } & AiPayment>({ action: 'speaking_start', scenario })
 }
 export function aiSpeakingTurn(sessionId: string, text: string) {
-  return callAi<{ reply: string; fix: SpeakingFix | null; turns_left: number }>({ action: 'speaking_turn', session_id: sessionId, text })
+  return callAi<{ reply: string; mood?: SpeakingMood; fix: SpeakingFix | null; turns_left: number }>({ action: 'speaking_turn', session_id: sessionId, text })
 }
 export function aiSpeakingEnd(sessionId: string) {
   return callAi<{ feedback: SpeakingFeedback | null }>({ action: 'speaking_end', session_id: sessionId })
