@@ -1457,6 +1457,9 @@
     "vocabulary": "Słownictwo",
     "youAnswered": "twoja odpowiedź:",
     "review": "Przejrzyj temat",
-    "practiceWords": "Ćwicz czytanie i słuchanie"
+    "practiceWords": "Ćwicz czytanie i słuchanie",
+    "welcomeTitle": "Witaj, {{name}}!",
+    "welcomeIntro": "Sprawdźmy w około 5 minut twój poziom, żebym mógł dobrać odpowiednie lekcje. Możesz to pominąć i wybrać poziom sam.",
+    "skip": "Pomiń na razie"
   }
 }

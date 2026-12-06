@@ -46,6 +46,7 @@ function Shell() {
   const [boardId, setBoardId] = useState<string | null>(null) // open whiteboard
   const [studyId, setStudyId] = useState<string | null>(null) // open full lesson
   const [lessonBoardId, setLessonBoardId] = useState<string | null>(null) // board attached to the open lesson
+  const [placementWelcome, setPlacementWelcome] = useState(false) // the level test offered right after sign-up
   const [inboxUser, setInboxUser] = useState<string | null>(null) // admin: conversation to open
   const [tasksPreset, setTasksPreset] = useState<{ level: string; grammarId: string | null } | null>(null) // Tasks opened from a grammar topic
 
@@ -126,6 +127,7 @@ function Shell() {
     setStudyId(null)
     setTasksPreset(null)
     setInboxUser(null)
+    setPlacementWelcome(false)
     const path = v === 'boards' ? '/boards' : v === 'placement' ? '/test' : pageFromPath('/' + v) ? '/' + v : '/'
     if (location.pathname !== path) history.pushState({}, '', path)
     window.scrollTo(0, 0)
@@ -314,8 +316,19 @@ function Shell() {
         {view === 'admin' && role === 'admin' && <AdminDashboard onMessage={(id) => { setInboxUser(id); setView('inbox') }} />}
         {view === 'inbox' && userId && <Inbox openUser={inboxUser} />}
         {view === 'feedback' && userId && <Inbox tab="feedback" />}
-        {view === 'placement' && <PlacementTest go={(v) => go(v as View)} />}
-        {view === 'login' && <Login onClose={() => { reload(); setView('home') }} onOpenPage={go} />}
+        {view === 'placement' && <PlacementTest welcome={placementWelcome} go={(v) => go(v as View)} />}
+        {view === 'login' && (
+          <Login
+            onClose={(signedUp) => {
+              reload()
+              if (signedUp) {
+                go('placement')
+                setPlacementWelcome(true)
+              } else setView('home')
+            }}
+            onOpenPage={go}
+          />
+        )}
         {view === 'pricing' && <Pricing onStart={() => go('lessons')} />}
         {view === 'terms' && <Terms />}
         {view === 'refund' && <Refund />}

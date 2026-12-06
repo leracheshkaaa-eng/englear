@@ -1437,6 +1437,9 @@
     "vocabulary": "Wortschatz",
     "youAnswered": "deine Antwort:",
     "review": "Thema ansehen",
-    "practiceWords": "Lesen und Hören üben"
+    "practiceWords": "Lesen und Hören üben",
+    "welcomeTitle": "Willkommen, {{name}}!",
+    "welcomeIntro": "Lass uns in etwa 5 Minuten dein Niveau herausfinden, damit ich passende Lektionen vorschlagen kann. Du kannst das überspringen und dein Niveau selbst wählen.",
+    "skip": "Überspringen"
   }
 }

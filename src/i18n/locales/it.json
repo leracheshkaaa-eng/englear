@@ -1437,6 +1437,9 @@
     "vocabulary": "Lessico",
     "youAnswered": "la tua risposta:",
     "review": "Ripassa l’argomento",
-    "practiceWords": "Esercitati con lettura e ascolto"
+    "practiceWords": "Esercitati con lettura e ascolto",
+    "welcomeTitle": "Benvenuto, {{name}}!",
+    "welcomeIntro": "Scopriamo il tuo livello in circa 5 minuti, così posso suggerirti le lezioni giuste. Puoi saltare e scegliere il livello da solo.",
+    "skip": "Salta per ora"
   }
 }

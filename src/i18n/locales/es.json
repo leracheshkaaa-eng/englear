@@ -1437,6 +1437,9 @@
     "vocabulary": "Vocabulario",
     "youAnswered": "tu respuesta:",
     "review": "Repasar el tema",
-    "practiceWords": "Practicar lectura y comprensión auditiva"
+    "practiceWords": "Practicar lectura y comprensión auditiva",
+    "welcomeTitle": "¡Bienvenido, {{name}}!",
+    "welcomeIntro": "Vamos a averiguar tu nivel en unos 5 minutos para sugerirte las lecciones adecuadas. Puedes saltarlo y elegir tu nivel tú mismo.",
+    "skip": "Saltar por ahora"
   }
 }

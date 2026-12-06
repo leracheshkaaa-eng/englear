@@ -1437,6 +1437,9 @@
     "vocabulary": "Vocabulary",
     "youAnswered": "you answered",
     "review": "Review the topic",
-    "practiceWords": "Practice reading and listening"
+    "practiceWords": "Practice reading and listening",
+    "welcomeTitle": "Welcome, {{name}}!",
+    "welcomeIntro": "Let’s find your level in about 5 minutes, so I can suggest the right lessons. You can skip it and choose a level yourself.",
+    "skip": "Skip for now"
   }
 }

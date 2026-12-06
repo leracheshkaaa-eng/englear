@@ -1437,6 +1437,9 @@
     "vocabulary": "Vocabulaire",
     "youAnswered": "ta réponse :",
     "review": "Revoir le thème",
-    "practiceWords": "S’entraîner à la lecture et à l’écoute"
+    "practiceWords": "S’entraîner à la lecture et à l’écoute",
+    "welcomeTitle": "Bienvenue, {{name}} !",
+    "welcomeIntro": "Trouvons ton niveau en 5 minutes environ, pour que je te propose les bonnes leçons. Tu peux passer cette étape et choisir ton niveau toi-même.",
+    "skip": "Passer"
   }
 }

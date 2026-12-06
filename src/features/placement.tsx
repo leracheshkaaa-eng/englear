@@ -77,9 +77,10 @@ const shuffle = <T,>(a: T[]) => {
 
 type Stage = 'intro' | 'test' | 'result'
 
-export function PlacementTest({ go }: { go: (v: string) => void }) {
+/** `welcome`: shown right after sign-up — greets the new learner and can be skipped. */
+export function PlacementTest({ go, welcome = false }: { go: (v: string) => void; welcome?: boolean }) {
   const { t } = useTranslation()
-  const { userId, settings, updateSettings } = useAuth()
+  const { userId, profile, settings, updateSettings } = useAuth()
   const [stage, setStage] = useState<Stage>('intro')
   const [round, setRound] = useState(0) // a new shuffle for every attempt
   const [levelIdx, setLevelIdx] = useState(0)
@@ -157,18 +158,27 @@ export function PlacementTest({ go }: { go: (v: string) => void }) {
     return (
       <section className="mx-auto max-w-2xl px-6 pt-6 pb-24">
         <LeanSays pose="neutral" size={110}>
-          <span className="font-display text-2xl font-semibold">{t('placement.title')}</span>
+          <span className="font-display text-2xl font-semibold">
+            {welcome ? t('placement.welcomeTitle', { name: profile?.full_name ?? '' }) : t('placement.title')}
+          </span>
           <br />
-          <span className="text-mute">{t('placement.intro')}</span>
+          <span className="text-mute">{welcome ? t('placement.welcomeIntro') : t('placement.intro')}</span>
         </LeanSays>
         <ul className="mt-6 space-y-2 rounded-2xl border border-line bg-paper p-5 text-ink/80">
           <li>⏱ {t('placement.time')}</li>
           <li>📈 {t('placement.adaptive')}</li>
           <li>🤫 {t('placement.noHelp')}</li>
         </ul>
-        <Button onClick={start} className="mt-6 px-8 py-3 text-lg">
-          {t('placement.start')}
-        </Button>
+        <div className="mt-6 flex flex-wrap items-center gap-3">
+          <Button onClick={start} className="px-8 py-3 text-lg">
+            {t('placement.start')}
+          </Button>
+          {welcome && (
+            <Button variant="ghost" onClick={() => go('home')}>
+              {t('placement.skip')}
+            </Button>
+          )}
+        </div>
       </section>
     )
   }

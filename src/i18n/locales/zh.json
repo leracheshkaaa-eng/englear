@@ -1427,6 +1427,9 @@
     "vocabulary": "词汇",
     "youAnswered": "你的答案：",
     "review": "复习这个主题",
-    "practiceWords": "练习阅读和听力"
+    "practiceWords": "练习阅读和听力",
+    "welcomeTitle": "欢迎你，{{name}}！",
+    "welcomeIntro": "花大约 5 分钟测一下你的水平，我好为你推荐合适的课程。你也可以跳过，自己选择水平。",
+    "skip": "暂时跳过"
   }
 }

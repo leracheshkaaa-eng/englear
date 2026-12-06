@@ -8,11 +8,13 @@ import { Avatar, AvatarPicker, DEFAULT_AVATAR, avatarLabel } from '../lib/avatar
 import { LanguageSelect } from '../i18n/LanguageSelect'
 import { currentLanguage } from '../i18n'
 import { errorMessage } from '../i18n/errors'
+import { PLACEMENT_KEY } from '../lib/config'
 import { libraryTitle } from './flashcards'
 import { LEGAL } from '../lib/legal'
 import type { PublicPage } from './legal'
 
-export function Login({ onClose, onOpenPage }: { onClose?: () => void; onOpenPage?: (p: PublicPage) => void }) {
+/** `onClose(true)` after a new account was created (the app then offers the level test). */
+export function Login({ onClose, onOpenPage }: { onClose?: (signedUp?: boolean) => void; onOpenPage?: (p: PublicPage) => void }) {
   const { t } = useTranslation()
   const { signIn, signUp, sendPasswordReset } = useAuth()
   const [mode, setMode] = useState<'in' | 'up' | 'reset'>('in')
@@ -42,6 +44,13 @@ export function Login({ onClose, onOpenPage }: { onClose?: () => void; onOpenPag
           setErr(t('auth.nicknameRequired'))
           return
         }
+        // took the level test as a guest? its result is saved at sign-in, so don't offer it again
+        let tested = false
+        try {
+          tested = !!localStorage.getItem(PLACEMENT_KEY)
+        } catch {
+          /* no storage */
+        }
         // the language picked in the form (or detected) is the current UI language
         const { needsConfirmation } = await signUp({ email, password, nickname: nickname.trim(), avatar, interfaceLanguage: currentLanguage() })
         if (needsConfirmation) {
@@ -50,7 +59,7 @@ export function Login({ onClose, onOpenPage }: { onClose?: () => void; onOpenPag
           setInfo(t('auth.confirmEmail'))
           return
         }
-        onClose?.()
+        onClose?.(!tested)
       }
     } catch (e) {
       setErr(errorMessage(e))

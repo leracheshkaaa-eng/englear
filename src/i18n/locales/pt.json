@@ -1437,6 +1437,9 @@
     "vocabulary": "Vocabulário",
     "youAnswered": "sua resposta:",
     "review": "Revisar o tema",
-    "practiceWords": "Praticar leitura e compreensão oral"
+    "practiceWords": "Praticar leitura e compreensão oral",
+    "welcomeTitle": "Boas-vindas, {{name}}!",
+    "welcomeIntro": "Vamos descobrir seu nível em cerca de 5 minutos para eu sugerir as aulas certas. Você pode pular e escolher o nível sozinho.",
+    "skip": "Pular por enquanto"
   }
 }
