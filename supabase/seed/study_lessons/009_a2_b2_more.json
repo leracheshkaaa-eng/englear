@@ -1,0 +1,572 @@
+{
+  "package": "009_a2_b2_more",
+  "description": "Six new A2–B2 grammar topics and a full 50 minute lesson for each. Stages point to tasks by title: {\"lesson\": …} is a grammar set, {\"practice\": …} a reading/listening practice; the importer swaps them for ids.",
+  "topics": [
+    {
+      "code": "possessive-s",
+      "cefr": "A2",
+      "position": 252,
+      "titles": {
+        "en": "Possessives ('s, whose, mine)",
+        "ru": "Притяжательный падеж ('s, whose, mine)",
+        "uk": "Присвійний відмінок ('s, whose, mine)",
+        "de": "Besitzanzeige ('s, whose, mine)",
+        "fr": "La possession ('s, whose, mine)",
+        "es": "Posesivos ('s, whose, mine)",
+        "it": "I possessivi ('s, whose, mine)",
+        "pt": "Possessivos ('s, whose, mine)",
+        "pl": "Dzierżawczość ('s, whose, mine)",
+        "zh": "所有格（'s, whose, mine）",
+        "ja": "所有格（'s, whose, mine）"
+      }
+    },
+    {
+      "code": "some-any",
+      "cefr": "A2",
+      "position": 254,
+      "titles": {
+        "en": "Some and any",
+        "ru": "Some и any",
+        "uk": "Some і any",
+        "de": "Some und any",
+        "fr": "Some et any",
+        "es": "Some y any",
+        "it": "Some e any",
+        "pt": "Some e any",
+        "pl": "Some i any",
+        "zh": "Some 和 any",
+        "ja": "some と any"
+      }
+    },
+    {
+      "code": "present-perfect-continuous",
+      "cefr": "B1",
+      "position": 352,
+      "titles": {
+        "en": "Present perfect continuous",
+        "ru": "Present Perfect Continuous",
+        "uk": "Present Perfect Continuous",
+        "de": "Present Perfect Continuous",
+        "fr": "Le present perfect continuous",
+        "es": "Present perfect continuo",
+        "it": "Il present perfect continuous",
+        "pt": "Present perfect contínuo",
+        "pl": "Present Perfect Continuous",
+        "zh": "现在完成进行时",
+        "ja": "現在完了進行形"
+      }
+    },
+    {
+      "code": "question-tags",
+      "cefr": "B1",
+      "position": 354,
+      "titles": {
+        "en": "Question tags (isn't it?, don't you?)",
+        "ru": "Разделительные вопросы (isn't it?, don't you?)",
+        "uk": "Розділові питання (isn't it?, don't you?)",
+        "de": "Frageanhängsel (isn't it?, don't you?)",
+        "fr": "Les question tags (isn't it?, don't you?)",
+        "es": "Preguntas coletilla (isn't it?, don't you?)",
+        "it": "Le question tags (isn't it?, don't you?)",
+        "pt": "Question tags (isn't it?, don't you?)",
+        "pl": "Pytania rozłączne (isn't it?, don't you?)",
+        "zh": "反意疑问句（isn't it?, don't you?）",
+        "ja": "付加疑問文（isn't it?, don't you?）"
+      }
+    },
+    {
+      "code": "causative",
+      "cefr": "B2",
+      "position": 422,
+      "titles": {
+        "en": "Causative (have / get something done)",
+        "ru": "Каузатив (have / get something done)",
+        "uk": "Каузатив (have / get something done)",
+        "de": "Kausativ (have / get something done)",
+        "fr": "Le causatif (have / get something done)",
+        "es": "La causativa (have / get something done)",
+        "it": "Il causativo (have / get something done)",
+        "pt": "Causativo (have / get something done)",
+        "pl": "Konstrukcja kauzatywna (have / get something done)",
+        "zh": "使役结构（have / get something done）",
+        "ja": "使役構文（have / get something done）"
+      }
+    },
+    {
+      "code": "be-used-to",
+      "cefr": "B2",
+      "position": 424,
+      "titles": {
+        "en": "Used to, be used to, get used to",
+        "ru": "Used to, be used to, get used to",
+        "uk": "Used to, be used to, get used to",
+        "de": "Used to, be used to, get used to",
+        "fr": "Used to, be used to, get used to",
+        "es": "Used to, be used to, get used to",
+        "it": "Used to, be used to, get used to",
+        "pt": "Used to, be used to, get used to",
+        "pl": "Used to, be used to, get used to",
+        "zh": "Used to, be used to, get used to",
+        "ja": "used to / be used to / get used to"
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Whose is it?",
+      "description": "Talk about family, friends and things that belong to people with 's, whose, mine and yours.",
+      "cefr": "A2",
+      "topic": "Culture",
+      "duration": 50,
+      "position": 8,
+      "grammar": "possessive-s",
+      "stages": [
+        {
+          "kind": "warmup",
+          "title": "Lost property box",
+          "minutes": 5,
+          "teacher": "Put a few things on the table (a pen, keys, a scarf) or show pictures. Ask “Whose is this?” and let students guess.",
+          "body": "Look around the room. Find three things and say who they belong to.",
+          "examples": [
+            "This is Maria's bag.",
+            "That's the teacher's phone."
+          ]
+        },
+        {
+          "kind": "presentation",
+          "title": "'s, s' and whose",
+          "minutes": 12,
+          "teacher": "Show 's for one person and s' for plural nouns ending in -s. Contrast whose (owner) with who's (who is). Then show my → mine, your → yours.",
+          "body": "**One person:** Tom**'s** car, my mom**'s** job\n**Plural with -s:** my parent**s'** house, the girl**s'** room\n**Irregular plural:** the children**'s** toys, men**'s** shoes\n**Question:** **Whose** bag is this? — It's Anna's.\n**Pronouns (no noun after them):** mine, yours, his, hers, ours, theirs\nThis is **my** pen. → This pen is **mine**.\n⚠ No apostrophe in pronouns: yours, ours, its.",
+          "examples": [
+            "My sister's name is Kate.",
+            "My grandparents' house is near the sea.",
+            "Whose phone is ringing? — It's mine!",
+            "Is this coffee yours or hers?"
+          ]
+        },
+        {
+          "kind": "tasks",
+          "title": "Practice: possessives",
+          "minutes": 12,
+          "teacher": "Students do the set. For each answer ask: one owner or many?",
+          "body": "Choose or write the right form.",
+          "examples": [],
+          "task": {
+            "lesson": "Anna's Bag, Whose Is It?: Possessives"
+          }
+        },
+        {
+          "kind": "practice",
+          "title": "Reading: an email to a new friend",
+          "minutes": 10,
+          "teacher": "Read the email together. Students find every possessive ('s, my, his, her…) and say who the thing belongs to.",
+          "body": "Read the email and answer the questions.",
+          "examples": [],
+          "task": {
+            "practice": "An email to a new online friend"
+          }
+        },
+        {
+          "kind": "production",
+          "title": "My family tree",
+          "minutes": 8,
+          "teacher": "Pairs draw a simple family tree and ask each other questions with whose and 's.",
+          "body": "Tell your partner about your family. Use 's and whose.",
+          "examples": [
+            "My dad's brother is my uncle Igor.",
+            "Whose dog is that in the photo? — It's my cousin's."
+          ]
+        },
+        {
+          "kind": "homework",
+          "title": "Homework",
+          "minutes": 3,
+          "teacher": "Explain the homework.",
+          "body": "Write 8 sentences about your family and their things (my brother's car, my parents' apartment…).",
+          "examples": []
+        }
+      ]
+    },
+    {
+      "title": "What's in the fridge?",
+      "description": "Talk about food at home and in shops with some and any, and make polite offers and requests.",
+      "cefr": "A2",
+      "topic": "Culture",
+      "duration": 50,
+      "position": 9,
+      "grammar": "some-any",
+      "stages": [
+        {
+          "kind": "warmup",
+          "title": "Fridge check",
+          "minutes": 5,
+          "teacher": "Ask: What is in your fridge right now? Write the food words on the board.",
+          "body": "Name five things in your fridge at home.",
+          "examples": [
+            "There is some milk.",
+            "There are some eggs."
+          ]
+        },
+        {
+          "kind": "presentation",
+          "title": "Some or any?",
+          "minutes": 12,
+          "teacher": "Show the three rules: positive → some, negative and questions → any, offers and requests → some. Use countable and uncountable nouns.",
+          "body": "**Positive:** There is **some** cheese. There are **some** apples.\n**Negative:** There isn't **any** bread. We don't have **any** eggs.\n**Question:** Is there **any** juice? Do you have **any** brothers?\n**Offers and requests:** Would you like **some** tea? Can I have **some** water?\nSome and any go with uncountable nouns (milk) and plurals (eggs).",
+          "examples": [
+            "There's some soup in the pot.",
+            "We don't have any onions.",
+            "Are there any tomatoes?",
+            "Would you like some cake?"
+          ]
+        },
+        {
+          "kind": "tasks",
+          "title": "Practice: some and any",
+          "minutes": 12,
+          "teacher": "Students do the set. Ask them to name the sentence type each time: positive, negative, question or offer.",
+          "body": "Choose or write some or any.",
+          "examples": [],
+          "task": {
+            "lesson": "Some Milk, Any Eggs?: Some and Any"
+          }
+        },
+        {
+          "kind": "practice",
+          "title": "Listening: pancakes with Grandma",
+          "minutes": 10,
+          "teacher": "Play the dialogue. Students note what food is in the kitchen and what they need to buy.",
+          "body": "Listen to the dialogue and answer the questions.",
+          "examples": [],
+          "task": {
+            "practice": "Dialogue: pancakes with Grandma"
+          }
+        },
+        {
+          "kind": "production",
+          "title": "Shopping list",
+          "minutes": 8,
+          "teacher": "Pairs plan a dinner. One checks the “kitchen” (a picture or list) and the other asks questions.",
+          "body": "Plan a dinner with your partner. Ask and answer about the food you have.",
+          "examples": [
+            "Do we have any rice? — No, we don't have any.",
+            "Let's buy some chicken."
+          ]
+        },
+        {
+          "kind": "homework",
+          "title": "Homework",
+          "minutes": 3,
+          "teacher": "Explain the homework.",
+          "body": "Look in your fridge and write 8 sentences with some and any.",
+          "examples": []
+        }
+      ]
+    },
+    {
+      "title": "I've been doing it for months",
+      "description": "Talk about hobbies, skills and activities that started in the past and are still going on.",
+      "cefr": "B1",
+      "topic": "Culture",
+      "duration": 50,
+      "position": 8,
+      "grammar": "present-perfect-continuous",
+      "stages": [
+        {
+          "kind": "warmup",
+          "title": "New skills",
+          "minutes": 6,
+          "teacher": "Ask: What are you learning at the moment? How long have you been doing it? Collect answers on the board.",
+          "body": "Think of something you are learning now: a language, a sport, an instrument. When did you start?",
+          "examples": [
+            "I started yoga in March.",
+            "I'm learning to cook."
+          ]
+        },
+        {
+          "kind": "presentation",
+          "title": "Have been + -ing",
+          "minutes": 12,
+          "teacher": "Show the form and the two uses: duration up to now and a visible result of a recent activity. Contrast with the present perfect simple for results and state verbs.",
+          "body": "**Form:** have / has + **been** + verb-**ing**\nI **have been learning** Spanish for two years.\n**Duration:** How long **have you been waiting**? — For twenty minutes.\n**Recent activity with a result:** I'm tired. I**'ve been running**.\n**for** + period (for three days), **since** + start point (since Monday)\n**Simple vs continuous:** I've **read** three books (result, how many). I've **been reading** all day (activity).\n⚠ State verbs (know, like, have = own) don't take -ing: I've known her for years.",
+          "examples": [
+            "She has been playing the piano since she was six.",
+            "It's been raining all morning.",
+            "Why are you out of breath? — I've been running.",
+            "We've been living here for ten years."
+          ]
+        },
+        {
+          "kind": "tasks",
+          "title": "Practice: present perfect continuous",
+          "minutes": 12,
+          "teacher": "Students do the set. Ask them to say why for or since in each sentence.",
+          "body": "Choose or write the right forms.",
+          "examples": [],
+          "task": {
+            "lesson": "I've Been Waiting for Ages: Present Perfect Continuous"
+          }
+        },
+        {
+          "kind": "practice",
+          "title": "Listening: learning to skate",
+          "minutes": 10,
+          "teacher": "Play the podcast. Students note how long the speaker has been skating and what has changed.",
+          "body": "Listen to the podcast and answer the questions.",
+          "examples": [],
+          "task": {
+            "practice": "Podcast: learning to skate at 19"
+          }
+        },
+        {
+          "kind": "production",
+          "title": "How long…?",
+          "minutes": 8,
+          "teacher": "Students walk around and ask each other “How long have you been…?” Each finds the person who has been doing something the longest.",
+          "body": "Ask three classmates how long they have been doing their hobbies.",
+          "examples": [
+            "How long have you been playing guitar? — Since I was twelve.",
+            "I've been running for about a year."
+          ]
+        },
+        {
+          "kind": "homework",
+          "title": "Homework",
+          "minutes": 2,
+          "teacher": "Explain the homework.",
+          "body": "Write a short post (100 words) about a hobby you have been doing for a long time.",
+          "examples": []
+        }
+      ]
+    },
+    {
+      "title": "You're coming, aren't you?",
+      "description": "Check information, agree and keep a conversation going with question tags.",
+      "cefr": "B1",
+      "topic": "Culture",
+      "duration": 50,
+      "position": 9,
+      "grammar": "question-tags",
+      "stages": [
+        {
+          "kind": "warmup",
+          "title": "Small talk",
+          "minutes": 5,
+          "teacher": "Say a few lines with tags in a friendly voice: “Nice weather, isn't it?” Ask students where people use this kind of talk.",
+          "body": "When do you make small talk? With neighbors, at work, in a shop?",
+          "examples": [
+            "It's cold today, isn't it?",
+            "You're new here, aren't you?"
+          ]
+        },
+        {
+          "kind": "presentation",
+          "title": "Making tags",
+          "minutes": 12,
+          "teacher": "Show the rule: positive sentence → negative tag and vice versa. The tag uses the auxiliary from the sentence or do / does / did. Practice intonation: falling = I'm sure, rising = I'm asking.",
+          "body": "**Positive → negative:** You**'re** tired, **aren't you**?\n**Negative → positive:** She **doesn't** eat meat, **does she**?\n**No auxiliary? Use do / does / did:** You **live** here, **don't you**? They **went** home, **didn't they**?\n**Modals and perfect:** You **can** swim, **can't you**? He **has** left, **hasn't he**?\n**Special:** I'm late, **aren't I**? Let's go, **shall we**?\n**Intonation:** ↘ falling = I expect you to agree; ↗ rising = a real question.",
+          "examples": [
+            "It's a great party, isn't it?",
+            "You haven't seen my keys, have you?",
+            "He'll be here soon, won't he?",
+            "Let's order pizza, shall we?"
+          ]
+        },
+        {
+          "kind": "tasks",
+          "title": "Practice: question tags",
+          "minutes": 12,
+          "teacher": "Students do the set. Then they read three sentences aloud with falling and rising intonation.",
+          "body": "Choose or write the right tag.",
+          "examples": [],
+          "task": {
+            "lesson": "It's Cold, Isn't It?: Question Tags"
+          }
+        },
+        {
+          "kind": "practice",
+          "title": "Listening: a surprise party",
+          "minutes": 10,
+          "teacher": "Play the dialogue. Students catch the tags they hear and say what the friends are checking.",
+          "body": "Listen to the dialogue and answer the questions.",
+          "examples": [],
+          "task": {
+            "practice": "Dialogue: planning a surprise party"
+          }
+        },
+        {
+          "kind": "production",
+          "title": "What do I know about you?",
+          "minutes": 8,
+          "teacher": "Each student writes five things they think they know about a partner, then checks them with tags.",
+          "body": "Check five facts about your partner with question tags.",
+          "examples": [
+            "You have a sister, don't you?",
+            "You didn't grow up here, did you?"
+          ]
+        },
+        {
+          "kind": "homework",
+          "title": "Homework",
+          "minutes": 3,
+          "teacher": "Explain the homework.",
+          "body": "Write a short dialogue (10 lines) between two neighbors with at least five question tags.",
+          "examples": []
+        }
+      ]
+    },
+    {
+      "title": "Getting things done",
+      "description": "Talk about services and things other people do for you: have your hair cut, get your car fixed.",
+      "cefr": "B2",
+      "topic": "Places",
+      "duration": 50,
+      "position": 7,
+      "grammar": "causative",
+      "stages": [
+        {
+          "kind": "warmup",
+          "title": "Who does it?",
+          "minutes": 5,
+          "teacher": "Ask: Do you cut your own hair? Fix your own phone? Who does these things for you?",
+          "body": "Which of these do you do yourself, and which do you pay someone to do: cut your hair, clean your windows, fix your bike, paint your room?",
+          "examples": [
+            "I never cut my own hair.",
+            "My dad fixes our car himself."
+          ]
+        },
+        {
+          "kind": "presentation",
+          "title": "Have / get something done",
+          "minutes": 12,
+          "teacher": "Show the structure and that the focus is on the result, not on who did the work. Show it works in all tenses and also for bad experiences (had my bag stolen). Get is more informal.",
+          "body": "**Form:** have / get + **object** + **past participle**\nI **had my hair cut** yesterday. (= a hairdresser cut it)\n**All tenses:** I'm having my kitchen painted. / I'll get the TV repaired. / I've just had my eyes tested.\n**Bad experiences:** She **had her phone stolen** on the bus.\n**Get** = more informal: I need to **get my car serviced**.\n**Compare:** I cut my hair. (myself) vs I had my hair cut. (someone else did it)",
+          "examples": [
+            "We're having solar panels installed next week.",
+            "You should get that tooth checked.",
+            "He had his license taken away for speeding.",
+            "I've just had my phone screen replaced."
+          ]
+        },
+        {
+          "kind": "tasks",
+          "title": "Practice: causative",
+          "minutes": 12,
+          "teacher": "Students do the set. For each sentence ask: who actually does the work?",
+          "body": "Choose or write the right forms.",
+          "examples": [],
+          "task": {
+            "lesson": "I Had My Hair Cut: Causative Have and Get"
+          }
+        },
+        {
+          "kind": "practice",
+          "title": "Reading: a letter of complaint",
+          "minutes": 10,
+          "teacher": "Read the letter. Students find the problems the writer had and rewrite two of them with have something done.",
+          "body": "Read the letter and answer the questions.",
+          "examples": [],
+          "task": {
+            "practice": "A letter of complaint"
+          }
+        },
+        {
+          "kind": "production",
+          "title": "Moving into a new apartment",
+          "minutes": 8,
+          "teacher": "Pairs have just bought an old apartment. They make a list of everything they need to have done and decide the order.",
+          "body": "Plan with your partner what you need to have done in your new (old) apartment.",
+          "examples": [
+            "First we need to have the windows replaced.",
+            "Let's get the walls painted before the furniture arrives."
+          ]
+        },
+        {
+          "kind": "homework",
+          "title": "Homework",
+          "minutes": 3,
+          "teacher": "Explain the homework.",
+          "body": "Write 8 sentences about services you have had done or are going to have done this year.",
+          "examples": []
+        }
+      ]
+    },
+    {
+      "title": "Getting used to a new life",
+      "description": "Talk about changes, past habits and new routines with used to, be used to and get used to.",
+      "cefr": "B2",
+      "topic": "Places",
+      "duration": 50,
+      "position": 8,
+      "grammar": "be-used-to",
+      "stages": [
+        {
+          "kind": "warmup",
+          "title": "Big changes",
+          "minutes": 6,
+          "teacher": "Ask: Have you ever moved, changed school or started a new job? What was the hardest thing to get used to?",
+          "body": "Think of a big change in your life. What was strange at first?",
+          "examples": [
+            "When I moved to Berlin, the weather was hard for me.",
+            "At my new job everything was new."
+          ]
+        },
+        {
+          "kind": "presentation",
+          "title": "Three structures",
+          "minutes": 12,
+          "teacher": "Draw a timeline. Used to = past only. Be used to = normal for me now. Get used to = changing, becoming normal. After be / get used to: noun or -ing.",
+          "body": "**used to + verb** — past habit, not true now\nI **used to live** in a village. Did you **use to** play football?\n**be used to + noun / -ing** — it feels normal\nI**'m used to** getting up early. She **isn't used to** the noise.\n**get used to + noun / -ing** — becoming normal\nYou'll **get used to** driving on the left. I'm **getting used to** my new glasses.\n⚠ I'm used to **work** ✗ → I'm used to **working** ✓",
+          "examples": [
+            "I used to hate coffee, but now I love it.",
+            "I'm not used to such hot weather.",
+            "It took me a year to get used to the time difference.",
+            "We're slowly getting used to working from home."
+          ]
+        },
+        {
+          "kind": "tasks",
+          "title": "Practice: used to / be used to",
+          "minutes": 12,
+          "teacher": "Students do the set. For each sentence ask: past, now, or changing?",
+          "body": "Choose or write the right forms.",
+          "examples": [],
+          "task": {
+            "lesson": "I'm Used to It Now: Used to, Be Used to, Get Used to"
+          }
+        },
+        {
+          "kind": "practice",
+          "title": "Listening: working from home",
+          "minutes": 10,
+          "teacher": "Play the podcast. Students note what the speakers found hard and what they are used to now.",
+          "body": "Listen to the podcast and answer the questions.",
+          "examples": [],
+          "task": {
+            "practice": "Podcast: working from home"
+          }
+        },
+        {
+          "kind": "production",
+          "title": "Advice for a newcomer",
+          "minutes": 8,
+          "teacher": "Pairs: one is moving to the other's city. The local explains what the newcomer will have to get used to.",
+          "body": "Tell a newcomer what they will need to get used to in your city or country.",
+          "examples": [
+            "You'll have to get used to the traffic.",
+            "People here are used to eating dinner late."
+          ]
+        },
+        {
+          "kind": "homework",
+          "title": "Homework",
+          "minutes": 2,
+          "teacher": "Explain the homework.",
+          "body": "Write a blog post (120–150 words): “Things I had to get used to”.",
+          "examples": []
+        }
+      ]
+    }
+  ]
+}

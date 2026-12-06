@@ -1,0 +1,692 @@
+{
+  "package": "grammar-sets-7",
+  "description": "Six A2–B2 grammar sets: possessives, some/any, present perfect continuous, question tags, causative have, be/get used to.",
+  "lessons": [
+    {
+      "kind": "lesson",
+      "skill": "grammar",
+      "cefr": "A2",
+      "sequence": 156,
+      "grammar": "possessive-s",
+      "title": "Anna's Bag, Whose Is It?: Possessives",
+      "description": "Say who things belong to: Anna's, my parents', whose, mine, yours.",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "This is ___ phone.",
+          "options": [
+            "Tom's",
+            "Toms",
+            "Tom"
+          ],
+          "answer": "Tom's",
+          "explanation": "One person: name + 's."
+        },
+        {
+          "type": "choice",
+          "prompt": "My ___ house is very big. (two parents)",
+          "options": [
+            "parents'",
+            "parent's",
+            "parents's"
+          ],
+          "answer": "parents'",
+          "explanation": "Plural noun ending in -s: add only an apostrophe."
+        },
+        {
+          "type": "choice",
+          "prompt": "___ jacket is this? — It's Lisa's.",
+          "options": [
+            "Whose",
+            "Who's",
+            "Who"
+          ],
+          "answer": "Whose",
+          "explanation": "Whose asks about the owner. Who's = who is."
+        },
+        {
+          "type": "choice",
+          "prompt": "Is this your pen? — Yes, it's ___.",
+          "options": [
+            "mine",
+            "my",
+            "me"
+          ],
+          "answer": "mine",
+          "explanation": "Mine is used without a noun after it."
+        },
+        {
+          "type": "fill",
+          "prompt": "The ___ toys are on the floor. (children)",
+          "answer": "children's",
+          "explanation": "Irregular plural without -s: add 's."
+        },
+        {
+          "type": "fill",
+          "prompt": "That isn't my coffee. It's ___ (she).",
+          "answer": "hers",
+          "explanation": "Hers stands alone, without a noun."
+        },
+        {
+          "type": "choice",
+          "prompt": "This bike is ___. (we)",
+          "options": [
+            "ours",
+            "our",
+            "our's"
+          ],
+          "answer": "ours",
+          "explanation": "Ours, never our's."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "“The cat's food is in the kitchen” is a correct sentence.",
+          "answer": "true",
+          "explanation": "The cat's food = the food of the cat."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "“Is this book your's?” is a correct sentence.",
+          "answer": "false",
+          "explanation": "Possessive pronouns have no apostrophe: yours."
+        },
+        {
+          "type": "order",
+          "prompt": "",
+          "order": [
+            "Whose",
+            "keys",
+            "are",
+            "on",
+            "the",
+            "table"
+          ],
+          "explanation": "Whose + noun + verb."
+        },
+        {
+          "type": "match",
+          "prompt": "Match the adjective with the pronoun.",
+          "pairs": {
+            "my": "mine",
+            "your": "yours",
+            "their": "theirs"
+          },
+          "explanation": "Possessive pronouns replace adjective + noun."
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "skill": "grammar",
+      "cefr": "A2",
+      "sequence": 157,
+      "grammar": "some-any",
+      "title": "Some Milk, Any Eggs?: Some and Any",
+      "description": "Use some in positive sentences and offers, any in questions and negatives.",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "There is ___ milk in the fridge.",
+          "options": [
+            "some",
+            "any",
+            "a"
+          ],
+          "answer": "some",
+          "explanation": "Positive sentence: some."
+        },
+        {
+          "type": "choice",
+          "prompt": "Are there ___ eggs?",
+          "options": [
+            "any",
+            "some",
+            "a"
+          ],
+          "answer": "any",
+          "explanation": "Question: usually any."
+        },
+        {
+          "type": "choice",
+          "prompt": "We don't have ___ bread.",
+          "options": [
+            "any",
+            "some",
+            "no"
+          ],
+          "answer": "any",
+          "explanation": "Negative with don't: any."
+        },
+        {
+          "type": "choice",
+          "prompt": "Would you like ___ tea?",
+          "options": [
+            "some",
+            "any",
+            "a"
+          ],
+          "answer": "some",
+          "explanation": "Offers use some."
+        },
+        {
+          "type": "fill",
+          "prompt": "I need ___ help with my homework. Can you help me?",
+          "answer": "some",
+          "explanation": "Requests and positive sentences: some."
+        },
+        {
+          "type": "fill",
+          "prompt": "There aren't ___ chairs in the room.",
+          "answer": "any",
+          "explanation": "Negative: any."
+        },
+        {
+          "type": "choice",
+          "prompt": "Can I have ___ water, please?",
+          "options": [
+            "some",
+            "any",
+            "many"
+          ],
+          "answer": "some",
+          "explanation": "Requests use some."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "“I haven't got some money” is a correct sentence.",
+          "answer": "false",
+          "explanation": "Negative: I haven't got any money."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "“Is there any sugar?” is a correct sentence.",
+          "answer": "true",
+          "explanation": "Questions use any."
+        },
+        {
+          "type": "order",
+          "prompt": "",
+          "order": [
+            "There",
+            "are",
+            "some",
+            "apples",
+            "in",
+            "the",
+            "bag"
+          ],
+          "explanation": "Positive sentence: some + plural noun."
+        },
+        {
+          "type": "match",
+          "prompt": "Match the sentence start with the ending.",
+          "pairs": {
+            "Would you like": "some cake?",
+            "We haven't got": "any juice.",
+            "There is": "some cheese."
+          },
+          "explanation": "Offers and positives take some, negatives take any."
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "skill": "grammar",
+      "cefr": "B1",
+      "sequence": 158,
+      "grammar": "present-perfect-continuous",
+      "title": "I've Been Waiting for Ages: Present Perfect Continuous",
+      "description": "Talk about actions that started in the past and are still going on, or just stopped.",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "I ___ English for three years.",
+          "options": [
+            "have been learning",
+            "am learning",
+            "learned"
+          ],
+          "answer": "have been learning",
+          "explanation": "Started in the past, still going on: have been + -ing."
+        },
+        {
+          "type": "choice",
+          "prompt": "How long ___ for the bus?",
+          "options": [
+            "have you been waiting",
+            "are you waiting",
+            "do you wait"
+          ],
+          "answer": "have you been waiting",
+          "explanation": "How long + present perfect continuous."
+        },
+        {
+          "type": "choice",
+          "prompt": "She's tired because she ___ all day.",
+          "options": [
+            "has been working",
+            "works",
+            "is working"
+          ],
+          "answer": "has been working",
+          "explanation": "The result (tired) is visible now."
+        },
+        {
+          "type": "fill",
+          "prompt": "It ___ (rain) since this morning.",
+          "answer": "has been raining",
+          "explanation": "He / she / it + has been + -ing."
+        },
+        {
+          "type": "fill",
+          "prompt": "We ___ (live) here since 2020.",
+          "answer": "have been living",
+          "explanation": "Since + start point."
+        },
+        {
+          "type": "choice",
+          "prompt": "I have been reading this book ___ two weeks.",
+          "options": [
+            "for",
+            "since",
+            "from"
+          ],
+          "answer": "for",
+          "explanation": "For + a period of time."
+        },
+        {
+          "type": "choice",
+          "prompt": "Your hands are dirty! What ___?",
+          "options": [
+            "have you been doing",
+            "have you done",
+            "do you do"
+          ],
+          "answer": "have you been doing",
+          "explanation": "Asking about a recent activity that explains a result."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "“I have been knowing her for years” is a correct sentence.",
+          "answer": "false",
+          "explanation": "Know is a state verb: I have known her for years."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "“They have been playing football since two o'clock” is a correct sentence.",
+          "answer": "true",
+          "explanation": "Since + a point in time."
+        },
+        {
+          "type": "order",
+          "prompt": "",
+          "order": [
+            "How",
+            "long",
+            "have",
+            "you",
+            "been",
+            "learning",
+            "to",
+            "drive"
+          ],
+          "explanation": "How long + have + subject + been + -ing."
+        },
+        {
+          "type": "match",
+          "prompt": "Match the question with the answer.",
+          "pairs": {
+            "How long have you been waiting?": "For twenty minutes.",
+            "Why are you so wet?": "I've been running in the rain.",
+            "Since when has it been snowing?": "Since last night."
+          },
+          "explanation": "Present perfect continuous for duration and visible results."
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "skill": "grammar",
+      "cefr": "B1",
+      "sequence": 159,
+      "grammar": "question-tags",
+      "title": "It's Cold, Isn't It?: Question Tags",
+      "description": "Check information and keep a conversation going with short tags at the end.",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "You're from Spain, ___?",
+          "options": [
+            "aren't you",
+            "are you",
+            "don't you"
+          ],
+          "answer": "aren't you",
+          "explanation": "Positive sentence → negative tag."
+        },
+        {
+          "type": "choice",
+          "prompt": "She doesn't eat meat, ___?",
+          "options": [
+            "does she",
+            "doesn't she",
+            "is she"
+          ],
+          "answer": "does she",
+          "explanation": "Negative sentence → positive tag."
+        },
+        {
+          "type": "choice",
+          "prompt": "They went to the party, ___?",
+          "options": [
+            "didn't they",
+            "weren't they",
+            "don't they"
+          ],
+          "answer": "didn't they",
+          "explanation": "Past simple → did in the tag."
+        },
+        {
+          "type": "fill",
+          "prompt": "You can swim, ___?",
+          "answer": "can't you",
+          "explanation": "Modal verb is repeated in the tag."
+        },
+        {
+          "type": "fill",
+          "prompt": "He has finished, ___?",
+          "answer": "hasn't he",
+          "explanation": "Present perfect → has in the tag."
+        },
+        {
+          "type": "choice",
+          "prompt": "I'm late, ___?",
+          "options": [
+            "aren't I",
+            "amn't I",
+            "am not I"
+          ],
+          "answer": "aren't I",
+          "explanation": "Special form: I'm… aren't I?"
+        },
+        {
+          "type": "choice",
+          "prompt": "Let's go to the beach, ___?",
+          "options": [
+            "shall we",
+            "will we",
+            "don't we"
+          ],
+          "answer": "shall we",
+          "explanation": "Let's… shall we?"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "“It isn't raining, is it?” is a correct sentence.",
+          "answer": "true",
+          "explanation": "Negative sentence, positive tag."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "“You like coffee, don't you like?” is a correct sentence.",
+          "answer": "false",
+          "explanation": "The tag has only the auxiliary and pronoun: don't you?"
+        },
+        {
+          "type": "order",
+          "prompt": "",
+          "order": [
+            "Mia",
+            "will",
+            "call",
+            "later",
+            "won't",
+            "she"
+          ],
+          "explanation": "Will → won't in the tag."
+        },
+        {
+          "type": "match",
+          "prompt": "Match the sentence with its tag.",
+          "pairs": {
+            "It's a nice day,": "isn't it?",
+            "You haven't seen Ben,": "have you?",
+            "She plays tennis,": "doesn't she?"
+          },
+          "explanation": "Use the same auxiliary, opposite polarity."
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "skill": "grammar",
+      "cefr": "B2",
+      "sequence": 160,
+      "grammar": "causative",
+      "title": "I Had My Hair Cut: Causative Have and Get",
+      "description": "Say that someone else does a service for you: have / get something done.",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "I ___ my car repaired last week.",
+          "options": [
+            "had",
+            "made",
+            "did"
+          ],
+          "answer": "had",
+          "explanation": "Have + object + past participle."
+        },
+        {
+          "type": "choice",
+          "prompt": "She is going to ___ her nails done tomorrow.",
+          "options": [
+            "have",
+            "make",
+            "do"
+          ],
+          "answer": "have",
+          "explanation": "Future plan: going to have something done."
+        },
+        {
+          "type": "fill",
+          "prompt": "We need to have the roof ___ (fix) before winter.",
+          "answer": "fixed",
+          "explanation": "Have + object + past participle."
+        },
+        {
+          "type": "choice",
+          "prompt": "Where do you usually get your hair ___?",
+          "options": [
+            "cut",
+            "to cut",
+            "cutting"
+          ],
+          "answer": "cut",
+          "explanation": "Get + object + past participle."
+        },
+        {
+          "type": "fill",
+          "prompt": "They are having their kitchen ___ (paint) at the moment.",
+          "answer": "painted",
+          "explanation": "Continuous form: having + object + past participle."
+        },
+        {
+          "type": "choice",
+          "prompt": "He had his wallet ___ on the train.",
+          "options": [
+            "stolen",
+            "steal",
+            "stealing"
+          ],
+          "answer": "stolen",
+          "explanation": "Causative form for something bad that happened to you."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "“I cut my hair at the hairdresser's” means I did it myself.",
+          "answer": "true",
+          "explanation": "Without causative it sounds as if you did it yourself; say I had my hair cut."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "“I'm getting my eyes test tomorrow” is a correct sentence.",
+          "answer": "false",
+          "explanation": "Past participle: getting my eyes tested."
+        },
+        {
+          "type": "order",
+          "prompt": "",
+          "order": [
+            "You",
+            "should",
+            "have",
+            "your",
+            "teeth",
+            "checked",
+            "twice",
+            "a",
+            "year"
+          ],
+          "explanation": "Should + have + object + past participle."
+        },
+        {
+          "type": "choice",
+          "prompt": "I've just ___ my phone screen replaced.",
+          "options": [
+            "had",
+            "have",
+            "got to"
+          ],
+          "answer": "had",
+          "explanation": "Present perfect: have had something done."
+        },
+        {
+          "type": "match",
+          "prompt": "Match the service with the place.",
+          "pairs": {
+            "have your hair cut": "at a hairdresser's",
+            "have your car serviced": "at a garage",
+            "have your eyes tested": "at an optician's"
+          },
+          "explanation": "Services done by professionals."
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "skill": "grammar",
+      "cefr": "B2",
+      "sequence": 161,
+      "grammar": "be-used-to",
+      "title": "I'm Used to It Now: Used to, Be Used to, Get Used to",
+      "description": "Tell apart past habits (used to do) and being familiar with something (be / get used to doing).",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "I ___ getting up early. I do it every day.",
+          "options": [
+            "am used to",
+            "used to",
+            "use to"
+          ],
+          "answer": "am used to",
+          "explanation": "Be used to + -ing = it is normal for me."
+        },
+        {
+          "type": "choice",
+          "prompt": "When I was a child, I ___ live in a village.",
+          "options": [
+            "used to",
+            "was used to",
+            "am used to"
+          ],
+          "answer": "used to",
+          "explanation": "Past habit or state: used to + verb."
+        },
+        {
+          "type": "choice",
+          "prompt": "It took me months to ___ driving on the left.",
+          "options": [
+            "get used to",
+            "used to",
+            "be use to"
+          ],
+          "answer": "get used to",
+          "explanation": "Get used to = the process of becoming familiar."
+        },
+        {
+          "type": "fill",
+          "prompt": "She isn't used to ___ (work) at night.",
+          "answer": "working",
+          "explanation": "Be used to + -ing form."
+        },
+        {
+          "type": "fill",
+          "prompt": "You'll soon get used to ___ (live) in a big city.",
+          "answer": "living",
+          "explanation": "Get used to + -ing form."
+        },
+        {
+          "type": "choice",
+          "prompt": "Did you ___ have long hair?",
+          "options": [
+            "use to",
+            "used to",
+            "using to"
+          ],
+          "answer": "use to",
+          "explanation": "Questions with did: use to (no -d)."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "“I'm used to drive on the right” is a correct sentence.",
+          "answer": "false",
+          "explanation": "Be used to + -ing: I'm used to driving."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "“He used to smoke, but he stopped” describes a past habit.",
+          "answer": "true",
+          "explanation": "Used to + verb = something that was true in the past but not now."
+        },
+        {
+          "type": "order",
+          "prompt": "",
+          "order": [
+            "I",
+            "am",
+            "getting",
+            "used",
+            "to",
+            "the",
+            "cold",
+            "weather"
+          ],
+          "explanation": "Get used to + noun."
+        },
+        {
+          "type": "choice",
+          "prompt": "At first the noise was terrible, but now we ___ it.",
+          "options": [
+            "are used to",
+            "used to",
+            "use to"
+          ],
+          "answer": "are used to",
+          "explanation": "Now familiar: be used to + noun."
+        },
+        {
+          "type": "match",
+          "prompt": "Match the form with its meaning.",
+          "pairs": {
+            "used to do": "a past habit",
+            "be used to doing": "it feels normal now",
+            "get used to doing": "it is becoming normal"
+          },
+          "explanation": "Three different structures."
+        }
+      ]
+    }
+  ]
+}
