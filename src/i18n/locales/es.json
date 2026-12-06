@@ -1428,6 +1428,15 @@
       "B2": "Puedes hablar de muchos temas y seguir conversaciones reales. Las lecciones B2 trabajan la precisión y un lenguaje más rico.",
       "C1": "Usas el inglés con soltura en el trabajo y los estudios. Las lecciones C1 pulen el estilo, los matices y las estructuras complejas.",
       "C2": "Tu inglés está cerca del de un nativo. Los materiales C2 lo mantendrán en forma."
-    }
+    },
+    "noMistakes": "¡Ni un solo error, impresionante!",
+    "gapsTitle": "Lagunas",
+    "gapsHint": "Errores en niveles que superaste: conviene repasarlos primero.",
+    "nextTitle": "Tu siguiente paso",
+    "nextHint": "Temas del nivel donde se detuvo la prueba: apréndelos a continuación.",
+    "vocabulary": "Vocabulario",
+    "youAnswered": "tu respuesta:",
+    "review": "Repasar el tema",
+    "practiceWords": "Practicar lectura y comprensión auditiva"
   }
 }

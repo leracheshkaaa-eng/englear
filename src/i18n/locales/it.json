@@ -1428,6 +1428,15 @@
       "B2": "Sai discutere di molti argomenti e seguire conversazioni reali. Le lezioni B2 puntano su precisione e lessico più ricco.",
       "C1": "Usi l’inglese con disinvoltura per lavoro e studio. Le lezioni C1 rifiniscono stile, sfumature e strutture complesse.",
       "C2": "Il tuo inglese è vicino a quello di un madrelingua. I materiali C2 lo terranno allenato."
-    }
+    },
+    "noMistakes": "Nessun errore, complimenti!",
+    "gapsTitle": "Lacune",
+    "gapsHint": "Errori nei livelli che hai superato: conviene sistemarli per primi.",
+    "nextTitle": "Il tuo prossimo passo",
+    "nextHint": "Argomenti del livello in cui il test si è fermato: da studiare adesso.",
+    "vocabulary": "Lessico",
+    "youAnswered": "la tua risposta:",
+    "review": "Ripassa l’argomento",
+    "practiceWords": "Esercitati con lettura e ascolto"
   }
 }

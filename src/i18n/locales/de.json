@@ -1428,6 +1428,15 @@
       "B2": "Du kannst über viele Themen sprechen und echten Gesprächen folgen. B2-Lektionen setzen auf Genauigkeit und reichere Sprache.",
       "C1": "Du nutzt Englisch flexibel für Arbeit und Studium. C1-Lektionen verfeinern Stil, Nuancen und komplexe Strukturen.",
       "C2": "Dein Englisch ist fast muttersprachlich. C2-Material hält es in Form."
-    }
+    },
+    "noMistakes": "Kein einziger Fehler — beeindruckend!",
+    "gapsTitle": "Lücken",
+    "gapsHint": "Fehler auf Niveaus, die du bestanden hast — schnelle Erfolge, die du zuerst angehen solltest.",
+    "nextTitle": "Dein nächster Schritt",
+    "nextHint": "Themen des Niveaus, bei dem der Test endete — die lernst du als Nächstes.",
+    "vocabulary": "Wortschatz",
+    "youAnswered": "deine Antwort:",
+    "review": "Thema ansehen",
+    "practiceWords": "Lesen und Hören üben"
   }
 }

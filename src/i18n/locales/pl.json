@@ -1448,6 +1448,15 @@
       "B2": "Potrafisz rozmawiać na wiele tematów i rozumieć prawdziwe rozmowy. Lekcje B2 skupiają się na precyzji i bogatszym języku.",
       "C1": "Swobodnie używasz angielskiego w pracy i na studiach. Lekcje C1 szlifują styl, niuanse i złożone konstrukcje.",
       "C2": "Twój angielski jest bliski poziomowi rodzimego użytkownika. Materiały C2 pomogą utrzymać formę."
-    }
+    },
+    "noMistakes": "Ani jednego błędu — imponujące!",
+    "gapsTitle": "Luki",
+    "gapsHint": "Błędy na poziomach, które zaliczyłeś(-aś) — warto je poprawić w pierwszej kolejności.",
+    "nextTitle": "Twój następny krok",
+    "nextHint": "Tematy z poziomu, na którym test się zatrzymał — tego warto nauczyć się dalej.",
+    "vocabulary": "Słownictwo",
+    "youAnswered": "twoja odpowiedź:",
+    "review": "Przejrzyj temat",
+    "practiceWords": "Ćwicz czytanie i słuchanie"
   }
 }

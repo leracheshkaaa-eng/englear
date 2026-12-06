@@ -1,9 +1,11 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
+import * as api from '../lib/api'
 import { useTranslation } from 'react-i18next'
 import { useAuth } from '../lib/auth'
 import { CEFR_LEVELS, PLACEMENT_KEY, type CefrLevel } from '../lib/config'
 import { LeanSays } from '../lib/lean'
-import { Button } from '../lib/ui'
+import { Badge, Button } from '../lib/ui'
+import { openGrammarTopic } from './study'
 
 /* ============================================================
    Placement test: an optional, short check of the learner's level.
@@ -13,49 +15,50 @@ import { Button } from '../lib/ui'
    A guest's result is kept in this browser and saved to the account after signing in.
    ============================================================ */
 
-type Q = { q: string; options: string[]; answer: string }
+/** `topic` is a grammar topic code; questions without one check vocabulary. */
+type Q = { q: string; options: string[]; answer: string; topic?: string }
 
 // The first option is the right one; options are shuffled when the test starts.
 const QUESTIONS: Record<CefrLevel, Q[]> = {
   A1: [
-    { q: 'She ___ a teacher.', options: ['is', 'are', 'am'], answer: 'is' },
-    { q: 'I ___ coffee every morning.', options: ['drink', 'drinks', 'drinking'], answer: 'drink' },
-    { q: 'There ___ two cats in the garden.', options: ['are', 'is', 'be'], answer: 'are' },
-    { q: 'Where ___ you from?', options: ['are', 'is', 'do'], answer: 'are' },
-    { q: 'This is my sister. ___ name is Anna.', options: ['Her', 'She', 'His'], answer: 'Her' },
+    { q: 'She ___ a teacher.', options: ['is', 'are', 'am'], answer: 'is', topic: 'to-be' },
+    { q: 'I ___ coffee every morning.', options: ['drink', 'drinks', 'drinking'], answer: 'drink', topic: 'present-simple' },
+    { q: 'There ___ two cats in the garden.', options: ['are', 'is', 'be'], answer: 'are', topic: 'there-is-are' },
+    { q: 'Where ___ you from?', options: ['are', 'is', 'do'], answer: 'are', topic: 'to-be' },
+    { q: 'This is my sister. ___ name is Anna.', options: ['Her', 'She', 'His'], answer: 'Her', topic: 'possessive-adjectives' },
   ],
   A2: [
-    { q: 'Yesterday we ___ to the beach.', options: ['went', 'go', 'have gone'], answer: 'went' },
-    { q: 'My brother is ___ than me.', options: ['taller', 'more tall', 'tallest'], answer: 'taller' },
-    { q: 'Look outside! It ___.', options: ['is raining', 'rains', 'rain'], answer: 'is raining' },
-    { q: 'We don’t have ___ milk left.', options: ['any', 'some', 'many'], answer: 'any' },
-    { q: 'I’m ___ to visit my grandparents next weekend.', options: ['going', 'will', 'go'], answer: 'going' },
+    { q: 'Yesterday we ___ to the beach.', options: ['went', 'go', 'have gone'], answer: 'went', topic: 'past-simple' },
+    { q: 'My brother is ___ than me.', options: ['taller', 'more tall', 'tallest'], answer: 'taller', topic: 'comparatives' },
+    { q: 'Look outside! It ___.', options: ['is raining', 'rains', 'rain'], answer: 'is raining', topic: 'present-continuous' },
+    { q: 'We don’t have ___ milk left.', options: ['any', 'some', 'many'], answer: 'any', topic: 'some-any' },
+    { q: 'I’m ___ to visit my grandparents next weekend.', options: ['going', 'will', 'go'], answer: 'going', topic: 'going-to' },
   ],
   B1: [
-    { q: 'I ___ in this city since 2018.', options: ['have lived', 'live', 'am living'], answer: 'have lived' },
-    { q: 'If it rains tomorrow, we ___ at home.', options: ['will stay', 'would stay', 'stayed'], answer: 'will stay' },
-    { q: 'The old bridge ___ in 1890.', options: ['was built', 'built', 'has built'], answer: 'was built' },
-    { q: 'When I was a child, I ___ play outside every day.', options: ['used to', 'use to', 'was used to'], answer: 'used to' },
+    { q: 'I ___ in this city since 2018.', options: ['have lived', 'live', 'am living'], answer: 'have lived', topic: 'present-perfect' },
+    { q: 'If it rains tomorrow, we ___ at home.', options: ['will stay', 'would stay', 'stayed'], answer: 'will stay', topic: 'first-conditional' },
+    { q: 'The old bridge ___ in 1890.', options: ['was built', 'built', 'has built'], answer: 'was built', topic: 'passive-basic' },
+    { q: 'When I was a child, I ___ play outside every day.', options: ['used to', 'use to', 'was used to'], answer: 'used to', topic: 'used-to' },
     { q: 'Can you do me a ___? I need help with this box.', options: ['favor', 'help', 'service'], answer: 'favor' },
   ],
   B2: [
-    { q: 'If I had known about the party, I ___.', options: ['would have come', 'would come', 'had come'], answer: 'would have come' },
-    { q: 'By the time we arrived, the movie ___.', options: ['had already started', 'already started', 'has already started'], answer: 'had already started' },
-    { q: 'He must ___ his keys at work — they’re not here.', options: ['have left', 'leave', 'left'], answer: 'have left' },
-    { q: 'I wish I ___ more free time.', options: ['had', 'have', 'will have'], answer: 'had' },
+    { q: 'If I had known about the party, I ___.', options: ['would have come', 'would come', 'had come'], answer: 'would have come', topic: 'third-conditional' },
+    { q: 'By the time we arrived, the movie ___.', options: ['had already started', 'already started', 'has already started'], answer: 'had already started', topic: 'past-perfect' },
+    { q: 'He must ___ his keys at work — they’re not here.', options: ['have left', 'leave', 'left'], answer: 'have left', topic: 'modals-deduction' },
+    { q: 'I wish I ___ more free time.', options: ['had', 'have', 'will have'], answer: 'had', topic: 'wish' },
     { q: 'The meeting was ___ because the manager was sick.', options: ['called off', 'called up', 'called out'], answer: 'called off' },
   ],
   C1: [
-    { q: 'Not only ___ late, but he also forgot the documents.', options: ['was he', 'he was', 'he has been'], answer: 'was he' },
-    { q: '___ the bad weather, the festival was a great success.', options: ['Despite', 'Although', 'However'], answer: 'Despite' },
-    { q: 'The new factory is expected ___ hundreds of jobs.', options: ['to create', 'creating', 'that it creates'], answer: 'to create' },
-    { q: 'You ___ have bought milk — we already had two bottles.', options: ['needn’t', 'mustn’t', 'couldn’t'], answer: 'needn’t' },
+    { q: 'Not only ___ late, but he also forgot the documents.', options: ['was he', 'he was', 'he has been'], answer: 'was he', topic: 'inversion' },
+    { q: '___ the bad weather, the festival was a great success.', options: ['Despite', 'Although', 'However'], answer: 'Despite', topic: 'concession' },
+    { q: 'The new factory is expected ___ hundreds of jobs.', options: ['to create', 'creating', 'that it creates'], answer: 'to create', topic: 'passive-reporting' },
+    { q: 'You ___ have bought milk — we already had two bottles.', options: ['needn’t', 'mustn’t', 'couldn’t'], answer: 'needn’t', topic: 'past-modals' },
     { q: 'Her argument was so ___ that nobody could disagree.', options: ['compelling', 'compulsory', 'complacent'], answer: 'compelling' },
   ],
   C2: [
-    { q: 'Little ___ that this decision would change everything.', options: ['did they realize', 'they realized', 'they did realize'], answer: 'did they realize' },
-    { q: 'The proposal, ___ merits were obvious, was nonetheless rejected.', options: ['whose', 'which', 'whom'], answer: 'whose' },
-    { q: 'It’s high time we ___ something about the noise.', options: ['did', 'do', 'will do'], answer: 'did' },
+    { q: 'Little ___ that this decision would change everything.', options: ['did they realize', 'they realized', 'they did realize'], answer: 'did they realize', topic: 'inversion' },
+    { q: 'The proposal, ___ merits were obvious, was nonetheless rejected.', options: ['whose', 'which', 'whom'], answer: 'whose', topic: 'relative-clauses' },
+    { q: 'It’s high time we ___ something about the noise.', options: ['did', 'do', 'will do'], answer: 'did', topic: 'subjunctive' },
     { q: 'Nobody believed the minister’s ___ promises anymore.', options: ['hollow', 'hallowed', 'harrowing'], answer: 'hollow' },
     { q: 'After months of talks, the two sides finally ___ an agreement.', options: ['hammered out', 'ironed in', 'nailed off'], answer: 'hammered out' },
   ],
@@ -83,6 +86,7 @@ export function PlacementTest({ go }: { go: (v: string) => void }) {
   const [qIdx, setQIdx] = useState(0)
   const [scores, setScores] = useState<number[]>([]) // correct answers per level reached
   const [saved, setSaved] = useState(false)
+  const [given, setGiven] = useState<string[][]>([]) // the learner's answer to every question, per level ('' = don't know)
 
   const deck = useMemo(
     () => CEFR_LEVELS.map((l) => QUESTIONS[l].map((q) => ({ ...q, options: shuffle(q.options) }))),
@@ -100,12 +104,18 @@ export function PlacementTest({ go }: { go: (v: string) => void }) {
     setLevelIdx(0)
     setQIdx(0)
     setScores([0])
+    setGiven([[]])
     setSaved(false)
     setStage('test')
   }
 
   function answer(option: string) {
     const right = option === deck[levelIdx][qIdx].answer
+    setGiven((g) => {
+      const next = g.map((x) => [...x])
+      ;(next[levelIdx] ??= [])[qIdx] = option
+      return next
+    })
     const nextScores = [...scores]
     nextScores[levelIdx] = (nextScores[levelIdx] ?? 0) + (right ? 1 : 0)
     if (qIdx + 1 < PER_LEVEL) {
@@ -244,6 +254,105 @@ export function PlacementTest({ go }: { go: (v: string) => void }) {
       </div>
       {userId && !saved && current !== result && <p className="mt-2 text-sm text-mute">{t('placement.currentLevel', { level: current })}</p>}
       {!userId && <p className="mt-2 text-sm text-mute">{t('placement.guestHint')}</p>}
+
+      <Gaps given={given} deck={deck} go={go} />
     </section>
+  )
+}
+
+/* ---------------- what to work on ---------------- */
+
+type Miss = { level: CefrLevel; q: Q; given: string }
+
+/**
+ * Mistakes split in two: gaps (wrong answers on levels the learner passed — things to brush up)
+ * and the next step (wrong answers on the first level not passed — what to learn next).
+ * Grammar mistakes link to their topic; vocabulary ones show the right word.
+ */
+function Gaps({ given, deck, go }: { given: string[][]; deck: Q[][]; go: (v: string) => void }) {
+  const { t, i18n } = useTranslation()
+  const [topics, setTopics] = useState<api.GrammarTopic[]>([])
+  useEffect(() => {
+    api.grammarTopics().then(setTopics).catch(() => {})
+  }, [])
+
+  // levels passed in a row from A1; the level right after them is where the test stopped
+  let passed = 0
+  while (passed < given.length && given[passed].filter((a, i) => a === deck[passed][i].answer).length >= PASS) passed++
+  const misses: (Miss & { li: number })[] = []
+  given.forEach((answers, li) =>
+    answers.forEach((a, qi) => {
+      const q = deck[li]?.[qi]
+      if (q && a !== q.answer) misses.push({ level: CEFR_LEVELS[li], q, given: a, li })
+    }),
+  )
+  const gaps = misses.filter((m) => m.li < passed)
+  const next = misses.filter((m) => m.li === passed)
+
+  if (misses.length === 0) return <p className="mt-6 rounded-2xl bg-lilac/60 px-4 py-3 text-sm font-semibold text-plum-deep">✨ {t('placement.noMistakes')}</p>
+
+  return (
+    <div className="mt-8 space-y-6">
+      {gaps.length > 0 && <MissList title={t('placement.gapsTitle')} hint={t('placement.gapsHint')} items={gaps} topics={topics} lang={i18n.language} go={go} />}
+      {next.length > 0 && <MissList title={t('placement.nextTitle')} hint={t('placement.nextHint')} items={next} topics={topics} lang={i18n.language} go={go} />}
+    </div>
+  )
+}
+
+function MissList({ title, hint, items, topics, lang, go }: { title: string; hint: string; items: Miss[]; topics: api.GrammarTopic[]; lang: string; go: (v: string) => void }) {
+  const { t } = useTranslation()
+  // one row per grammar topic (several mistakes on the same topic are shown together); vocabulary rows stay separate
+  const rows: { key: string; level: CefrLevel; topic: api.GrammarTopic | null; misses: Miss[] }[] = []
+  for (const m of items) {
+    const topic = m.q.topic ? (topics.find((g) => g.code === m.q.topic) ?? null) : null
+    const key = m.q.topic ?? `vocab:${m.q.q}`
+    const row = rows.find((r) => r.key === key)
+    if (row) row.misses.push(m)
+    else rows.push({ key, level: m.level, topic, misses: [m] })
+  }
+  return (
+    <div>
+      <h3 className="font-display text-xl font-semibold">{title}</h3>
+      <p className="mb-3 text-sm text-mute">{hint}</p>
+      <div className="space-y-2">
+        {rows.map((r) => (
+          <div key={r.key} className="rounded-2xl border border-line bg-paper p-4">
+            <div className="mb-2 flex flex-wrap items-center gap-2">
+              <Badge>{r.level}</Badge>
+              <span className="font-semibold">{r.topic ? api.grammarTitle(r.topic, lang) : (r.misses[0].q.topic ?? t('placement.vocabulary'))}</span>
+            </div>
+            {r.misses.map((m) => {
+              const [before, after] = m.q.q.split('___')
+              return (
+                <p key={m.q.q} className="font-body text-ink/90">
+                  {before}
+                  <b className="text-plum">{m.q.answer}</b>
+                  {after}
+                  {m.given && <span className="ml-2 text-sm text-mute">({t('placement.youAnswered')} <s>{m.given}</s>)</span>}
+                </p>
+              )
+            })}
+            {r.topic ? (
+              <Button
+                variant="soft"
+                className="mt-3"
+                onClick={() => {
+                  openGrammarTopic(r.topic!.id)
+                  go('study')
+                }}
+              >
+                {t('placement.review')}
+              </Button>
+            ) : (
+              !r.misses[0].q.topic && (
+                <Button variant="ghost" className="mt-2" onClick={() => go('practice')}>
+                  {t('placement.practiceWords')}
+                </Button>
+              )
+            )}
+          </div>
+        ))}
+      </div>
+    </div>
   )
 }

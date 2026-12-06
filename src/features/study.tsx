@@ -49,6 +49,11 @@ export function RichText({ text, className = '' }: { text: string; className?: s
 // the grammar topic open in the Lessons section (kept while the learner runs a task and comes back)
 let openGrammar: string | null = null
 let openTab: 'lessons' | 'grammar' | null = null
+/** Open the Lessons section on this grammar topic (used by the placement test). */
+export function openGrammarTopic(id: string) {
+  openGrammar = id
+  openTab = 'grammar'
+}
 
 /** The Lessons section: full lessons (the learner's plan, Plus) and grammar explanations (free). */
 export function LessonsHub({

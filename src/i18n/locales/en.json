@@ -1428,6 +1428,15 @@
       "B2": "You can discuss many topics and follow real conversations. B2 lessons focus on accuracy and richer language.",
       "C1": "You use English flexibly for work and study. C1 lessons polish style, nuance and complex structures.",
       "C2": "Your English is close to a native speaker’s. C2 materials will keep it sharp."
-    }
+    },
+    "noMistakes": "No mistakes at all — impressive!",
+    "gapsTitle": "Gaps to fill",
+    "gapsHint": "Mistakes on levels you passed — quick wins worth fixing first.",
+    "nextTitle": "Your next step",
+    "nextHint": "Topics from the level where the test stopped — learn these next.",
+    "vocabulary": "Vocabulary",
+    "youAnswered": "you answered",
+    "review": "Review the topic",
+    "practiceWords": "Practice reading and listening"
   }
 }

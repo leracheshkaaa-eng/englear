@@ -1428,6 +1428,15 @@
       "B2": "Tu peux discuter de nombreux sujets et suivre de vraies conversations. Les leçons B2 visent la précision et un langage plus riche.",
       "C1": "Tu utilises l’anglais avec aisance pour le travail et les études. Les leçons C1 affinent le style, les nuances et les structures complexes.",
       "C2": "Ton anglais est proche de celui d’un natif. Les supports C2 l’entretiendront."
-    }
+    },
+    "noMistakes": "Aucune erreur — impressionnant !",
+    "gapsTitle": "Lacunes",
+    "gapsHint": "Erreurs sur des niveaux réussis — à corriger en priorité, c’est rapide.",
+    "nextTitle": "Ta prochaine étape",
+    "nextHint": "Thèmes du niveau où le test s’est arrêté — à apprendre ensuite.",
+    "vocabulary": "Vocabulaire",
+    "youAnswered": "ta réponse :",
+    "review": "Revoir le thème",
+    "practiceWords": "S’entraîner à la lecture et à l’écoute"
   }
 }

@@ -1428,6 +1428,15 @@
       "B2": "Você consegue discutir muitos temas e acompanhar conversas reais. As aulas B2 focam em precisão e vocabulário mais rico.",
       "C1": "Você usa o inglês com flexibilidade no trabalho e nos estudos. As aulas C1 refinam estilo, nuances e estruturas complexas.",
       "C2": "Seu inglês está perto do de um nativo. Os materiais C2 vão mantê-lo afiado."
-    }
+    },
+    "noMistakes": "Nenhum erro — impressionante!",
+    "gapsTitle": "Lacunas",
+    "gapsHint": "Erros nos níveis em que você passou — vale corrigir primeiro.",
+    "nextTitle": "Seu próximo passo",
+    "nextHint": "Temas do nível em que o teste parou — estude-os em seguida.",
+    "vocabulary": "Vocabulário",
+    "youAnswered": "sua resposta:",
+    "review": "Revisar o tema",
+    "practiceWords": "Praticar leitura e compreensão oral"
   }
 }
