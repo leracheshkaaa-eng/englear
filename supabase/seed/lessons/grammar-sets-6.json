@@ -1,0 +1,631 @@
+{
+  "package": "grammar-sets-6",
+  "description": "Practice sets for six new C1–C2 grammar topics (passive reporting, past modals, future in the past, ellipsis and substitution, nominalization, concession), written by hand.",
+  "lessons": [
+    {
+      "kind": "lesson",
+      "skill": "grammar",
+      "cefr": "C1",
+      "sequence": 150,
+      "grammar": "passive-reporting",
+      "title": "He Is Said to Be…: Passive Reporting Structures",
+      "description": "Report opinions and rumors formally: It is said that…, He is thought to have…",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "The painting ___ to be worth over a million dollars.",
+          "options": [
+            "is believed",
+            "believes",
+            "is believing"
+          ],
+          "answer": "is believed",
+          "explanation": "Subject + is believed + to-infinitive: people believe the painting is worth…"
+        },
+        {
+          "type": "choice",
+          "prompt": "It ___ that the company will close two factories.",
+          "options": [
+            "is reported",
+            "reports",
+            "is reporting"
+          ],
+          "answer": "is reported",
+          "explanation": "It + passive reporting verb + that-clause."
+        },
+        {
+          "type": "fill",
+          "prompt": "The suspect is thought ___ (leave) the country last week.",
+          "answer": "to have left",
+          "explanation": "The leaving happened before the thinking, so use the perfect infinitive: to have left."
+        },
+        {
+          "type": "fill",
+          "prompt": "The minister is expected ___ (announce) the new plan tomorrow.",
+          "answer": "to announce",
+          "explanation": "A future or present action after the reporting verb: simple infinitive."
+        },
+        {
+          "type": "choice",
+          "prompt": "The old bridge is known ___ by a famous engineer in 1890.",
+          "options": [
+            "to have been designed",
+            "to design",
+            "to be designing"
+          ],
+          "answer": "to have been designed",
+          "explanation": "Past and passive: to have been + past participle."
+        },
+        {
+          "type": "choice",
+          "prompt": "She is said ___ on a new novel at the moment.",
+          "options": [
+            "to be working",
+            "to have worked",
+            "working"
+          ],
+          "answer": "to be working",
+          "explanation": "An action in progress now: continuous infinitive — to be working."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "“It is believed the fire to have started in the kitchen” is a correct sentence.",
+          "answer": "false",
+          "explanation": "Either “It is believed that the fire started…” or “The fire is believed to have started…”."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "“There are thought to be more than 200 species in the lake” is a correct sentence.",
+          "answer": "true",
+          "explanation": "There + passive reporting verb + to be is a common pattern."
+        },
+        {
+          "type": "order",
+          "prompt": "",
+          "order": [
+            "She",
+            "is",
+            "reported",
+            "to",
+            "have",
+            "won",
+            "first",
+            "prize"
+          ],
+          "explanation": "Subject + is reported + perfect infinitive."
+        },
+        {
+          "type": "match",
+          "prompt": "Match the active sentence with its passive form.",
+          "pairs": {
+            "People say he is a genius.": "He is said to be a genius.",
+            "People think she lied.": "She is thought to have lied.",
+            "Experts expect prices to rise.": "Prices are expected to rise."
+          },
+          "explanation": "Use to be for now, to have + V3 for the past, to + verb for the future."
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "skill": "grammar",
+      "cefr": "C1",
+      "sequence": 151,
+      "grammar": "past-modals",
+      "title": "You Should Have Told Me: Modals in the Past",
+      "description": "Talk about regret, criticism and unnecessary actions: should have, could have, needn't have, didn't need to.",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "I failed the test. I ___ more.",
+          "options": [
+            "should have studied",
+            "must have studied",
+            "needn't have studied"
+          ],
+          "answer": "should have studied",
+          "explanation": "Should have + V3 = it was the right thing to do, but I didn't do it (regret)."
+        },
+        {
+          "type": "choice",
+          "prompt": "We ___ a taxi — the hotel was only five minutes away. What a waste of money!",
+          "options": [
+            "needn't have taken",
+            "shouldn't take",
+            "couldn't have taken"
+          ],
+          "answer": "needn't have taken",
+          "explanation": "Needn't have + V3 = we did it, but it wasn't necessary."
+        },
+        {
+          "type": "choice",
+          "prompt": "I ___ bring an umbrella, so I left it at home. Luckily it didn't rain.",
+          "options": [
+            "didn't need to",
+            "needn't have",
+            "shouldn't have"
+          ],
+          "answer": "didn't need to",
+          "explanation": "Didn't need to = it wasn't necessary (and usually we didn't do it)."
+        },
+        {
+          "type": "fill",
+          "prompt": "You ___ (could / call) me! I would have picked you up from the station.",
+          "answer": "could have called",
+          "explanation": "Could have + V3 = it was possible, but you didn't do it (often a complaint)."
+        },
+        {
+          "type": "fill",
+          "prompt": "He ___ (shouldn't / say) that to her. She was really upset.",
+          "answer": "shouldn't have said",
+          "accept": [
+            "should not have said"
+          ],
+          "explanation": "Shouldn't have + V3 = criticism of something that happened."
+        },
+        {
+          "type": "choice",
+          "prompt": "It was a dangerous climb. You ___ killed!",
+          "options": [
+            "could have been",
+            "should have been",
+            "needn't have been"
+          ],
+          "answer": "could have been",
+          "explanation": "Could have + V3 for a possible past result that didn't happen."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "“I needn't have cooked so much — nobody was hungry” means the speaker didn't cook.",
+          "answer": "false",
+          "explanation": "Needn't have cooked = they did cook, but it was unnecessary."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "“You might have told me you were vegetarian!” can express annoyance.",
+          "answer": "true",
+          "explanation": "Might/could have + V3 is often used to criticize someone."
+        },
+        {
+          "type": "order",
+          "prompt": "",
+          "order": [
+            "We",
+            "should",
+            "have",
+            "booked",
+            "the",
+            "tickets",
+            "earlier"
+          ],
+          "explanation": "Regret: should have + V3."
+        },
+        {
+          "type": "match",
+          "prompt": "Match the sentence with its meaning.",
+          "pairs": {
+            "You should have asked.": "It was a good idea, but you didn't ask.",
+            "You needn't have asked.": "You asked, but it wasn't necessary.",
+            "You could have asked.": "Asking was possible — why didn't you?"
+          },
+          "explanation": "Each modal + have + V3 looks back at the past differently."
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "skill": "grammar",
+      "cefr": "C1",
+      "sequence": 152,
+      "grammar": "future-in-past",
+      "title": "I Was Going to Call You: The Future in the Past",
+      "description": "Talk about plans and predictions from a past point of view: was going to, was about to, would, was to.",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "I ___ call you, but my phone died.",
+          "options": [
+            "was going to",
+            "am going to",
+            "will"
+          ],
+          "answer": "was going to",
+          "explanation": "Was going to = a past plan that didn't happen."
+        },
+        {
+          "type": "choice",
+          "prompt": "We ___ leave when the phone rang.",
+          "options": [
+            "were about to",
+            "are about to",
+            "would"
+          ],
+          "answer": "were about to",
+          "explanation": "Was/were about to = something was going to happen very soon."
+        },
+        {
+          "type": "choice",
+          "prompt": "She knew that one day she ___ famous.",
+          "options": [
+            "would be",
+            "will be",
+            "is"
+          ],
+          "answer": "would be",
+          "explanation": "Would = will seen from the past."
+        },
+        {
+          "type": "fill",
+          "prompt": "Little did he know that he ___ (not / see) his home again for ten years.",
+          "answer": "would not see",
+          "accept": [
+            "wouldn't see"
+          ],
+          "explanation": "Would (not) = the future from a past point of view, common in stories."
+        },
+        {
+          "type": "fill",
+          "prompt": "The meeting ___ (be) at nine, but it was moved to ten.",
+          "answer": "was going to be",
+          "accept": [
+            "was to be"
+          ],
+          "explanation": "A past arrangement that changed: was going to be / was to be."
+        },
+        {
+          "type": "choice",
+          "prompt": "The young writer ___ become one of the most famous novelists of her time.",
+          "options": [
+            "was to",
+            "is to",
+            "is going to"
+          ],
+          "answer": "was to",
+          "explanation": "Was to = destiny: what really happened later (formal, in biographies)."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "“I was going to tell you” usually means the speaker told you.",
+          "answer": "false",
+          "explanation": "It usually means the plan did not happen."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "“They were to have married in June, but the wedding was cancelled” is correct.",
+          "answer": "true",
+          "explanation": "Was to have + V3 = a plan that did not happen (formal)."
+        },
+        {
+          "type": "order",
+          "prompt": "",
+          "order": [
+            "We",
+            "were",
+            "about",
+            "to",
+            "leave",
+            "when",
+            "it",
+            "started",
+            "raining"
+          ],
+          "explanation": "Was about to + verb + when…"
+        },
+        {
+          "type": "match",
+          "prompt": "Match the beginning with the ending.",
+          "pairs": {
+            "I was going to buy the jacket,": "but it was sold out.",
+            "We were about to give up": "when we finally saw the hotel.",
+            "He promised that he": "would never lie to me again."
+          },
+          "explanation": "Plans, near-future moments and promises seen from the past."
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "skill": "grammar",
+      "cefr": "C1",
+      "sequence": 153,
+      "grammar": "ellipsis-substitution",
+      "title": "So Do I, I Hope So: Ellipsis and Substitution",
+      "description": "Avoid repeating words like a native speaker: so / neither, do so, one / ones, I hope so / not, to instead of a full verb.",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "— I love horror films. — ___. I watch them every weekend.",
+          "options": [
+            "So do I",
+            "So am I",
+            "Neither do I"
+          ],
+          "answer": "So do I",
+          "explanation": "Agree with a positive present simple sentence: So do I."
+        },
+        {
+          "type": "choice",
+          "prompt": "— I haven't finished the essay. — ___.",
+          "options": [
+            "Neither have I",
+            "So have I",
+            "Neither do I"
+          ],
+          "answer": "Neither have I",
+          "explanation": "Agree with a negative sentence and repeat the auxiliary: Neither have I."
+        },
+        {
+          "type": "choice",
+          "prompt": "— Will it rain tomorrow? — I hope ___. I've got a picnic.",
+          "options": [
+            "not",
+            "no",
+            "don't"
+          ],
+          "answer": "not",
+          "explanation": "Negative short answer after hope: I hope not."
+        },
+        {
+          "type": "choice",
+          "prompt": "— Is she coming? — I think ___.",
+          "options": [
+            "so",
+            "it",
+            "yes"
+          ],
+          "answer": "so",
+          "explanation": "So replaces a whole clause after think, hope, expect, suppose."
+        },
+        {
+          "type": "fill",
+          "prompt": "I don't like the red shoes. I prefer the black ___.",
+          "answer": "ones",
+          "explanation": "Ones replaces a plural countable noun."
+        },
+        {
+          "type": "fill",
+          "prompt": "— Do you want to come? — I'd love ___, but I'm busy.",
+          "answer": "to",
+          "explanation": "Keep only to instead of repeating the verb: I'd love to (come)."
+        },
+        {
+          "type": "fill",
+          "prompt": "She said she would help, and she did ___.",
+          "answer": "so",
+          "explanation": "Do so replaces a verb phrase (formal): she did so = she helped."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "“— I can't swim. — Me neither.” is natural informal English.",
+          "answer": "true",
+          "explanation": "Me neither is the informal version of Neither can I."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "“— She's tired. — So do I.” is correct.",
+          "answer": "false",
+          "explanation": "The auxiliary must match: She's tired → So am I."
+        },
+        {
+          "type": "match",
+          "prompt": "Match the sentence with the best reply.",
+          "pairs": {
+            "I'm hungry.": "So am I.",
+            "I didn't sleep well.": "Neither did I.",
+            "I've been to Japan.": "So have I."
+          },
+          "explanation": "The reply repeats the auxiliary: am, did, have."
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "skill": "grammar",
+      "cefr": "C2",
+      "sequence": 154,
+      "grammar": "nominalization",
+      "title": "The Introduction of the Law: Nominalization",
+      "description": "Turn verbs and adjectives into nouns to write in a formal, academic style.",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "Prices increased rapidly. → There was a rapid ___ in prices.",
+          "options": [
+            "increase",
+            "increasing",
+            "increased"
+          ],
+          "answer": "increase",
+          "explanation": "The verb increase becomes the noun increase; the adverb rapidly becomes the adjective rapid."
+        },
+        {
+          "type": "choice",
+          "prompt": "The government decided to close the mine. → The government's ___ to close the mine…",
+          "options": [
+            "decision",
+            "deciding",
+            "decide"
+          ],
+          "answer": "decision",
+          "explanation": "decide → decision."
+        },
+        {
+          "type": "fill",
+          "prompt": "The city was not able to react. → The city's ___ to react was criticized.",
+          "answer": "inability",
+          "explanation": "not able → inability."
+        },
+        {
+          "type": "fill",
+          "prompt": "When the law was introduced, crime fell. → After the ___ of the law, crime fell.",
+          "answer": "introduction",
+          "explanation": "introduce → introduction."
+        },
+        {
+          "type": "fill",
+          "prompt": "The data is accurate, and that is essential. → The ___ of the data is essential.",
+          "answer": "accuracy",
+          "explanation": "accurate → accuracy."
+        },
+        {
+          "type": "choice",
+          "prompt": "Which sentence is the most formal?",
+          "options": [
+            "The failure of the project resulted from poor planning.",
+            "The project failed because they didn't plan it well.",
+            "They planned badly, so the project failed."
+          ],
+          "answer": "The failure of the project resulted from poor planning.",
+          "explanation": "Nouns (failure, planning) make the sentence more formal and compact."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Nominalization usually makes a text sound more informal and personal.",
+          "answer": "false",
+          "explanation": "It makes writing more formal and impersonal — typical of academic and official texts."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "“There has been a significant reduction in waste” is a nominalized version of “Waste has been reduced significantly.”",
+          "answer": "true",
+          "explanation": "reduce → reduction; significantly → significant."
+        },
+        {
+          "type": "order",
+          "prompt": "",
+          "order": [
+            "The",
+            "rise",
+            "in",
+            "unemployment",
+            "led",
+            "to",
+            "widespread",
+            "protests"
+          ],
+          "explanation": "Noun phrase as subject: The rise in unemployment…"
+        },
+        {
+          "type": "match",
+          "prompt": "Match the word with its noun.",
+          "pairs": {
+            "fail": "failure",
+            "maintain": "maintenance",
+            "reluctant": "reluctance",
+            "analyze": "analysis"
+          },
+          "explanation": "Common noun endings: -ure, -ance, -ence, -sis, -tion, -ity."
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "skill": "grammar",
+      "cefr": "C2",
+      "sequence": 155,
+      "grammar": "concession",
+      "title": "Much As I Love It…: Advanced Concession",
+      "description": "Express contrast elegantly: albeit, much as, however + adjective, adjective + as/though, notwithstanding, even so.",
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": "___ I love my city, I can't afford to live there any more.",
+          "options": [
+            "Much as",
+            "Despite",
+            "However"
+          ],
+          "answer": "Much as",
+          "explanation": "Much as + clause = although (I love it very much)."
+        },
+        {
+          "type": "choice",
+          "prompt": "The plan was successful, ___ more expensive than expected.",
+          "options": [
+            "albeit",
+            "although of",
+            "despite"
+          ],
+          "answer": "albeit",
+          "explanation": "Albeit + adjective/phrase = although it was (formal)."
+        },
+        {
+          "type": "choice",
+          "prompt": "___ hard she tried, she couldn't open the jar.",
+          "options": [
+            "However",
+            "Although",
+            "Much"
+          ],
+          "answer": "However",
+          "explanation": "However + adjective/adverb + subject + verb = no matter how."
+        },
+        {
+          "type": "fill",
+          "prompt": "Tired ___ he was, he finished the report before midnight.",
+          "answer": "as",
+          "accept": [
+            "though"
+          ],
+          "explanation": "Adjective + as/though + subject + verb = although he was tired."
+        },
+        {
+          "type": "fill",
+          "prompt": "The evidence was weak. Even ___, the jury found him guilty.",
+          "answer": "so",
+          "explanation": "Even so = despite what was just said."
+        },
+        {
+          "type": "choice",
+          "prompt": "___ the bad weather, the festival went ahead.",
+          "options": [
+            "Notwithstanding",
+            "Albeit",
+            "Much as"
+          ],
+          "answer": "Notwithstanding",
+          "explanation": "Notwithstanding + noun = despite (very formal)."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "“Strange as it may seem, I enjoy exams” is a correct sentence.",
+          "answer": "true",
+          "explanation": "Adjective + as + subject + may seem — a fixed, elegant pattern."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "“Albeit it was late, we went out” is correct.",
+          "answer": "false",
+          "explanation": "Albeit is followed by an adjective or phrase, not a full clause: …albeit late."
+        },
+        {
+          "type": "order",
+          "prompt": "",
+          "order": [
+            "Much",
+            "as",
+            "we",
+            "love",
+            "the",
+            "city",
+            "living",
+            "there",
+            "is",
+            "expensive"
+          ],
+          "explanation": "Much as + clause, + main clause."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each phrase with its plainer meaning.",
+          "pairs": {
+            "albeit slowly": "although slowly",
+            "however much you pay": "it doesn't matter how much you pay",
+            "notwithstanding the cost": "despite the cost"
+          },
+          "explanation": "Formal concession phrases and their everyday equivalents."
+        }
+      ]
+    }
+  ]
+}
