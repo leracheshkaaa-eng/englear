@@ -53,6 +53,8 @@ import {
   Speech,
   Square,
   Sun,
+  Moon,
+  Monitor,
   Table,
   Target,
   TrendingUp,
@@ -121,6 +123,8 @@ export const IconStrength = wrap(Dumbbell)
 export const IconSpeak = wrap(Speech)
 export const IconIdea = wrap(Lightbulb)
 export const IconSun = wrap(Sun)
+export const IconMoon = wrap(Moon)
+export const IconMonitor = wrap(Monitor)
 export const IconLaugh = wrap(Laugh)
 export const IconPoll = wrap(ChartColumn)
 export const IconNews = wrap(Newspaper)

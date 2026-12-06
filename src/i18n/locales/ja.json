@@ -13,7 +13,8 @@
     "delete": "削除",
     "edit": "編集",
     "open": "開く",
-    "noName": "名前なし"
+    "noName": "名前なし",
+    "toggleTheme": "ライト／ダークテーマ"
   },
   "nav": {
     "home": "ホーム",
@@ -380,6 +381,11 @@
     "sendRequest": "申請を送る",
     "wordTranslations": "単語の訳",
     "wordTranslationsHint": "英単語にカーソルを合わせたりタップしたりしたときに訳を表示します。",
+    "theme": "テーマ",
+    "themeHint": "明るい色か暗い色。「端末に合わせる」はスマホやパソコンの設定に従います。",
+    "themeLight": "ライト",
+    "themeDark": "ダーク",
+    "themeSystem": "端末に合わせる",
     "account": "アカウント",
     "role": "役割：{{role}}",
     "name": "名前：{{name}}",

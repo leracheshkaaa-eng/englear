@@ -11,6 +11,16 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
     <meta name="theme-color" content="#f6efe6" />
+    <script>
+      // the saved theme before the first paint (src/lib/theme.ts does the rest)
+      try {
+        var t = localStorage.getItem('englean.theme')
+        if (t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark')
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#17131d')
+        }
+      } catch (e) {}
+    </script>
     <meta name="google" content="notranslate" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="EngLean" />

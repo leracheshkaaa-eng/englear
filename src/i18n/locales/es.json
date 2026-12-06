@@ -13,7 +13,8 @@
     "delete": "Eliminar",
     "edit": "Editar",
     "open": "Abrir",
-    "noName": "Sin nombre"
+    "noName": "Sin nombre",
+    "toggleTheme": "Tema claro / oscuro"
   },
   "nav": {
     "home": "Inicio",
@@ -389,6 +390,11 @@
     "sendRequest": "Enviar solicitud",
     "wordTranslations": "Traducción de palabras",
     "wordTranslationsHint": "Mostrar la traducción al pasar el cursor o tocar una palabra en inglés.",
+    "theme": "Tema",
+    "themeHint": "Colores claros u oscuros. «Como el dispositivo» sigue a tu móvil u ordenador.",
+    "themeLight": "Claro",
+    "themeDark": "Oscuro",
+    "themeSystem": "Como el dispositivo",
     "account": "Cuenta",
     "role": "Rol: {{role}}",
     "name": "Nombre: {{name}}",

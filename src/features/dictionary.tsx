@@ -11,6 +11,8 @@ import { errorMessage } from '../i18n/errors'
 import { LANGUAGES, setNativeLanguage, translationLanguage } from '../i18n'
 import { MeaningTabs } from './meanings'
 import { DeleteAccount } from './account'
+import { THEMES, setTheme, useTheme } from '../lib/theme'
+import * as I from '../lib/icons'
 
 const PARTS = ['noun', 'verb', 'adjective', 'adverb', 'preposition', 'pronoun', 'conjunction', 'number', 'article', 'idiom', 'phrasal verb', 'collocation']
 const PAGE_SIZE = 300
@@ -482,6 +484,8 @@ export function Settings() {
         <LanguageSelect />
       </div>
 
+      <ThemeSetting />
+
       {/* translation language (native language) */}
       <div className="mb-6 rounded-2xl border border-line bg-paper p-6">
         <p className="font-body font-semibold">{t('settings.translationLanguage')}</p>
@@ -565,5 +569,36 @@ export function Settings() {
       </div>
       <DeleteAccount />
     </section>
+  )
+}
+
+/** Settings card: light, dark or like the device (kept on this device). */
+function ThemeSetting() {
+  const { t } = useTranslation()
+  const { theme } = useTheme()
+  const icon = { light: I.IconSun, dark: I.IconMoon, system: I.IconMonitor }
+  const label = { light: t('settings.themeLight'), dark: t('settings.themeDark'), system: t('settings.themeSystem') }
+  return (
+    <div className="mb-6 rounded-2xl border border-line bg-paper p-6">
+      <p className="font-body font-semibold">{t('settings.theme')}</p>
+      <p className="mb-3 text-sm text-mute">{t('settings.themeHint')}</p>
+      <div className="flex flex-wrap gap-2">
+        {THEMES.map((x) => {
+          const Icon = icon[x]
+          return (
+            <button
+              key={x}
+              onClick={() => setTheme(x)}
+              aria-pressed={theme === x}
+              className={`inline-flex items-center gap-2 rounded-full border px-4 py-1.5 text-sm font-semibold ${
+                theme === x ? 'border-plum bg-lilac text-plum-deep' : 'border-line text-mute hover:border-lavender'
+              }`}
+            >
+              <Icon /> {label[x]}
+            </button>
+          )
+        })}
+      </div>
+    </div>
   )
 }

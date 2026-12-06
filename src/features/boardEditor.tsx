@@ -393,7 +393,7 @@ export default function BoardEditor({ boardId, onBack }: { boardId: string; onBa
           {full ? '⤡' : '⛶'}
         </button>
       </div>
-      <div className="relative min-h-0 flex-1 overflow-hidden rounded-2xl border border-line" style={backgroundStyle(bg, view.x, view.y, view.zoom)}>
+      <div className="force-light relative min-h-0 flex-1 overflow-hidden rounded-2xl border border-line bg-white" style={backgroundStyle(bg, view.x, view.y, view.zoom)}>
         {board && initialData ? (
           <div className={`h-full w-full ${bg !== 'plain' ? 'englear-board-paper' : ''} ${propsHidden ? 'englear-hide-props' : ''}`}>
             <Excalidraw
@@ -453,7 +453,7 @@ function WordPicker({ onPick, onClose }: { onPick: (w: Word) => void; onClose: (
     return () => window.clearTimeout(id)
   }, [q])
   return (
-    <div className="absolute inset-0 z-20 grid place-items-start justify-center bg-ink/20 pt-16" onClick={onClose}>
+    <div className="absolute inset-0 z-20 grid place-items-start justify-center bg-black/30 pt-16" onClick={onClose}>
       <div className="w-[min(420px,90vw)] rounded-2xl border border-line bg-paper p-4 shadow-xl" onClick={(e) => e.stopPropagation()}>
         <input autoFocus value={q} onChange={(e) => setQ(e.target.value)} placeholder={t('boards.wordSearch')} className={`${inputCls} w-full`} />
         <div className="mt-2 max-h-72 overflow-y-auto">

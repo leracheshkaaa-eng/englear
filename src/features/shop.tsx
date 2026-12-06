@@ -35,7 +35,7 @@ export function EarnedBadge({ coins }: { coins: number }) {
   const { t } = useTranslation()
   if (coins <= 0) return null
   return (
-    <span className="inline-flex items-center gap-1 rounded-full bg-[rgba(214,160,23,.15)] px-3 py-1 text-sm font-semibold text-[#9a6b00]">
+    <span className="inline-flex items-center gap-1 rounded-full bg-[rgba(214,160,23,.15)] px-3 py-1 text-sm font-semibold text-[#9a6b00] dark:text-[#e3b84f]">
       +{coins} <I.IconCoin /> <span className="font-normal">{t('shop.earned')}</span>
     </span>
   )
@@ -151,7 +151,7 @@ export function Shop({ wallet, onWallet }: { wallet: Wallet; onWallet: (w: Walle
       {freeze && (
         <div className={`${card} flex flex-wrap items-center justify-between gap-3`}>
           <div>
-            <p className="font-semibold"><I.IconFreeze className="text-[#4a8fc2]" /> {t('shop.freeze')}</p>
+            <p className="font-semibold"><I.IconFreeze className="text-[#4a8fc2] dark:text-[#7db8e6]" /> {t('shop.freeze')}</p>
             <p className="text-sm text-mute">{t('shop.freezeHint', { n: wallet.freezes })}</p>
           </div>
           <div className="flex items-center gap-3">

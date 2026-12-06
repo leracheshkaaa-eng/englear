@@ -13,7 +13,8 @@
     "delete": "删除",
     "edit": "编辑",
     "open": "打开",
-    "noName": "未命名"
+    "noName": "未命名",
+    "toggleTheme": "浅色／深色主题"
   },
   "nav": {
     "home": "首页",
@@ -380,6 +381,11 @@
     "sendRequest": "提交申请",
     "wordTranslations": "单词翻译",
     "wordTranslationsHint": "鼠标悬停或点击英文单词时显示翻译。",
+    "theme": "主题",
+    "themeHint": "浅色或深色。“跟随设备”会按照你的手机或电脑设置。",
+    "themeLight": "浅色",
+    "themeDark": "深色",
+    "themeSystem": "跟随设备",
     "account": "账户",
     "role": "角色：{{role}}",
     "name": "姓名：{{name}}",

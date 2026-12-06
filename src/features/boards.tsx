@@ -255,7 +255,7 @@ function ShareDialog({ board, onClose }: { board: BoardSummary; onClose: () => v
   )
 
   return (
-    <div className="fixed inset-0 z-40 grid place-items-center bg-ink/30 p-4" onClick={onClose}>
+    <div className="fixed inset-0 z-40 grid place-items-center bg-black/40 p-4" onClick={onClose}>
       <div className="max-h-[80vh] w-[min(460px,95vw)] overflow-y-auto rounded-2xl border border-line bg-paper p-5" onClick={(e) => e.stopPropagation()}>
         <h3 className="font-display text-xl font-semibold">{t('boards.shareTitle', { title: board.title || t('boards.untitled') })}</h3>
         <p className="mt-1 mb-3 text-sm text-mute">{board.kind === 'lesson' && board.lesson_id ? t('boards.shareHintLesson') : t('boards.shareHint')}</p>

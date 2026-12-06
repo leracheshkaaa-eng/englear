@@ -24,10 +24,60 @@
   --color-mist: #ddd5e6;
   --color-blush: #f3cfc9;
   --color-honey: #ffd77a;
+  /* light text that stays light in both themes (on dark slabs and pictures) */
+  --color-chalk: #fbf7f0;
 }
+
+/* dark: utilities work for the few colours that are not tokens */
+@custom-variant dark (&:where(.dark, .dark *));
 
 :root {
   color-scheme: light;
+}
+
+/* Dark theme: the same tokens with night values (src/lib/theme.ts puts .dark on <html>).
+   plum turns light, so "bg-plum text-paper" buttons become light with dark text, and
+   "bg-graphite" slabs stay the darkest thing on the page. */
+.dark {
+  color-scheme: dark;
+  --color-sand: #17131d;
+  --color-paper: #211b2a;
+  --color-lilac: #302646;
+  --color-plum: #b7a1f4;
+  --color-plum-deep: #dacffb;
+  --color-lavender: #6f5fa3;
+  --color-ink: #ede7f5;
+  --color-mute: #a59cb5;
+  --color-line: #372e44;
+  --color-good: #6cc59b;
+  --color-warn: #ef8c63;
+  --color-graphite: #0e0b13;
+  --color-cream: #2a2234;
+  --color-mist: #382f48;
+  --color-blush: #44303a;
+  --color-honey: #d9ad45;
+}
+
+/* Areas that stay light in the dark theme (the whiteboard: drawings are saved dark-on-white) */
+.dark .force-light {
+  color-scheme: light;
+  --color-sand: #f3ebdd;
+  --color-paper: #fbf7f0;
+  --color-lilac: #ece4fa;
+  --color-plum: #5b3fa0;
+  --color-plum-deep: #3d2a70;
+  --color-lavender: #9a86c9;
+  --color-ink: #2c2438;
+  --color-mute: #736b82;
+  --color-line: #e4dccc;
+  --color-good: #3f8f6b;
+  --color-warn: #b4552f;
+  --color-graphite: #2f2a33;
+  --color-cream: #f6efe6;
+  --color-mist: #ddd5e6;
+  --color-blush: #f3cfc9;
+  --color-honey: #ffd77a;
+  color: var(--color-ink);
 }
 
 html {
@@ -52,7 +102,7 @@ body {
   scrollbar-color: transparent transparent;
 }
 *:hover {
-  scrollbar-color: rgba(91, 63, 160, 0.3) transparent;
+  scrollbar-color: color-mix(in srgb, var(--color-plum) 30%, transparent) transparent;
 }
 ::-webkit-scrollbar {
   width: 10px;
@@ -64,7 +114,7 @@ body {
   border: 3px solid var(--color-sand);
 }
 *:hover::-webkit-scrollbar-thumb {
-  background: rgba(91, 63, 160, 0.3);
+  background: color-mix(in srgb, var(--color-plum) 30%, transparent);
 }
 
 /* Lean, the mascot: a gentle breathing for idle poses, a small hop for joy */

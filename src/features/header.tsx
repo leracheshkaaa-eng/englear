@@ -7,6 +7,7 @@ import { LeanLogo } from '../lib/lean'
 import { Button } from '../lib/ui'
 import * as I from '../lib/icons'
 import { WalletChip } from './shop'
+import { toggleTheme, useTheme } from '../lib/theme'
 
 /* ============================================================
    The site header: logo with Lean, the main sections, an "More" menu, the account menu;
@@ -25,6 +26,7 @@ export function Header({
   wallet: Wallet
 }) {
   const { t } = useTranslation()
+  const { dark } = useTheme()
   const { userId, role, profile, signOut } = useAuth()
   const isTeacher = role === 'teacher' || role === 'admin'
   const [moreOpen, setMoreOpen] = useState(false)
@@ -95,6 +97,14 @@ export function Header({
           </nav>
 
           <div className="flex items-center gap-2">
+            <button
+              onClick={toggleTheme}
+              title={t('common.toggleTheme')}
+              aria-label={t('common.toggleTheme')}
+              className="grid h-9 w-9 place-items-center rounded-full text-lg text-mute transition-colors hover:bg-paper hover:text-plum"
+            >
+              {dark ? <I.IconSun /> : <I.IconMoon />}
+            </button>
             {userId ? (
               <>
                 <WalletChip wallet={wallet} onClick={() => pick('shop')} />
@@ -148,7 +158,7 @@ export function Header({
         )}
       </nav>
       {sheet && (
-        <div className="fixed inset-0 z-50 bg-graphite/30 md:hidden" onClick={() => setSheet(false)}>
+        <div className="fixed inset-0 z-50 bg-black/40 md:hidden" onClick={() => setSheet(false)}>
           <div className="absolute inset-x-0 bottom-0 rounded-t-3xl bg-paper p-4 pb-[calc(1rem+env(safe-area-inset-bottom))]" onClick={(e) => e.stopPropagation()}>
             <div className="mx-auto mb-3 h-1.5 w-10 rounded-full bg-line" />
             <div className="grid grid-cols-3 gap-2">

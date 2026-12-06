@@ -13,7 +13,8 @@
     "delete": "Delete",
     "edit": "Edit",
     "open": "Open",
-    "noName": "No name"
+    "noName": "No name",
+    "toggleTheme": "Light / dark theme"
   },
   "nav": {
     "home": "Home",
@@ -389,6 +390,11 @@
     "sendRequest": "Send request",
     "wordTranslations": "Word translations",
     "wordTranslationsHint": "Show the translation when you hover over or tap an English word.",
+    "theme": "Theme",
+    "themeHint": "Light or dark colours. \"Like the device\" follows your phone or computer.",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "themeSystem": "Like the device",
     "account": "Account",
     "role": "Role: {{role}}",
     "name": "Name: {{name}}",

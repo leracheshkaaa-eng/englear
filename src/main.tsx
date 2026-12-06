@@ -2,6 +2,7 @@ import React from 'react'
 import ReactDOM from 'react-dom/client'
 import App from './App'
 import './index.css'
+import './lib/theme'
 import { initI18n } from './i18n'
 
 // Whiteboard fonts are served by this site (see excalidrawFonts in vite.config.ts), not by a public CDN.

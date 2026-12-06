@@ -133,7 +133,7 @@ export function MemeCard({ m }: { m: DailyMeme }) {
   const { t } = useTranslation()
   const [open, setOpen] = useState(false)
   const pose = (POSES.includes(m.pose as LeanPose) ? m.pose : 'sly') as LeanPose
-  const caption = 'font-display text-[22px] font-bold uppercase leading-tight tracking-wide text-paper [text-shadow:0_2px_0_#2f2a33,0_-2px_0_#2f2a33,2px_0_0_#2f2a33,-2px_0_0_#2f2a33]'
+  const caption = 'font-display text-[22px] font-bold uppercase leading-tight tracking-wide text-chalk [text-shadow:0_2px_0_#2f2a33,0_-2px_0_#2f2a33,2px_0_0_#2f2a33,-2px_0_0_#2f2a33]'
   return (
     <div className={`${card} flex flex-col`}>
       <p className="mb-3 text-sm font-semibold text-mute"><I.IconLaugh /> {t('daily.kinds.meme')}</p>
@@ -240,7 +240,7 @@ export function NewsCard({ n, url }: { n: DailyNews; url: string | null }) {
           ))}
         </div>
       )}
-      {n.question && <p className="mt-3 rounded-2xl bg-cream px-4 py-2 text-sm"><I.IconLean className="text-graphite" /> {n.question}</p>}
+      {n.question && <p className="mt-3 rounded-2xl bg-cream px-4 py-2 text-sm"><I.IconLean className="text-ink" /> {n.question}</p>}
       {url && (
         <a href={url} target="_blank" rel="noreferrer noopener" className="mt-3 inline-block text-xs text-mute underline">
           {t('daily.source')}: {n.source_name || new URL(url).hostname}

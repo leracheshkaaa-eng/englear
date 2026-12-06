@@ -13,7 +13,8 @@
     "delete": "Löschen",
     "edit": "Bearbeiten",
     "open": "Öffnen",
-    "noName": "Ohne Namen"
+    "noName": "Ohne Namen",
+    "toggleTheme": "Helles / dunkles Design"
   },
   "nav": {
     "home": "Start",
@@ -389,6 +390,11 @@
     "sendRequest": "Anfrage senden",
     "wordTranslations": "Wortübersetzungen",
     "wordTranslationsHint": "Übersetzung anzeigen, wenn du über ein englisches Wort fährst oder es antippst.",
+    "theme": "Design",
+    "themeHint": "Helle oder dunkle Farben. „Wie das Gerät“ folgt deinem Handy oder Computer.",
+    "themeLight": "Hell",
+    "themeDark": "Dunkel",
+    "themeSystem": "Wie das Gerät",
     "account": "Konto",
     "role": "Rolle: {{role}}",
     "name": "Name: {{name}}",

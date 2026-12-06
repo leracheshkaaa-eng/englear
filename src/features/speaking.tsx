@@ -296,7 +296,7 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
   const current = [...lines].reverse().find((l) => l.role === 'lean')
   return (
     <div className="mt-5 grid gap-4 md:grid-cols-[minmax(260px,360px)_1fr]">
-      <aside className="relative flex flex-col items-center overflow-hidden rounded-3xl border border-line bg-gradient-to-b from-[#f8f5fd] to-[#fbf1f2] px-4 pt-5 pb-4">
+      <aside className="relative flex flex-col items-center overflow-hidden rounded-3xl border border-line bg-gradient-to-b from-[#f8f5fd] to-[#fbf1f2] dark:from-[#231c31] dark:to-[#2a1e2b] px-4 pt-5 pb-4">
         <p className="z-10 text-xs text-mute">
           <ScenarioIcon s={scenario} className="text-plum" /> {t(`ai.speaking.scenarios.${scenario}.title`)} · {t('ai.speaking.turnsLeft', { n: left })}
         </p>
@@ -415,7 +415,7 @@ function LeanStage({ pose, phase }: { pose: LeanPose; phase: Phase }) {
   const motion = phase === 'speaking' ? 'lean-talk' : phase === 'listening' ? 'lean-listen' : 'lean-breathe'
   return (
     <div className="relative my-2 grid h-[190px] w-full place-items-center md:h-[260px]">
-      <div className="absolute bottom-1 h-[150px] w-[150px] rounded-full bg-[#a593d6]/80 md:h-[210px] md:w-[210px]" />
+      <div className="absolute bottom-1 h-[150px] w-[150px] rounded-full bg-[#a593d6]/80 dark:bg-[#5d4b93]/80 md:h-[210px] md:w-[210px]" />
       <div className={`relative h-full w-full ${motion}`}>
         {STAGE_POSES.map((p) => (
           <img

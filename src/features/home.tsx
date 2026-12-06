@@ -45,7 +45,7 @@ export function Landing({ go, count }: { go: (v: string) => void; count: number 
           <p className="mt-5 font-body text-sm text-mute/80">{t('home.available', { count })}</p>
         </div>
         <div className="relative order-first mx-auto flex flex-col items-center md:order-none">
-          <div className="absolute inset-x-6 top-10 bottom-4 -z-10 rounded-[3rem] bg-gradient-to-br from-honey/40 via-blush/40 to-mist/60" />
+          <div className="absolute inset-x-6 top-10 bottom-4 -z-10 rounded-[3rem] bg-gradient-to-br from-honey/40 via-blush/40 to-mist/60 dark:from-[#7a5fd0]/35 dark:via-blush/60 dark:to-mist/80" />
           <div className="lean-pop mb-2 rounded-2xl border border-line bg-paper px-5 py-3 font-display text-xl shadow-[0_8px_24px_-16px_rgba(47,42,51,0.5)]">
             {t('landing.hi')}
           </div>
@@ -69,11 +69,11 @@ export function Landing({ go, count }: { go: (v: string) => void; count: number 
 
       {/* Lean's pitch */}
       <section className="mx-auto max-w-5xl px-6 pb-16">
-        <div className="flex flex-col items-center gap-6 rounded-[2rem] bg-graphite p-8 text-paper sm:flex-row sm:p-10">
+        <div className="flex flex-col items-center gap-6 rounded-[2rem] bg-graphite p-8 text-chalk sm:flex-row sm:p-10">
           <Lean pose="sly" size={150} motion="breathe" />
           <div>
             <h2 className="font-display text-3xl font-semibold">{t('landing.leanTitle')}</h2>
-            <p className="mt-2 max-w-xl text-paper/80">{t('landing.leanText')}</p>
+            <p className="mt-2 max-w-xl text-chalk/80">{t('landing.leanText')}</p>
             <div className="mt-5 flex flex-wrap gap-3">
               <Button onClick={() => go('pricing')}>{t('landing.seePricing')}</Button>
             </div>

@@ -113,7 +113,7 @@ function Ears({ className = '' }: { className?: string }) {
 /** The EngLean wordmark: Lean's ears stand over "Lean". Scales with font-size. */
 export function LeanLogo({ className = '' }: { className?: string }) {
   return (
-    <span className={`inline-flex items-end font-display font-semibold leading-none tracking-tight text-graphite ${className}`} aria-label="EngLean">
+    <span className={`inline-flex items-end font-display font-semibold leading-none tracking-tight text-ink ${className}`} aria-label="EngLean">
       <span aria-hidden="true">Eng</span>
       <span aria-hidden="true" className="inline-flex flex-col items-center text-plum">
         <Ears className="pointer-events-none mb-[-0.24em] w-[1.5em]" />

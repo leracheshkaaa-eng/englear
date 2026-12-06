@@ -221,7 +221,7 @@ export function GrammarTopicPage({
           )}
 
           {ex.tip && (
-            <div className="rounded-3xl bg-graphite p-5 text-paper">
+            <div className="rounded-3xl bg-graphite p-5 text-chalk">
               <div className="flex items-center gap-4">
                 <Lean pose="sly" size={80} />
                 <p className="text-lg">

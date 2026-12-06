@@ -187,7 +187,7 @@ function AudioPlayer({ segments }: { segments: { speaker: string; text: string }
           <I.IconPrev />
         </button>
         <button
-          className="grid h-12 w-12 place-items-center rounded-full bg-plum text-xl text-white shadow-sm hover:opacity-90"
+          className="grid h-12 w-12 place-items-center rounded-full bg-plum text-xl text-paper shadow-sm hover:opacity-90"
           onClick={() => (playing ? pause() : start(idx))}
           title={playing ? t('practice.pause') : t('practice.listen')}
           aria-label={playing ? t('practice.pause') : t('practice.listen')}
