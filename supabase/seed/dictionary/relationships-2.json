@@ -1,0 +1,182 @@
+{
+  "package": "relationships-2",
+  "kind": "words",
+  "description": "Friends, couples and family events.",
+  "words": [
+    {
+      "word": "crush",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Relationships",
+      "ipa": "/krʌʃ/",
+      "definition": "A strong, often secret, feeling of liking someone romantically.",
+      "examples": [
+        "She has a crush on a boy in her class."
+      ],
+      "translations": {
+        "uk": "закоханість",
+        "de": "Schwärmerei",
+        "fr": "béguin",
+        "es": "flechazo",
+        "it": "cotta",
+        "pt": "queda",
+        "pl": "zauroczenie",
+        "ru": "влюблённость",
+        "zh": "暗恋",
+        "ja": "片思い"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "best friend",
+      "part_of_speech": "noun",
+      "cefr": "A1",
+      "topic": "Relationships",
+      "ipa": "/ˌbest ˈfrend/",
+      "definition": "The friend you like most.",
+      "examples": [
+        "Sam has been my best friend since we were five."
+      ],
+      "translations": {
+        "uk": "найкращий друг",
+        "de": "bester Freund",
+        "fr": "meilleur ami",
+        "es": "mejor amigo",
+        "it": "migliore amico",
+        "pt": "melhor amigo",
+        "pl": "najlepszy przyjaciel",
+        "ru": "лучший друг",
+        "zh": "最好的朋友",
+        "ja": "親友"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "acquaintance",
+      "part_of_speech": "noun",
+      "cefr": "C1",
+      "topic": "Relationships",
+      "ipa": "/əˈkweɪntəns/",
+      "definition": "A person you know a little but who is not a close friend.",
+      "examples": [
+        "He's not really a friend, just an acquaintance."
+      ],
+      "translations": {
+        "uk": "знайомий",
+        "de": "Bekannter",
+        "fr": "connaissance",
+        "es": "conocido",
+        "it": "conoscente",
+        "pt": "conhecido",
+        "pl": "znajomy",
+        "ru": "знакомый",
+        "zh": "熟人",
+        "ja": "知り合い"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "engaged",
+      "part_of_speech": "adjective",
+      "cefr": "B1",
+      "topic": "Relationships",
+      "ipa": "/ɪnˈɡeɪdʒd/",
+      "definition": "Having agreed to marry someone.",
+      "examples": [
+        "My sister just got engaged!"
+      ],
+      "translations": {
+        "uk": "заручений",
+        "de": "verlobt",
+        "fr": "fiancé",
+        "es": "comprometido",
+        "it": "fidanzato",
+        "pt": "noivo",
+        "pl": "zaręczony",
+        "ru": "помолвленный",
+        "zh": "订婚的",
+        "ja": "婚約した"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "divorced",
+      "part_of_speech": "adjective",
+      "cefr": "B1",
+      "topic": "Relationships",
+      "ipa": "/dɪˈvɔːrst/",
+      "definition": "No longer married because the marriage was officially ended.",
+      "examples": [
+        "His parents are divorced."
+      ],
+      "translations": {
+        "uk": "розлучений",
+        "de": "geschieden",
+        "fr": "divorcé",
+        "es": "divorciado",
+        "it": "divorziato",
+        "pt": "divorciado",
+        "pl": "rozwiedziony",
+        "ru": "разведённый",
+        "zh": "离婚的",
+        "ja": "離婚した"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "anniversary",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Relationships",
+      "ipa": "/ˌænɪˈvɝːsəri/",
+      "definition": "The same date every year as an important event in the past.",
+      "examples": [
+        "It's my parents' wedding anniversary today."
+      ],
+      "translations": {
+        "uk": "річниця",
+        "de": "Jahrestag",
+        "fr": "anniversaire",
+        "es": "aniversario",
+        "it": "anniversario",
+        "pt": "aniversário",
+        "pl": "rocznica",
+        "ru": "годовщина",
+        "zh": "周年纪念日",
+        "ja": "記念日"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "fall out",
+      "part_of_speech": "phrasal verb",
+      "cefr": "B2",
+      "topic": "Relationships",
+      "ipa": "/ˌfɔːl ˈaʊt/",
+      "definition": "To argue with someone and stop being friendly with them.",
+      "examples": [
+        "They fell out over money."
+      ],
+      "translations": {
+        "uk": "посваритися",
+        "de": "sich zerstreiten",
+        "fr": "se brouiller",
+        "es": "pelearse",
+        "it": "litigare",
+        "pt": "brigar",
+        "pl": "pokłócić się",
+        "ru": "поссориться",
+        "zh": "闹翻",
+        "ja": "仲たがいする"
+      },
+      "word_type": "phrasal_verb",
+      "ielts_category": null
+    }
+  ]
+}

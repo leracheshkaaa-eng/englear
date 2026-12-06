@@ -1,0 +1,132 @@
+{
+  "package": "media-2",
+  "kind": "words",
+  "description": "TV, news and the people who make it.",
+  "words": [
+    {
+      "word": "episode",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Media",
+      "ipa": "/ˈepəsoʊd/",
+      "definition": "One part of a series on TV, radio or a podcast.",
+      "examples": [
+        "I watched three episodes last night."
+      ],
+      "translations": {
+        "uk": "серія",
+        "de": "Folge",
+        "fr": "épisode",
+        "es": "episodio",
+        "it": "episodio",
+        "pt": "episódio",
+        "pl": "odcinek",
+        "ru": "серия",
+        "zh": "一集",
+        "ja": "エピソード"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "series",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Media",
+      "ipa": "/ˈsɪriːz/",
+      "definition": "A set of TV or radio shows about the same characters or subject.",
+      "examples": [
+        "Have you seen the new detective series?"
+      ],
+      "translations": {
+        "uk": "серіал",
+        "de": "Serie",
+        "fr": "série",
+        "es": "serie",
+        "it": "serie",
+        "pt": "série",
+        "pl": "serial",
+        "ru": "сериал",
+        "zh": "电视剧",
+        "ja": "シリーズ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "commercial",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Media",
+      "ipa": "/kəˈmɝːʃəl/",
+      "definition": "An advertisement on TV or radio.",
+      "examples": [
+        "I skip the commercials when I watch online."
+      ],
+      "translations": {
+        "uk": "реклама",
+        "de": "Werbespot",
+        "fr": "publicité",
+        "es": "anuncio",
+        "it": "spot pubblicitario",
+        "pt": "comercial",
+        "pl": "reklama",
+        "ru": "реклама",
+        "zh": "广告",
+        "ja": "コマーシャル"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "reporter",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Media",
+      "ipa": "/rɪˈpɔːrtɚ/",
+      "definition": "A person whose job is to find and tell the news.",
+      "examples": [
+        "A reporter asked the mayor about the new bridge."
+      ],
+      "translations": {
+        "uk": "репортер",
+        "de": "Reporter",
+        "fr": "reporter",
+        "es": "reportero",
+        "it": "reporter",
+        "pt": "repórter",
+        "pl": "reporter",
+        "ru": "репортёр",
+        "zh": "记者",
+        "ja": "記者"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "editor",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "Media",
+      "ipa": "/ˈedɪtɚ/",
+      "definition": "A person who decides what goes into a newspaper, magazine or book and corrects it.",
+      "examples": [
+        "The editor cut half of my article."
+      ],
+      "translations": {
+        "uk": "редактор",
+        "de": "Redakteur",
+        "fr": "rédacteur",
+        "es": "editor",
+        "it": "redattore",
+        "pt": "editor",
+        "pl": "redaktor",
+        "ru": "редактор",
+        "zh": "编辑",
+        "ja": "編集者"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    }
+  ]
+}

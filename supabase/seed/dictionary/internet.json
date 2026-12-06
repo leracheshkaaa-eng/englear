@@ -1,0 +1,632 @@
+{
+  "package": "internet",
+  "kind": "words",
+  "description": "Internet and social media: browsers, accounts, posts, safety.",
+  "words": [
+    {
+      "word": "browser",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Internet",
+      "ipa": "/ˈbraʊzɚ/",
+      "definition": "A program you use to look at websites.",
+      "examples": [
+        "Open the link in your browser."
+      ],
+      "translations": {
+        "uk": "браузер",
+        "de": "Browser",
+        "fr": "navigateur",
+        "es": "navegador",
+        "it": "browser",
+        "pt": "navegador",
+        "pl": "przeglądarka",
+        "ru": "браузер",
+        "zh": "浏览器",
+        "ja": "ブラウザ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "link",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Internet",
+      "ipa": "/lɪŋk/",
+      "definition": "Text or a picture that you click to go to another page.",
+      "examples": [
+        "Can you send me the link to the video?"
+      ],
+      "translations": {
+        "uk": "посилання",
+        "de": "Link",
+        "fr": "lien",
+        "es": "enlace",
+        "it": "link",
+        "pt": "link",
+        "pl": "link",
+        "ru": "ссылка",
+        "zh": "链接",
+        "ja": "リンク"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "username",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Internet",
+      "ipa": "/ˈjuːzɚneɪm/",
+      "definition": "The name you use to sign in to a website or app.",
+      "examples": [
+        "Your username can't have spaces in it."
+      ],
+      "translations": {
+        "uk": "ім'я користувача",
+        "de": "Benutzername",
+        "fr": "nom d'utilisateur",
+        "es": "nombre de usuario",
+        "it": "nome utente",
+        "pt": "nome de usuário",
+        "pl": "nazwa użytkownika",
+        "ru": "имя пользователя",
+        "zh": "用户名",
+        "ja": "ユーザー名"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "log out",
+      "part_of_speech": "phrasal verb",
+      "cefr": "A2",
+      "topic": "Internet",
+      "ipa": "/lɔːɡ ˈaʊt/",
+      "definition": "To stop using your account on a website or app.",
+      "examples": [
+        "Always log out when you use a school computer."
+      ],
+      "translations": {
+        "uk": "вийти з акаунта",
+        "de": "sich abmelden",
+        "fr": "se déconnecter",
+        "es": "cerrar sesión",
+        "it": "disconnettersi",
+        "pt": "sair da conta",
+        "pl": "wylogować się",
+        "ru": "выйти из аккаунта",
+        "zh": "退出登录",
+        "ja": "ログアウトする"
+      },
+      "word_type": "phrasal_verb",
+      "ielts_category": null
+    },
+    {
+      "word": "streaming",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Internet",
+      "ipa": "/ˈstriːmɪŋ/",
+      "definition": "Watching or listening to video or music online without downloading it.",
+      "examples": [
+        "Streaming a film in HD uses a lot of data."
+      ],
+      "translations": {
+        "uk": "стримінг",
+        "de": "Streaming",
+        "fr": "streaming",
+        "es": "streaming",
+        "it": "streaming",
+        "pt": "streaming",
+        "pl": "streaming",
+        "ru": "стриминг",
+        "zh": "流媒体",
+        "ja": "ストリーミング"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "subscriber",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Internet",
+      "ipa": "/səbˈskraɪbɚ/",
+      "definition": "A person who follows a channel or pays for a service regularly.",
+      "examples": [
+        "Her cooking channel has ten thousand subscribers."
+      ],
+      "translations": {
+        "uk": "підписник",
+        "de": "Abonnent",
+        "fr": "abonné",
+        "es": "suscriptor",
+        "it": "iscritto",
+        "pt": "inscrito",
+        "pl": "subskrybent",
+        "ru": "подписчик",
+        "zh": "订阅者",
+        "ja": "登録者"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "notification",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Internet",
+      "ipa": "/ˌnoʊtəfəˈkeɪʃən/",
+      "definition": "A short message from an app that tells you something new has happened.",
+      "examples": [
+        "I turned off notifications so I can study."
+      ],
+      "translations": {
+        "uk": "сповіщення",
+        "de": "Benachrichtigung",
+        "fr": "notification",
+        "es": "notificación",
+        "it": "notifica",
+        "pt": "notificação",
+        "pl": "powiadomienie",
+        "ru": "уведомление",
+        "zh": "通知",
+        "ja": "通知"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "screenshot",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Internet",
+      "ipa": "/ˈskriːnʃɑːt/",
+      "definition": "A picture of what is on your screen.",
+      "examples": [
+        "Take a screenshot of the error and send it to me."
+      ],
+      "translations": {
+        "uk": "скриншот",
+        "de": "Screenshot",
+        "fr": "capture d'écran",
+        "es": "captura de pantalla",
+        "it": "screenshot",
+        "pt": "captura de tela",
+        "pl": "zrzut ekranu",
+        "ru": "скриншот",
+        "zh": "截图",
+        "ja": "スクリーンショット"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "hashtag",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Internet",
+      "ipa": "/ˈhæʃtæɡ/",
+      "definition": "A word with # in front of it that groups posts about one topic.",
+      "examples": [
+        "Add a hashtag so more people can find your post."
+      ],
+      "translations": {
+        "uk": "хештег",
+        "de": "Hashtag",
+        "fr": "hashtag",
+        "es": "hashtag",
+        "it": "hashtag",
+        "pt": "hashtag",
+        "pl": "hashtag",
+        "ru": "хештег",
+        "zh": "话题标签",
+        "ja": "ハッシュタグ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "influencer",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Internet",
+      "ipa": "/ˈɪnfluənsɚ/",
+      "definition": "A person with many followers online who shows products or ideas to them.",
+      "examples": [
+        "The influencer posted a review of the new phone."
+      ],
+      "translations": {
+        "uk": "інфлюенсер",
+        "de": "Influencer",
+        "fr": "influenceur",
+        "es": "influencer",
+        "it": "influencer",
+        "pt": "influenciador",
+        "pl": "influencer",
+        "ru": "инфлюенсер",
+        "zh": "网红",
+        "ja": "インフルエンサー"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "troll",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "Internet",
+      "ipa": "/troʊl/",
+      "definition": "A person who writes rude messages online on purpose to upset people.",
+      "examples": [
+        "Don't answer the trolls in the comments."
+      ],
+      "translations": {
+        "uk": "троль",
+        "de": "Troll",
+        "fr": "troll",
+        "es": "trol",
+        "it": "troll",
+        "pt": "troll",
+        "pl": "troll",
+        "ru": "тролль",
+        "zh": "喷子",
+        "ja": "荒らし"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "spam",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Internet",
+      "ipa": "/spæm/",
+      "definition": "Unwanted messages, usually adverts, sent to a lot of people.",
+      "examples": [
+        "The email from the school went to my spam folder."
+      ],
+      "translations": {
+        "uk": "спам",
+        "de": "Spam",
+        "fr": "spam",
+        "es": "spam",
+        "it": "spam",
+        "pt": "spam",
+        "pl": "spam",
+        "ru": "спам",
+        "zh": "垃圾邮件",
+        "ja": "迷惑メール"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "bookmark",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Internet",
+      "ipa": "/ˈbʊkmɑːrk/",
+      "definition": "A saved link to a web page, so you can find it again quickly.",
+      "examples": [
+        "I added the recipe page to my bookmarks."
+      ],
+      "translations": {
+        "uk": "закладка",
+        "de": "Lesezeichen",
+        "fr": "favori",
+        "es": "marcador",
+        "it": "segnalibro",
+        "pt": "favorito",
+        "pl": "zakładka",
+        "ru": "закладка",
+        "zh": "书签",
+        "ja": "ブックマーク"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "search engine",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Internet",
+      "ipa": "/ˈsɝːtʃ ˌendʒən/",
+      "definition": "A website that finds pages on the internet for the words you type.",
+      "examples": [
+        "Type your question into a search engine."
+      ],
+      "translations": {
+        "uk": "пошукова система",
+        "de": "Suchmaschine",
+        "fr": "moteur de recherche",
+        "es": "buscador",
+        "it": "motore di ricerca",
+        "pt": "mecanismo de busca",
+        "pl": "wyszukiwarka",
+        "ru": "поисковая система",
+        "zh": "搜索引擎",
+        "ja": "検索エンジン"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "Wi-Fi",
+      "part_of_speech": "noun",
+      "cefr": "A1",
+      "topic": "Internet",
+      "ipa": "/ˈwaɪ faɪ/",
+      "definition": "A way to connect to the internet without wires.",
+      "examples": [
+        "What's the Wi-Fi password here?"
+      ],
+      "translations": {
+        "uk": "вайфай",
+        "de": "WLAN",
+        "fr": "wifi",
+        "es": "wifi",
+        "it": "wi-fi",
+        "pt": "wi-fi",
+        "pl": "Wi-Fi",
+        "ru": "вайфай",
+        "zh": "无线网络",
+        "ja": "Wi-Fi"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "offline",
+      "part_of_speech": "adjective",
+      "cefr": "A2",
+      "topic": "Internet",
+      "ipa": "/ˌɔːfˈlaɪn/",
+      "definition": "Not connected to the internet.",
+      "examples": [
+        "You can listen to the songs offline on the plane."
+      ],
+      "translations": {
+        "uk": "офлайн",
+        "de": "offline",
+        "fr": "hors ligne",
+        "es": "sin conexión",
+        "it": "offline",
+        "pt": "offline",
+        "pl": "offline",
+        "ru": "офлайн",
+        "zh": "离线",
+        "ja": "オフライン"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "scroll",
+      "part_of_speech": "verb",
+      "cefr": "B1",
+      "topic": "Internet",
+      "ipa": "/skroʊl/",
+      "definition": "To move a page on a screen up or down to see more.",
+      "examples": [
+        "He scrolled through his feed for an hour."
+      ],
+      "translations": {
+        "uk": "гортати",
+        "de": "scrollen",
+        "fr": "faire défiler",
+        "es": "desplazarse",
+        "it": "scorrere",
+        "pt": "rolar",
+        "pl": "przewijać",
+        "ru": "листать",
+        "zh": "滚动",
+        "ja": "スクロールする"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "verification code",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Internet",
+      "ipa": "/ˌverəfəˈkeɪʃən koʊd/",
+      "definition": "A short number sent to your phone or email to prove that it is really you.",
+      "examples": [
+        "Enter the verification code from the text message."
+      ],
+      "translations": {
+        "uk": "код підтвердження",
+        "de": "Bestätigungscode",
+        "fr": "code de vérification",
+        "es": "código de verificación",
+        "it": "codice di verifica",
+        "pt": "código de verificação",
+        "pl": "kod weryfikacyjny",
+        "ru": "код подтверждения",
+        "zh": "验证码",
+        "ja": "認証コード"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "encrypt",
+      "part_of_speech": "verb",
+      "cefr": "C1",
+      "topic": "Internet",
+      "ipa": "/ɪnˈkrɪpt/",
+      "definition": "To change information into a secret code so other people cannot read it.",
+      "examples": [
+        "The app encrypts all your messages."
+      ],
+      "translations": {
+        "uk": "шифрувати",
+        "de": "verschlüsseln",
+        "fr": "chiffrer",
+        "es": "cifrar",
+        "it": "crittografare",
+        "pt": "criptografar",
+        "pl": "szyfrować",
+        "ru": "шифровать",
+        "zh": "加密",
+        "ja": "暗号化する"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "bandwidth",
+      "part_of_speech": "noun",
+      "cefr": "C1",
+      "topic": "Internet",
+      "ipa": "/ˈbændwɪdθ/",
+      "definition": "How much data an internet connection can carry at one time.",
+      "examples": [
+        "Video calls need a lot of bandwidth."
+      ],
+      "translations": {
+        "uk": "пропускна здатність",
+        "de": "Bandbreite",
+        "fr": "bande passante",
+        "es": "ancho de banda",
+        "it": "larghezza di banda",
+        "pt": "largura de banda",
+        "pl": "przepustowość",
+        "ru": "пропускная способность",
+        "zh": "带宽",
+        "ja": "帯域幅"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "meme",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Internet",
+      "ipa": "/miːm/",
+      "definition": "A funny picture or video that people change a little, copy and share online.",
+      "examples": [
+        "She sent me a meme about Monday mornings."
+      ],
+      "translations": {
+        "uk": "мем",
+        "de": "Meme",
+        "fr": "mème",
+        "es": "meme",
+        "it": "meme",
+        "pt": "meme",
+        "pl": "mem",
+        "ru": "мем",
+        "zh": "表情包",
+        "ja": "ミーム"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "emoji",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Internet",
+      "ipa": "/ɪˈmoʊdʒi/",
+      "definition": "A small picture in a message that shows a feeling or an idea.",
+      "examples": [
+        "He answered with a laughing emoji."
+      ],
+      "translations": {
+        "uk": "емодзі",
+        "de": "Emoji",
+        "fr": "émoji",
+        "es": "emoji",
+        "it": "emoji",
+        "pt": "emoji",
+        "pl": "emoji",
+        "ru": "эмодзи",
+        "zh": "表情符号",
+        "ja": "絵文字"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "follower",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Internet",
+      "ipa": "/ˈfɑːloʊɚ/",
+      "definition": "A person who chooses to see someone's posts on social media.",
+      "examples": [
+        "The singer got a million new followers in a week."
+      ],
+      "translations": {
+        "uk": "підписник (у соцмережах)",
+        "de": "Follower",
+        "fr": "abonné",
+        "es": "seguidor",
+        "it": "follower",
+        "pt": "seguidor",
+        "pl": "obserwujący",
+        "ru": "подписчик (в соцсетях)",
+        "zh": "粉丝",
+        "ja": "フォロワー"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "attachment",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Internet",
+      "ipa": "/əˈtætʃmənt/",
+      "definition": "A file that you send together with an email.",
+      "examples": [
+        "I've sent the homework as an attachment."
+      ],
+      "translations": {
+        "uk": "вкладення",
+        "de": "Anhang",
+        "fr": "pièce jointe",
+        "es": "archivo adjunto",
+        "it": "allegato",
+        "pt": "anexo",
+        "pl": "załącznik",
+        "ru": "вложение",
+        "zh": "附件",
+        "ja": "添付ファイル"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "inbox",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Internet",
+      "ipa": "/ˈɪnbɑːks/",
+      "definition": "The place where new emails or messages arrive.",
+      "examples": [
+        "My inbox is full of newsletters."
+      ],
+      "translations": {
+        "uk": "вхідні",
+        "de": "Posteingang",
+        "fr": "boîte de réception",
+        "es": "bandeja de entrada",
+        "it": "posta in arrivo",
+        "pt": "caixa de entrada",
+        "pl": "skrzynka odbiorcza",
+        "ru": "входящие",
+        "zh": "收件箱",
+        "ja": "受信トレイ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    }
+  ]
+}

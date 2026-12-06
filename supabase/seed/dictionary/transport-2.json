@@ -1,0 +1,482 @@
+{
+  "package": "transport-2",
+  "kind": "words",
+  "description": "Getting around: tickets, roads and vehicles.",
+  "words": [
+    {
+      "word": "rush hour",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Transport",
+      "ipa": "/ˈrʌʃ ˌaʊɚ/",
+      "definition": "The time of day when a lot of people travel to or from work.",
+      "examples": [
+        "The subway is always full at rush hour."
+      ],
+      "translations": {
+        "uk": "година пік",
+        "de": "Hauptverkehrszeit",
+        "fr": "heure de pointe",
+        "es": "hora punta",
+        "it": "ora di punta",
+        "pt": "hora do rush",
+        "pl": "godziny szczytu",
+        "ru": "час пик",
+        "zh": "高峰期",
+        "ja": "ラッシュアワー"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "timetable",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Transport",
+      "ipa": "/ˈtaɪmteɪbəl/",
+      "definition": "A list that shows when buses or trains leave and arrive.",
+      "examples": [
+        "Check the timetable before you go."
+      ],
+      "translations": {
+        "uk": "розклад",
+        "de": "Fahrplan",
+        "fr": "horaire",
+        "es": "horario",
+        "it": "orario",
+        "pt": "horário",
+        "pl": "rozkład jazdy",
+        "ru": "расписание",
+        "zh": "时刻表",
+        "ja": "時刻表"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "fare",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Transport",
+      "ipa": "/fer/",
+      "definition": "The money you pay for a trip by bus, train, taxi or plane.",
+      "examples": [
+        "The bus fare is two dollars."
+      ],
+      "translations": {
+        "uk": "вартість проїзду",
+        "de": "Fahrpreis",
+        "fr": "prix du billet",
+        "es": "tarifa",
+        "it": "tariffa",
+        "pt": "tarifa",
+        "pl": "opłata za przejazd",
+        "ru": "стоимость проезда",
+        "zh": "车费",
+        "ja": "運賃"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "driver's license",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Transport",
+      "ipa": "/ˈdraɪvɚz ˌlaɪsəns/",
+      "definition": "An official card that shows you are allowed to drive.",
+      "examples": [
+        "She got her driver's license at eighteen."
+      ],
+      "translations": {
+        "uk": "посвідчення водія",
+        "de": "Führerschein",
+        "fr": "permis de conduire",
+        "es": "carné de conducir",
+        "it": "patente",
+        "pt": "carteira de motorista",
+        "pl": "prawo jazdy",
+        "ru": "водительские права",
+        "zh": "驾照",
+        "ja": "運転免許証"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "seat belt",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Transport",
+      "ipa": "/ˈsiːt belt/",
+      "definition": "A belt in a car or plane that keeps you in your seat if there is an accident.",
+      "examples": [
+        "Please fasten your seat belt."
+      ],
+      "translations": {
+        "uk": "ремінь безпеки",
+        "de": "Sicherheitsgurt",
+        "fr": "ceinture de sécurité",
+        "es": "cinturón de seguridad",
+        "it": "cintura di sicurezza",
+        "pt": "cinto de segurança",
+        "pl": "pas bezpieczeństwa",
+        "ru": "ремень безопасности",
+        "zh": "安全带",
+        "ja": "シートベルト"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "motorcycle",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Transport",
+      "ipa": "/ˈmoʊtɚˌsaɪkəl/",
+      "definition": "A vehicle with two wheels and an engine.",
+      "examples": [
+        "My uncle rides a motorcycle to work."
+      ],
+      "translations": {
+        "uk": "мотоцикл",
+        "de": "Motorrad",
+        "fr": "moto",
+        "es": "moto",
+        "it": "moto",
+        "pt": "moto",
+        "pl": "motocykl",
+        "ru": "мотоцикл",
+        "zh": "摩托车",
+        "ja": "オートバイ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "scooter",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Transport",
+      "ipa": "/ˈskuːtɚ/",
+      "definition": "A small vehicle with two wheels that you stand on, sometimes with a motor.",
+      "examples": [
+        "Lots of people ride electric scooters in the city."
+      ],
+      "translations": {
+        "uk": "самокат",
+        "de": "Roller",
+        "fr": "trottinette",
+        "es": "patinete",
+        "it": "monopattino",
+        "pt": "patinete",
+        "pl": "hulajnoga",
+        "ru": "самокат",
+        "zh": "滑板车",
+        "ja": "キックスクーター"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "tram",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Transport",
+      "ipa": "/træm/",
+      "definition": "An electric vehicle that runs on rails in the streets of a city.",
+      "examples": [
+        "Take the tram to the old town."
+      ],
+      "translations": {
+        "uk": "трамвай",
+        "de": "Straßenbahn",
+        "fr": "tramway",
+        "es": "tranvía",
+        "it": "tram",
+        "pt": "bonde",
+        "pl": "tramwaj",
+        "ru": "трамвай",
+        "zh": "有轨电车",
+        "ja": "路面電車"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "ferry",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Transport",
+      "ipa": "/ˈferi/",
+      "definition": "A boat that carries people and cars across water.",
+      "examples": [
+        "We took the ferry to the island."
+      ],
+      "translations": {
+        "uk": "пором",
+        "de": "Fähre",
+        "fr": "ferry",
+        "es": "ferry",
+        "it": "traghetto",
+        "pt": "balsa",
+        "pl": "prom",
+        "ru": "паром",
+        "zh": "渡轮",
+        "ja": "フェリー"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "helicopter",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Transport",
+      "ipa": "/ˈhelɪkɑːptɚ/",
+      "definition": "An aircraft with long blades on top that turn round.",
+      "examples": [
+        "A helicopter flew over the beach."
+      ],
+      "translations": {
+        "uk": "гелікоптер",
+        "de": "Hubschrauber",
+        "fr": "hélicoptère",
+        "es": "helicóptero",
+        "it": "elicottero",
+        "pt": "helicóptero",
+        "pl": "helikopter",
+        "ru": "вертолёт",
+        "zh": "直升机",
+        "ja": "ヘリコプター"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "crossroads",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Transport",
+      "ipa": "/ˈkrɔːsroʊdz/",
+      "definition": "A place where two roads cross each other.",
+      "examples": [
+        "Turn left at the crossroads."
+      ],
+      "translations": {
+        "uk": "перехрестя",
+        "de": "Kreuzung",
+        "fr": "carrefour",
+        "es": "cruce",
+        "it": "incrocio",
+        "pt": "cruzamento",
+        "pl": "skrzyżowanie",
+        "ru": "перекрёсток",
+        "zh": "十字路口",
+        "ja": "交差点"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "roundabout",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Transport",
+      "ipa": "/ˈraʊndəbaʊt/",
+      "definition": "A round place where several roads meet and cars drive around in a circle.",
+      "examples": [
+        "Take the second exit at the roundabout."
+      ],
+      "translations": {
+        "uk": "кругове перехрестя",
+        "de": "Kreisverkehr",
+        "fr": "rond-point",
+        "es": "rotonda",
+        "it": "rotonda",
+        "pt": "rotatória",
+        "pl": "rondo",
+        "ru": "круговой перекрёсток",
+        "zh": "环岛",
+        "ja": "ロータリー"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "speed limit",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Transport",
+      "ipa": "/ˈspiːd ˌlɪmɪt/",
+      "definition": "The fastest speed you are allowed to drive on a road.",
+      "examples": [
+        "The speed limit here is 30 miles per hour."
+      ],
+      "translations": {
+        "uk": "обмеження швидкості",
+        "de": "Tempolimit",
+        "fr": "limitation de vitesse",
+        "es": "límite de velocidad",
+        "it": "limite di velocità",
+        "pt": "limite de velocidade",
+        "pl": "ograniczenie prędkości",
+        "ru": "ограничение скорости",
+        "zh": "限速",
+        "ja": "制限速度"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "fuel",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Transport",
+      "ipa": "/ˈfjuːəl/",
+      "definition": "Something such as gas or oil that is burned to give power.",
+      "examples": [
+        "We need to stop for fuel."
+      ],
+      "translations": {
+        "uk": "пальне",
+        "de": "Kraftstoff",
+        "fr": "carburant",
+        "es": "combustible",
+        "it": "carburante",
+        "pt": "combustível",
+        "pl": "paliwo",
+        "ru": "топливо",
+        "zh": "燃料",
+        "ja": "燃料"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "flat tire",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Transport",
+      "ipa": "/ˌflæt ˈtaɪɚ/",
+      "definition": "A tire that has lost its air.",
+      "examples": [
+        "We got a flat tire on the way home."
+      ],
+      "translations": {
+        "uk": "спущене колесо",
+        "de": "Reifenpanne",
+        "fr": "pneu crevé",
+        "es": "rueda pinchada",
+        "it": "gomma a terra",
+        "pt": "pneu furado",
+        "pl": "przebita opona",
+        "ru": "спущенное колесо",
+        "zh": "爆胎",
+        "ja": "パンク"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "pedestrian",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Transport",
+      "ipa": "/pəˈdestriən/",
+      "definition": "A person who is walking in the street.",
+      "examples": [
+        "This street is only for pedestrians."
+      ],
+      "translations": {
+        "uk": "пішохід",
+        "de": "Fußgänger",
+        "fr": "piéton",
+        "es": "peatón",
+        "it": "pedone",
+        "pt": "pedestre",
+        "pl": "pieszy",
+        "ru": "пешеход",
+        "zh": "行人",
+        "ja": "歩行者"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "crosswalk",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Transport",
+      "ipa": "/ˈkrɔːswɔːk/",
+      "definition": "A marked place where people can cross the road.",
+      "examples": [
+        "Always cross at the crosswalk."
+      ],
+      "translations": {
+        "uk": "пішохідний перехід",
+        "de": "Zebrastreifen",
+        "fr": "passage piéton",
+        "es": "paso de peatones",
+        "it": "strisce pedonali",
+        "pt": "faixa de pedestres",
+        "pl": "przejście dla pieszych",
+        "ru": "пешеходный переход",
+        "zh": "人行横道",
+        "ja": "横断歩道"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "one-way ticket",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Transport",
+      "ipa": "/ˌwʌn weɪ ˈtɪkɪt/",
+      "definition": "A ticket for a trip to a place but not back.",
+      "examples": [
+        "I bought a one-way ticket to Boston."
+      ],
+      "translations": {
+        "uk": "квиток в один бік",
+        "de": "einfache Fahrkarte",
+        "fr": "aller simple",
+        "es": "billete de ida",
+        "it": "biglietto di sola andata",
+        "pt": "passagem só de ida",
+        "pl": "bilet w jedną stronę",
+        "ru": "билет в один конец",
+        "zh": "单程票",
+        "ja": "片道切符"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "round-trip ticket",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Transport",
+      "ipa": "/ˌraʊnd trɪp ˈtɪkɪt/",
+      "definition": "A ticket for a trip to a place and back again.",
+      "examples": [
+        "A round-trip ticket is cheaper than two one-way tickets."
+      ],
+      "translations": {
+        "uk": "квиток туди й назад",
+        "de": "Hin- und Rückfahrkarte",
+        "fr": "aller-retour",
+        "es": "billete de ida y vuelta",
+        "it": "biglietto di andata e ritorno",
+        "pt": "passagem de ida e volta",
+        "pl": "bilet w obie strony",
+        "ru": "билет туда и обратно",
+        "zh": "往返票",
+        "ja": "往復切符"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    }
+  ]
+}

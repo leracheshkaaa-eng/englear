@@ -1,0 +1,182 @@
+{
+  "package": "environment-2",
+  "kind": "words",
+  "description": "Waste, energy and protecting nature.",
+  "words": [
+    {
+      "word": "plastic",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Environment",
+      "ipa": "/ˈplæstɪk/",
+      "definition": "A light strong material made in factories, used for bottles, bags and toys.",
+      "examples": [
+        "The beach was covered in plastic."
+      ],
+      "translations": {
+        "uk": "пластик",
+        "de": "Plastik",
+        "fr": "plastique",
+        "es": "plástico",
+        "it": "plastica",
+        "pt": "plástico",
+        "pl": "plastik",
+        "ru": "пластик",
+        "zh": "塑料",
+        "ja": "プラスチック"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "litter",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Environment",
+      "ipa": "/ˈlɪtɚ/",
+      "definition": "Paper, cans and other rubbish that people leave in public places.",
+      "examples": [
+        "Please don't drop litter in the park."
+      ],
+      "translations": {
+        "uk": "сміття",
+        "de": "Abfall",
+        "fr": "détritus",
+        "es": "basura",
+        "it": "rifiuti",
+        "pt": "lixo",
+        "pl": "śmieci",
+        "ru": "мусор",
+        "zh": "垃圾",
+        "ja": "ごみ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "renewable",
+      "part_of_speech": "adjective",
+      "cefr": "B2",
+      "topic": "Environment",
+      "ipa": "/rɪˈnuːəbəl/",
+      "definition": "Coming from a source that does not run out, like the sun or the wind.",
+      "examples": [
+        "The town gets half its power from renewable energy."
+      ],
+      "translations": {
+        "uk": "відновлюваний",
+        "de": "erneuerbar",
+        "fr": "renouvelable",
+        "es": "renovable",
+        "it": "rinnovabile",
+        "pt": "renovável",
+        "pl": "odnawialny",
+        "ru": "возобновляемый",
+        "zh": "可再生的",
+        "ja": "再生可能な"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "solar panel",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Environment",
+      "ipa": "/ˌsoʊlɚ ˈpænəl/",
+      "definition": "A flat piece of equipment that makes electricity from sunlight.",
+      "examples": [
+        "We put solar panels on our roof."
+      ],
+      "translations": {
+        "uk": "сонячна панель",
+        "de": "Solarmodul",
+        "fr": "panneau solaire",
+        "es": "panel solar",
+        "it": "pannello solare",
+        "pt": "painel solar",
+        "pl": "panel słoneczny",
+        "ru": "солнечная панель",
+        "zh": "太阳能板",
+        "ja": "ソーラーパネル"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "wind farm",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "Environment",
+      "ipa": "/ˈwɪnd fɑːrm/",
+      "definition": "A group of large machines that use the wind to make electricity.",
+      "examples": [
+        "There's a wind farm on the hills near our town."
+      ],
+      "translations": {
+        "uk": "вітрова електростанція",
+        "de": "Windpark",
+        "fr": "parc éolien",
+        "es": "parque eólico",
+        "it": "parco eolico",
+        "pt": "parque eólico",
+        "pl": "farma wiatrowa",
+        "ru": "ветряная электростанция",
+        "zh": "风电场",
+        "ja": "風力発電所"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "compost",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "Environment",
+      "ipa": "/ˈkɑːmpoʊst/",
+      "definition": "Old plants and food waste that decay and are used to make soil richer.",
+      "examples": [
+        "We put vegetable peel on the compost."
+      ],
+      "translations": {
+        "uk": "компост",
+        "de": "Kompost",
+        "fr": "compost",
+        "es": "compost",
+        "it": "compost",
+        "pt": "composto",
+        "pl": "kompost",
+        "ru": "компост",
+        "zh": "堆肥",
+        "ja": "堆肥"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "reusable",
+      "part_of_speech": "adjective",
+      "cefr": "B1",
+      "topic": "Environment",
+      "ipa": "/ˌriːˈjuːzəbəl/",
+      "definition": "Can be used again many times.",
+      "examples": [
+        "I always take a reusable bag to the shop."
+      ],
+      "translations": {
+        "uk": "багаторазовий",
+        "de": "wiederverwendbar",
+        "fr": "réutilisable",
+        "es": "reutilizable",
+        "it": "riutilizzabile",
+        "pt": "reutilizável",
+        "pl": "wielokrotnego użytku",
+        "ru": "многоразовый",
+        "zh": "可重复使用的",
+        "ja": "再利用できる"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    }
+  ]
+}

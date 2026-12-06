@@ -1,0 +1,582 @@
+{
+  "package": "university",
+  "kind": "words",
+  "description": "University life: degrees, campus, people and paperwork.",
+  "words": [
+    {
+      "word": "campus",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "University",
+      "ipa": "/ˈkæmpəs/",
+      "definition": "The buildings and land of a university or college.",
+      "examples": [
+        "There are three cafés on campus."
+      ],
+      "translations": {
+        "uk": "кампус",
+        "de": "Campus",
+        "fr": "campus",
+        "es": "campus",
+        "it": "campus",
+        "pt": "campus",
+        "pl": "kampus",
+        "ru": "кампус",
+        "zh": "校园",
+        "ja": "キャンパス"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "thesis",
+      "part_of_speech": "noun",
+      "cefr": "C1",
+      "topic": "University",
+      "ipa": "/ˈθiːsɪs/",
+      "definition": "A long piece of writing based on your own research, done for a university degree.",
+      "examples": [
+        "She is writing her thesis on climate change."
+      ],
+      "translations": {
+        "uk": "дипломна робота",
+        "de": "Abschlussarbeit",
+        "fr": "mémoire",
+        "es": "tesis",
+        "it": "tesi",
+        "pt": "tese",
+        "pl": "praca dyplomowa",
+        "ru": "дипломная работа",
+        "zh": "学位论文",
+        "ja": "学位論文"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "dormitory",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "University",
+      "ipa": "/ˈdɔːrmətɔːri/",
+      "definition": "A university building where students live; often shortened to \"dorm\".",
+      "examples": [
+        "First-year students usually live in a dormitory."
+      ],
+      "translations": {
+        "uk": "гуртожиток",
+        "de": "Studentenwohnheim",
+        "fr": "résidence universitaire",
+        "es": "residencia de estudiantes",
+        "it": "studentato",
+        "pt": "alojamento estudantil",
+        "pl": "akademik",
+        "ru": "общежитие",
+        "zh": "宿舍",
+        "ja": "学生寮"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "freshman",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "University",
+      "ipa": "/ˈfreʃmən/",
+      "definition": "A student in the first year of high school or university in the US.",
+      "examples": [
+        "As a freshman, I got lost on campus every day."
+      ],
+      "translations": {
+        "uk": "першокурсник",
+        "de": "Studienanfänger",
+        "fr": "étudiant de première année",
+        "es": "estudiante de primer año",
+        "it": "matricola",
+        "pt": "calouro",
+        "pl": "pierwszoroczniak",
+        "ru": "первокурсник",
+        "zh": "大一新生",
+        "ja": "一年生"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "seminar",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "University",
+      "ipa": "/ˈsemənɑːr/",
+      "definition": "A class where a small group of students discusses a topic with a teacher.",
+      "examples": [
+        "We discussed the novel in today's seminar."
+      ],
+      "translations": {
+        "uk": "семінар",
+        "de": "Seminar",
+        "fr": "séminaire",
+        "es": "seminario",
+        "it": "seminario",
+        "pt": "seminário",
+        "pl": "seminarium",
+        "ru": "семинар",
+        "zh": "研讨课",
+        "ja": "ゼミ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "plagiarism",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "University",
+      "ipa": "/ˈpleɪdʒərɪzəm/",
+      "definition": "Using someone else's words or ideas as if they were your own.",
+      "examples": [
+        "Copying from a website without saying so is plagiarism."
+      ],
+      "translations": {
+        "uk": "плагіат",
+        "de": "Plagiat",
+        "fr": "plagiat",
+        "es": "plagio",
+        "it": "plagio",
+        "pt": "plágio",
+        "pl": "plagiat",
+        "ru": "плагиат",
+        "zh": "抄袭",
+        "ja": "盗用"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "bachelor's degree",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "University",
+      "ipa": "/ˈbætʃələrz dɪˌɡriː/",
+      "definition": "The first university degree, which usually takes three or four years.",
+      "examples": [
+        "He has a bachelor's degree in chemistry."
+      ],
+      "translations": {
+        "uk": "ступінь бакалавра",
+        "de": "Bachelorabschluss",
+        "fr": "licence",
+        "es": "licenciatura",
+        "it": "laurea triennale",
+        "pt": "bacharelado",
+        "pl": "licencjat",
+        "ru": "степень бакалавра",
+        "zh": "学士学位",
+        "ja": "学士号"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "master's degree",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "University",
+      "ipa": "/ˈmæstɚz dɪˌɡriː/",
+      "definition": "A university degree you can study for after your first degree.",
+      "examples": [
+        "She is doing a master's degree in Berlin."
+      ],
+      "translations": {
+        "uk": "ступінь магістра",
+        "de": "Masterabschluss",
+        "fr": "master",
+        "es": "máster",
+        "it": "laurea magistrale",
+        "pt": "mestrado",
+        "pl": "magisterium",
+        "ru": "степень магистра",
+        "zh": "硕士学位",
+        "ja": "修士号"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "PhD",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "University",
+      "ipa": "/ˌpiː eɪtʃ ˈdiː/",
+      "definition": "The highest university degree, given for several years of original research.",
+      "examples": [
+        "My aunt has a PhD in biology."
+      ],
+      "translations": {
+        "uk": "ступінь доктора філософії",
+        "de": "Doktortitel",
+        "fr": "doctorat",
+        "es": "doctorado",
+        "it": "dottorato",
+        "pt": "doutorado",
+        "pl": "doktorat",
+        "ru": "степень PhD",
+        "zh": "博士学位",
+        "ja": "博士号"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "dean",
+      "part_of_speech": "noun",
+      "cefr": "C1",
+      "topic": "University",
+      "ipa": "/diːn/",
+      "definition": "A senior person who is in charge of a part of a university.",
+      "examples": [
+        "The dean welcomed the new students."
+      ],
+      "translations": {
+        "uk": "декан",
+        "de": "Dekan",
+        "fr": "doyen",
+        "es": "decano",
+        "it": "preside",
+        "pt": "reitor de faculdade",
+        "pl": "dziekan",
+        "ru": "декан",
+        "zh": "院长",
+        "ja": "学部長"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "alumni",
+      "part_of_speech": "noun",
+      "cefr": "C1",
+      "topic": "University",
+      "ipa": "/əˈlʌmnaɪ/",
+      "definition": "People who studied at a particular school or university in the past.",
+      "examples": [
+        "Many famous writers are alumni of this college."
+      ],
+      "translations": {
+        "uk": "випускники",
+        "de": "Absolventen",
+        "fr": "anciens élèves",
+        "es": "exalumnos",
+        "it": "ex alunni",
+        "pt": "ex-alunos",
+        "pl": "absolwenci",
+        "ru": "выпускники",
+        "zh": "校友",
+        "ja": "卒業生"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "transcript",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "University",
+      "ipa": "/ˈtrænskrɪpt/",
+      "definition": "An official list of the courses a student took and the grades they got.",
+      "examples": [
+        "You need to send your transcript with the application."
+      ],
+      "translations": {
+        "uk": "академічна довідка",
+        "de": "Notenauszug",
+        "fr": "relevé de notes",
+        "es": "expediente académico",
+        "it": "certificato degli esami",
+        "pt": "histórico escolar",
+        "pl": "wykaz ocen",
+        "ru": "выписка оценок",
+        "zh": "成绩单",
+        "ja": "成績証明書"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "syllabus",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "University",
+      "ipa": "/ˈsɪləbəs/",
+      "definition": "A plan that lists the topics, reading and tests of a course.",
+      "examples": [
+        "The syllabus says the exam is in week ten."
+      ],
+      "translations": {
+        "uk": "навчальна програма",
+        "de": "Lehrplan",
+        "fr": "programme du cours",
+        "es": "programa del curso",
+        "it": "programma del corso",
+        "pt": "programa da disciplina",
+        "pl": "sylabus",
+        "ru": "программа курса",
+        "zh": "教学大纲",
+        "ja": "シラバス"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "office hours",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "University",
+      "ipa": "/ˈɔːfɪs ˌaʊɚz/",
+      "definition": "The times when a teacher is in their office and students can come with questions.",
+      "examples": [
+        "Ask the professor during her office hours."
+      ],
+      "translations": {
+        "uk": "консультаційні години",
+        "de": "Sprechstunde",
+        "fr": "heures de permanence",
+        "es": "horario de tutorías",
+        "it": "orario di ricevimento",
+        "pt": "horário de atendimento",
+        "pl": "godziny konsultacji",
+        "ru": "часы консультаций",
+        "zh": "答疑时间",
+        "ja": "オフィスアワー"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "roommate",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "University",
+      "ipa": "/ˈruːmmeɪt/",
+      "definition": "A person you share a room or an apartment with.",
+      "examples": [
+        "My roommate plays the guitar at night."
+      ],
+      "translations": {
+        "uk": "сусід по кімнаті",
+        "de": "Mitbewohner",
+        "fr": "colocataire",
+        "es": "compañero de cuarto",
+        "it": "coinquilino",
+        "pt": "colega de quarto",
+        "pl": "współlokator",
+        "ru": "сосед по комнате",
+        "zh": "室友",
+        "ja": "ルームメイト"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "graduation",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "University",
+      "ipa": "/ˌɡrædʒuˈeɪʃən/",
+      "definition": "The end of your studies, or the ceremony where you get your diploma.",
+      "examples": [
+        "My parents came to my graduation."
+      ],
+      "translations": {
+        "uk": "випуск",
+        "de": "Abschlussfeier",
+        "fr": "remise des diplômes",
+        "es": "graduación",
+        "it": "cerimonia di laurea",
+        "pt": "formatura",
+        "pl": "zakończenie studiów",
+        "ru": "выпускной",
+        "zh": "毕业典礼",
+        "ja": "卒業式"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "student loan",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "University",
+      "ipa": "/ˈstuːdənt loʊn/",
+      "definition": "Money a student borrows to pay for university and pays back later.",
+      "examples": [
+        "It took him ten years to pay off his student loan."
+      ],
+      "translations": {
+        "uk": "студентський кредит",
+        "de": "Studienkredit",
+        "fr": "prêt étudiant",
+        "es": "préstamo estudiantil",
+        "it": "prestito studentesco",
+        "pt": "empréstimo estudantil",
+        "pl": "kredyt studencki",
+        "ru": "студенческий кредит",
+        "zh": "助学贷款",
+        "ja": "奨学ローン"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "faculty",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "University",
+      "ipa": "/ˈfæklti/",
+      "definition": "All the teachers of a university, or one of its main parts.",
+      "examples": [
+        "The faculty of law is in the old building."
+      ],
+      "translations": {
+        "uk": "факультет",
+        "de": "Fakultät",
+        "fr": "faculté",
+        "es": "facultad",
+        "it": "facoltà",
+        "pt": "faculdade",
+        "pl": "wydział",
+        "ru": "факультет",
+        "zh": "学院",
+        "ja": "学部"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "undergraduate",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "University",
+      "ipa": "/ˌʌndɚˈɡrædʒuət/",
+      "definition": "A university student who is studying for a first degree.",
+      "examples": [
+        "Most undergraduates live on campus."
+      ],
+      "translations": {
+        "uk": "студент бакалаврату",
+        "de": "Student im Bachelorstudium",
+        "fr": "étudiant de licence",
+        "es": "estudiante de grado",
+        "it": "studente universitario",
+        "pt": "estudante de graduação",
+        "pl": "student studiów licencjackich",
+        "ru": "студент бакалавриата",
+        "zh": "本科生",
+        "ja": "学部生"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "postgraduate",
+      "part_of_speech": "noun",
+      "cefr": "C1",
+      "topic": "University",
+      "ipa": "/ˌpoʊstˈɡrædʒuət/",
+      "definition": "A student who already has a first degree and is studying for a higher one.",
+      "examples": [
+        "The library has a quiet room for postgraduates."
+      ],
+      "translations": {
+        "uk": "аспірант",
+        "de": "Masterstudent",
+        "fr": "étudiant de troisième cycle",
+        "es": "estudiante de posgrado",
+        "it": "studente post-laurea",
+        "pt": "pós-graduando",
+        "pl": "student studiów podyplomowych",
+        "ru": "магистрант",
+        "zh": "研究生",
+        "ja": "大学院生"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "dissertation",
+      "part_of_speech": "noun",
+      "cefr": "C1",
+      "topic": "University",
+      "ipa": "/ˌdɪsɚˈteɪʃən/",
+      "definition": "A long essay on one subject, written as part of a university degree.",
+      "examples": [
+        "I spent the whole spring on my dissertation."
+      ],
+      "translations": {
+        "uk": "дисертація",
+        "de": "Dissertation",
+        "fr": "mémoire",
+        "es": "tesina",
+        "it": "tesi di laurea",
+        "pt": "dissertação",
+        "pl": "rozprawa",
+        "ru": "диссертация",
+        "zh": "论文",
+        "ja": "論文"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "professor",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "University",
+      "ipa": "/prəˈfesɚ/",
+      "definition": "A teacher at a university, especially one of high rank.",
+      "examples": [
+        "Our professor gives really interesting lectures."
+      ],
+      "translations": {
+        "uk": "професор",
+        "de": "Professor",
+        "fr": "professeur",
+        "es": "profesor",
+        "it": "professore",
+        "pt": "professor",
+        "pl": "profesor",
+        "ru": "профессор",
+        "zh": "教授",
+        "ja": "教授"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "credit",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "University",
+      "ipa": "/ˈkredɪt/",
+      "definition": "A unit that shows you have finished part of a university course.",
+      "examples": [
+        "You need 120 credits to graduate."
+      ],
+      "translations": {
+        "uk": "кредит (навчальний)",
+        "de": "Leistungspunkt",
+        "fr": "crédit",
+        "es": "crédito",
+        "it": "credito formativo",
+        "pt": "crédito",
+        "pl": "punkt ECTS",
+        "ru": "зачётная единица",
+        "zh": "学分",
+        "ja": "単位"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    }
+  ]
+}

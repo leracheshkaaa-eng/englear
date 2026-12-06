@@ -1,0 +1,732 @@
+{
+  "package": "clothes-2",
+  "kind": "words",
+  "description": "Clothes, materials and accessories.",
+  "words": [
+    {
+      "word": "hoodie",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Clothes",
+      "ipa": "/ˈhʊdi/",
+      "definition": "A soft sweatshirt with a hood that covers your head.",
+      "examples": [
+        "He always wears a gray hoodie."
+      ],
+      "translations": {
+        "uk": "худі",
+        "de": "Kapuzenpullover",
+        "fr": "sweat à capuche",
+        "es": "sudadera con capucha",
+        "it": "felpa con cappuccio",
+        "pt": "moletom com capuz",
+        "pl": "bluza z kapturem",
+        "ru": "худи",
+        "zh": "连帽衫",
+        "ja": "パーカー"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "sneakers",
+      "part_of_speech": "noun",
+      "cefr": "A1",
+      "topic": "Clothes",
+      "ipa": "/ˈsniːkɚz/",
+      "definition": "Soft sports shoes that people wear every day.",
+      "examples": [
+        "I need new sneakers for running."
+      ],
+      "translations": {
+        "uk": "кросівки",
+        "de": "Turnschuhe",
+        "fr": "baskets",
+        "es": "zapatillas",
+        "it": "scarpe da ginnastica",
+        "pt": "tênis",
+        "pl": "trampki",
+        "ru": "кроссовки",
+        "zh": "运动鞋",
+        "ja": "スニーカー"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "sandals",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Clothes",
+      "ipa": "/ˈsændəlz/",
+      "definition": "Open summer shoes held on with straps.",
+      "examples": [
+        "It's hot, so I'll wear sandals."
+      ],
+      "translations": {
+        "uk": "сандалі",
+        "de": "Sandalen",
+        "fr": "sandales",
+        "es": "sandalias",
+        "it": "sandali",
+        "pt": "sandálias",
+        "pl": "sandały",
+        "ru": "сандалии",
+        "zh": "凉鞋",
+        "ja": "サンダル"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "raincoat",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Clothes",
+      "ipa": "/ˈreɪnkoʊt/",
+      "definition": "A coat that keeps you dry in the rain.",
+      "examples": [
+        "Take your raincoat — it's going to rain."
+      ],
+      "translations": {
+        "uk": "дощовик",
+        "de": "Regenmantel",
+        "fr": "imperméable",
+        "es": "impermeable",
+        "it": "impermeabile",
+        "pt": "capa de chuva",
+        "pl": "płaszcz przeciwdeszczowy",
+        "ru": "дождевик",
+        "zh": "雨衣",
+        "ja": "レインコート"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "swimsuit",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Clothes",
+      "ipa": "/ˈswɪmsuːt/",
+      "definition": "Clothes you wear to swim.",
+      "examples": [
+        "Don't forget your swimsuit for the pool."
+      ],
+      "translations": {
+        "uk": "купальник",
+        "de": "Badeanzug",
+        "fr": "maillot de bain",
+        "es": "traje de baño",
+        "it": "costume da bagno",
+        "pt": "maiô",
+        "pl": "strój kąpielowy",
+        "ru": "купальник",
+        "zh": "泳衣",
+        "ja": "水着"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "tie",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Clothes",
+      "ipa": "/taɪ/",
+      "definition": "A long narrow piece of cloth that men wear around the neck with a shirt.",
+      "examples": [
+        "He wore a blue tie to the interview."
+      ],
+      "translations": {
+        "uk": "краватка",
+        "de": "Krawatte",
+        "fr": "cravate",
+        "es": "corbata",
+        "it": "cravatta",
+        "pt": "gravata",
+        "pl": "krawat",
+        "ru": "галстук",
+        "zh": "领带",
+        "ja": "ネクタイ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "zipper",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Clothes",
+      "ipa": "/ˈzɪpɚ/",
+      "definition": "Two rows of small metal or plastic teeth that close a jacket or a bag.",
+      "examples": [
+        "The zipper on my jacket is broken."
+      ],
+      "translations": {
+        "uk": "блискавка",
+        "de": "Reißverschluss",
+        "fr": "fermeture éclair",
+        "es": "cremallera",
+        "it": "cerniera",
+        "pt": "zíper",
+        "pl": "zamek błyskawiczny",
+        "ru": "молния",
+        "zh": "拉链",
+        "ja": "ファスナー"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "button",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Clothes",
+      "ipa": "/ˈbʌtən/",
+      "definition": "A small round thing on clothes that you push through a hole to close them.",
+      "examples": [
+        "A button fell off my shirt."
+      ],
+      "translations": {
+        "uk": "ґудзик",
+        "de": "Knopf",
+        "fr": "bouton",
+        "es": "botón",
+        "it": "bottone",
+        "pt": "botão",
+        "pl": "guzik",
+        "ru": "пуговица",
+        "zh": "纽扣",
+        "ja": "ボタン"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "sleeve",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Clothes",
+      "ipa": "/sliːv/",
+      "definition": "The part of a shirt or coat that covers your arm.",
+      "examples": [
+        "I like shirts with short sleeves."
+      ],
+      "translations": {
+        "uk": "рукав",
+        "de": "Ärmel",
+        "fr": "manche",
+        "es": "manga",
+        "it": "manica",
+        "pt": "manga",
+        "pl": "rękaw",
+        "ru": "рукав",
+        "zh": "袖子",
+        "ja": "袖"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "collar",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Clothes",
+      "ipa": "/ˈkɑːlɚ/",
+      "definition": "The part of a shirt or coat that goes around your neck.",
+      "examples": [
+        "There's a stain on your collar."
+      ],
+      "translations": {
+        "uk": "комір",
+        "de": "Kragen",
+        "fr": "col",
+        "es": "cuello",
+        "it": "colletto",
+        "pt": "gola",
+        "pl": "kołnierz",
+        "ru": "воротник",
+        "zh": "衣领",
+        "ja": "襟"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "fabric",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Clothes",
+      "ipa": "/ˈfæbrɪk/",
+      "definition": "Cloth that is used to make clothes, curtains and similar things.",
+      "examples": [
+        "This fabric is soft and warm."
+      ],
+      "translations": {
+        "uk": "тканина",
+        "de": "Stoff",
+        "fr": "tissu",
+        "es": "tela",
+        "it": "tessuto",
+        "pt": "tecido",
+        "pl": "tkanina",
+        "ru": "ткань",
+        "zh": "布料",
+        "ja": "生地"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "cotton",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Clothes",
+      "ipa": "/ˈkɑːtən/",
+      "definition": "A soft natural cloth made from a plant.",
+      "examples": [
+        "This T-shirt is made of cotton."
+      ],
+      "translations": {
+        "uk": "бавовна",
+        "de": "Baumwolle",
+        "fr": "coton",
+        "es": "algodón",
+        "it": "cotone",
+        "pt": "algodão",
+        "pl": "bawełna",
+        "ru": "хлопок",
+        "zh": "棉",
+        "ja": "綿"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "wool",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Clothes",
+      "ipa": "/wʊl/",
+      "definition": "Soft thick hair from sheep, made into warm clothes.",
+      "examples": [
+        "My grandma knitted me a wool scarf."
+      ],
+      "translations": {
+        "uk": "вовна",
+        "de": "Wolle",
+        "fr": "laine",
+        "es": "lana",
+        "it": "lana",
+        "pt": "lã",
+        "pl": "wełna",
+        "ru": "шерсть",
+        "zh": "羊毛",
+        "ja": "ウール"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "leather",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Clothes",
+      "ipa": "/ˈleðɚ/",
+      "definition": "Animal skin used to make shoes, bags and jackets.",
+      "examples": [
+        "She bought a black leather jacket."
+      ],
+      "translations": {
+        "uk": "шкіра",
+        "de": "Leder",
+        "fr": "cuir",
+        "es": "cuero",
+        "it": "pelle",
+        "pt": "couro",
+        "pl": "skóra",
+        "ru": "кожа",
+        "zh": "皮革",
+        "ja": "革"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "silk",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Clothes",
+      "ipa": "/sɪlk/",
+      "definition": "Very smooth, shiny and expensive cloth.",
+      "examples": [
+        "The dress is made of silk."
+      ],
+      "translations": {
+        "uk": "шовк",
+        "de": "Seide",
+        "fr": "soie",
+        "es": "seda",
+        "it": "seta",
+        "pt": "seda",
+        "pl": "jedwab",
+        "ru": "шёлк",
+        "zh": "丝绸",
+        "ja": "シルク"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "denim",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Clothes",
+      "ipa": "/ˈdenɪm/",
+      "definition": "Strong blue cotton cloth used to make jeans.",
+      "examples": [
+        "I love my old denim jacket."
+      ],
+      "translations": {
+        "uk": "джинсова тканина",
+        "de": "Jeansstoff",
+        "fr": "jean",
+        "es": "tela vaquera",
+        "it": "denim",
+        "pt": "jeans",
+        "pl": "dżins",
+        "ru": "джинсовая ткань",
+        "zh": "牛仔布",
+        "ja": "デニム"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "outfit",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Clothes",
+      "ipa": "/ˈaʊtfɪt/",
+      "definition": "A set of clothes that you wear together.",
+      "examples": [
+        "What outfit are you wearing to the party?"
+      ],
+      "translations": {
+        "uk": "вбрання",
+        "de": "Outfit",
+        "fr": "tenue",
+        "es": "conjunto",
+        "it": "outfit",
+        "pt": "look",
+        "pl": "strój",
+        "ru": "наряд",
+        "zh": "一套衣服",
+        "ja": "コーデ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "fashionable",
+      "part_of_speech": "adjective",
+      "cefr": "B1",
+      "topic": "Clothes",
+      "ipa": "/ˈfæʃənəbəl/",
+      "definition": "Popular at a particular time; in fashion.",
+      "examples": [
+        "Wide jeans are fashionable again."
+      ],
+      "translations": {
+        "uk": "модний",
+        "de": "modisch",
+        "fr": "à la mode",
+        "es": "de moda",
+        "it": "alla moda",
+        "pt": "na moda",
+        "pl": "modny",
+        "ru": "модный",
+        "zh": "时尚的",
+        "ja": "流行の"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "baggy",
+      "part_of_speech": "adjective",
+      "cefr": "B1",
+      "topic": "Clothes",
+      "ipa": "/ˈbæɡi/",
+      "definition": "Loose and big, not tight on the body.",
+      "examples": [
+        "He likes baggy trousers."
+      ],
+      "translations": {
+        "uk": "мішкуватий",
+        "de": "weit",
+        "fr": "ample",
+        "es": "holgado",
+        "it": "largo",
+        "pt": "largo",
+        "pl": "workowaty",
+        "ru": "мешковатый",
+        "zh": "宽松的",
+        "ja": "だぶだぶの"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "striped",
+      "part_of_speech": "adjective",
+      "cefr": "B1",
+      "topic": "Clothes",
+      "ipa": "/straɪpt/",
+      "definition": "With lines of different colors.",
+      "examples": [
+        "She's wearing a striped shirt."
+      ],
+      "translations": {
+        "uk": "смугастий",
+        "de": "gestreift",
+        "fr": "rayé",
+        "es": "de rayas",
+        "it": "a righe",
+        "pt": "listrado",
+        "pl": "w paski",
+        "ru": "полосатый",
+        "zh": "条纹的",
+        "ja": "しま模様の"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "vest",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Clothes",
+      "ipa": "/vest/",
+      "definition": "In the US, a piece of clothing without sleeves worn over a shirt.",
+      "examples": [
+        "He wore a suit with a gray vest."
+      ],
+      "translations": {
+        "uk": "жилет",
+        "de": "Weste",
+        "fr": "gilet",
+        "es": "chaleco",
+        "it": "gilet",
+        "pt": "colete",
+        "pl": "kamizelka",
+        "ru": "жилет",
+        "zh": "背心",
+        "ja": "ベスト"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "cap",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Clothes",
+      "ipa": "/kæp/",
+      "definition": "A soft hat with a hard part at the front.",
+      "examples": [
+        "He always wears a baseball cap."
+      ],
+      "translations": {
+        "uk": "кепка",
+        "de": "Kappe",
+        "fr": "casquette",
+        "es": "gorra",
+        "it": "berretto",
+        "pt": "boné",
+        "pl": "czapka z daszkiem",
+        "ru": "кепка",
+        "zh": "鸭舌帽",
+        "ja": "キャップ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "jewelry",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Clothes",
+      "ipa": "/ˈdʒuːəlri/",
+      "definition": "Rings, necklaces and similar things that people wear as decoration.",
+      "examples": [
+        "She doesn't wear much jewelry."
+      ],
+      "translations": {
+        "uk": "прикраси",
+        "de": "Schmuck",
+        "fr": "bijoux",
+        "es": "joyas",
+        "it": "gioielli",
+        "pt": "joias",
+        "pl": "biżuteria",
+        "ru": "украшения",
+        "zh": "首饰",
+        "ja": "アクセサリー"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "necklace",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Clothes",
+      "ipa": "/ˈnekləs/",
+      "definition": "A piece of jewelry that you wear around your neck.",
+      "examples": [
+        "He gave her a silver necklace."
+      ],
+      "translations": {
+        "uk": "намисто",
+        "de": "Halskette",
+        "fr": "collier",
+        "es": "collar",
+        "it": "collana",
+        "pt": "colar",
+        "pl": "naszyjnik",
+        "ru": "ожерелье",
+        "zh": "项链",
+        "ja": "ネックレス"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "bracelet",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Clothes",
+      "ipa": "/ˈbreɪslət/",
+      "definition": "A piece of jewelry that you wear around your wrist.",
+      "examples": [
+        "She made a bracelet from beads."
+      ],
+      "translations": {
+        "uk": "браслет",
+        "de": "Armband",
+        "fr": "bracelet",
+        "es": "pulsera",
+        "it": "braccialetto",
+        "pt": "pulseira",
+        "pl": "bransoletka",
+        "ru": "браслет",
+        "zh": "手镯",
+        "ja": "ブレスレット"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "earrings",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Clothes",
+      "ipa": "/ˈɪrɪŋz/",
+      "definition": "Jewelry that you wear on your ears.",
+      "examples": [
+        "Those earrings look great with your dress."
+      ],
+      "translations": {
+        "uk": "сережки",
+        "de": "Ohrringe",
+        "fr": "boucles d'oreilles",
+        "es": "pendientes",
+        "it": "orecchini",
+        "pt": "brincos",
+        "pl": "kolczyki",
+        "ru": "серьги",
+        "zh": "耳环",
+        "ja": "イヤリング"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "ring",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Clothes",
+      "ipa": "/rɪŋ/",
+      "definition": "A small round piece of jewelry that you wear on your finger.",
+      "examples": [
+        "She wears a gold ring."
+      ],
+      "translations": {
+        "uk": "каблучка",
+        "de": "Ring",
+        "fr": "bague",
+        "es": "anillo",
+        "it": "anello",
+        "pt": "anel",
+        "pl": "pierścionek",
+        "ru": "кольцо",
+        "zh": "戒指",
+        "ja": "指輪"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "purse",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Clothes",
+      "ipa": "/pɝːs/",
+      "definition": "In the US, a woman's bag for money, keys and other small things.",
+      "examples": [
+        "She put her phone in her purse."
+      ],
+      "translations": {
+        "uk": "сумочка",
+        "de": "Handtasche",
+        "fr": "sac à main",
+        "es": "bolso",
+        "it": "borsetta",
+        "pt": "bolsa",
+        "pl": "torebka",
+        "ru": "сумочка",
+        "zh": "手提包",
+        "ja": "ハンドバッグ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "sunglasses",
+      "part_of_speech": "noun",
+      "cefr": "A1",
+      "topic": "Clothes",
+      "ipa": "/ˈsʌnˌɡlæsɪz/",
+      "definition": "Dark glasses that protect your eyes from the sun.",
+      "examples": [
+        "I can't find my sunglasses."
+      ],
+      "translations": {
+        "uk": "сонцезахисні окуляри",
+        "de": "Sonnenbrille",
+        "fr": "lunettes de soleil",
+        "es": "gafas de sol",
+        "it": "occhiali da sole",
+        "pt": "óculos de sol",
+        "pl": "okulary przeciwsłoneczne",
+        "ru": "солнцезащитные очки",
+        "zh": "太阳镜",
+        "ja": "サングラス"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    }
+  ]
+}

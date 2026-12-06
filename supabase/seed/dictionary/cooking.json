@@ -1,0 +1,557 @@
+{
+  "package": "cooking",
+  "kind": "words",
+  "description": "Cooking verbs and kitchen tools.",
+  "words": [
+    {
+      "word": "roast",
+      "part_of_speech": "verb",
+      "cefr": "B1",
+      "topic": "Cooking",
+      "ipa": "/roʊst/",
+      "definition": "To cook meat or vegetables in an oven or over a fire.",
+      "examples": [
+        "We roasted a chicken for Sunday lunch."
+      ],
+      "translations": {
+        "uk": "запікати",
+        "de": "braten",
+        "fr": "rôtir",
+        "es": "asar",
+        "it": "arrostire",
+        "pt": "assar",
+        "pl": "piec",
+        "ru": "запекать",
+        "zh": "烤",
+        "ja": "ローストする"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "grill",
+      "part_of_speech": "verb",
+      "cefr": "B1",
+      "topic": "Cooking",
+      "ipa": "/ɡrɪl/",
+      "definition": "To cook food over or under strong direct heat.",
+      "examples": [
+        "Dad grilled sausages in the garden."
+      ],
+      "translations": {
+        "uk": "смажити на грилі",
+        "de": "grillen",
+        "fr": "griller",
+        "es": "asar a la parrilla",
+        "it": "grigliare",
+        "pt": "grelhar",
+        "pl": "grillować",
+        "ru": "жарить на гриле",
+        "zh": "烧烤",
+        "ja": "グリルで焼く"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "chop",
+      "part_of_speech": "verb",
+      "cefr": "B1",
+      "topic": "Cooking",
+      "ipa": "/tʃɑːp/",
+      "definition": "To cut food into small pieces with a knife.",
+      "examples": [
+        "Chop the onions and put them in the pan."
+      ],
+      "translations": {
+        "uk": "нарізати",
+        "de": "hacken",
+        "fr": "hacher",
+        "es": "picar",
+        "it": "tritare",
+        "pt": "picar",
+        "pl": "siekać",
+        "ru": "рубить",
+        "zh": "切碎",
+        "ja": "刻む"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "peel",
+      "part_of_speech": "verb",
+      "cefr": "B1",
+      "topic": "Cooking",
+      "ipa": "/piːl/",
+      "definition": "To take the skin off fruit or vegetables.",
+      "examples": [
+        "Peel the potatoes before you boil them."
+      ],
+      "translations": {
+        "uk": "чистити",
+        "de": "schälen",
+        "fr": "éplucher",
+        "es": "pelar",
+        "it": "sbucciare",
+        "pt": "descascar",
+        "pl": "obierać",
+        "ru": "чистить (от кожуры)",
+        "zh": "削皮",
+        "ja": "皮をむく"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "whisk",
+      "part_of_speech": "verb",
+      "cefr": "B2",
+      "topic": "Cooking",
+      "ipa": "/wɪsk/",
+      "definition": "To mix eggs, cream and similar things very quickly.",
+      "examples": [
+        "Whisk the eggs with a little milk."
+      ],
+      "translations": {
+        "uk": "збивати",
+        "de": "verquirlen",
+        "fr": "fouetter",
+        "es": "batir",
+        "it": "sbattere",
+        "pt": "bater",
+        "pl": "ubijać",
+        "ru": "взбивать",
+        "zh": "打蛋",
+        "ja": "泡立てる"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "melt",
+      "part_of_speech": "verb",
+      "cefr": "B1",
+      "topic": "Cooking",
+      "ipa": "/melt/",
+      "definition": "To become liquid when heated, or to make something do this.",
+      "examples": [
+        "Melt the butter in a small pan."
+      ],
+      "translations": {
+        "uk": "розтоплювати",
+        "de": "schmelzen",
+        "fr": "faire fondre",
+        "es": "derretir",
+        "it": "sciogliere",
+        "pt": "derreter",
+        "pl": "roztapiać",
+        "ru": "растапливать",
+        "zh": "融化",
+        "ja": "溶かす"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "saucepan",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Cooking",
+      "ipa": "/ˈsɔːspæn/",
+      "definition": "A deep round pan with a long handle, used for boiling food.",
+      "examples": [
+        "Heat the milk in a saucepan."
+      ],
+      "translations": {
+        "uk": "каструля",
+        "de": "Kochtopf",
+        "fr": "casserole",
+        "es": "cazo",
+        "it": "pentolino",
+        "pt": "panela",
+        "pl": "rondel",
+        "ru": "кастрюля",
+        "zh": "炖锅",
+        "ja": "片手鍋"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "frying pan",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Cooking",
+      "ipa": "/ˈfraɪɪŋ pæn/",
+      "definition": "A flat pan with a long handle, used for frying food.",
+      "examples": [
+        "Put a little oil in the frying pan."
+      ],
+      "translations": {
+        "uk": "сковорода",
+        "de": "Bratpfanne",
+        "fr": "poêle",
+        "es": "sartén",
+        "it": "padella",
+        "pt": "frigideira",
+        "pl": "patelnia",
+        "ru": "сковорода",
+        "zh": "平底锅",
+        "ja": "フライパン"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "cutting board",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Cooking",
+      "ipa": "/ˈkʌtɪŋ bɔːrd/",
+      "definition": "A board you cut food on.",
+      "examples": [
+        "Use the green cutting board for vegetables."
+      ],
+      "translations": {
+        "uk": "обробна дошка",
+        "de": "Schneidebrett",
+        "fr": "planche à découper",
+        "es": "tabla de cortar",
+        "it": "tagliere",
+        "pt": "tábua de corte",
+        "pl": "deska do krojenia",
+        "ru": "разделочная доска",
+        "zh": "砧板",
+        "ja": "まな板"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "grate",
+      "part_of_speech": "verb",
+      "cefr": "B2",
+      "topic": "Cooking",
+      "ipa": "/ɡreɪt/",
+      "definition": "To rub food against a tool with sharp holes to cut it into very small pieces.",
+      "examples": [
+        "Grate some cheese over the pasta."
+      ],
+      "translations": {
+        "uk": "терти",
+        "de": "reiben",
+        "fr": "râper",
+        "es": "rallar",
+        "it": "grattugiare",
+        "pt": "ralar",
+        "pl": "ścierać na tarce",
+        "ru": "тереть на тёрке",
+        "zh": "擦碎",
+        "ja": "すりおろす"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "steam",
+      "part_of_speech": "verb",
+      "cefr": "B1",
+      "topic": "Cooking",
+      "ipa": "/stiːm/",
+      "definition": "To cook food in the hot air that comes from boiling water.",
+      "examples": [
+        "Steam the broccoli for five minutes."
+      ],
+      "translations": {
+        "uk": "готувати на парі",
+        "de": "dämpfen",
+        "fr": "cuire à la vapeur",
+        "es": "cocinar al vapor",
+        "it": "cuocere al vapore",
+        "pt": "cozinhar no vapor",
+        "pl": "gotować na parze",
+        "ru": "готовить на пару",
+        "zh": "蒸",
+        "ja": "蒸す"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "simmer",
+      "part_of_speech": "verb",
+      "cefr": "B2",
+      "topic": "Cooking",
+      "ipa": "/ˈsɪmɚ/",
+      "definition": "To cook something slowly, just below boiling.",
+      "examples": [
+        "Let the soup simmer for twenty minutes."
+      ],
+      "translations": {
+        "uk": "тушкувати на повільному вогні",
+        "de": "köcheln lassen",
+        "fr": "mijoter",
+        "es": "cocer a fuego lento",
+        "it": "cuocere a fuoco lento",
+        "pt": "cozinhar em fogo baixo",
+        "pl": "gotować na wolnym ogniu",
+        "ru": "томить на медленном огне",
+        "zh": "小火慢炖",
+        "ja": "とろ火で煮る"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "marinate",
+      "part_of_speech": "verb",
+      "cefr": "B2",
+      "topic": "Cooking",
+      "ipa": "/ˈmerəneɪt/",
+      "definition": "To leave meat or fish in a sauce before cooking to give it flavor.",
+      "examples": [
+        "Marinate the chicken in lemon and garlic overnight."
+      ],
+      "translations": {
+        "uk": "маринувати",
+        "de": "marinieren",
+        "fr": "faire mariner",
+        "es": "marinar",
+        "it": "marinare",
+        "pt": "marinar",
+        "pl": "marynować",
+        "ru": "мариновать",
+        "zh": "腌制",
+        "ja": "マリネする"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "tablespoon",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Cooking",
+      "ipa": "/ˈteɪblspuːn/",
+      "definition": "A large spoon, or the amount it holds, used to measure food.",
+      "examples": [
+        "Add two tablespoons of sugar."
+      ],
+      "translations": {
+        "uk": "столова ложка",
+        "de": "Esslöffel",
+        "fr": "cuillère à soupe",
+        "es": "cucharada",
+        "it": "cucchiaio",
+        "pt": "colher de sopa",
+        "pl": "łyżka",
+        "ru": "столовая ложка",
+        "zh": "汤匙",
+        "ja": "大さじ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "teaspoon",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Cooking",
+      "ipa": "/ˈtiːspuːn/",
+      "definition": "A small spoon, or the amount it holds, used to measure food.",
+      "examples": [
+        "Add half a teaspoon of salt."
+      ],
+      "translations": {
+        "uk": "чайна ложка",
+        "de": "Teelöffel",
+        "fr": "cuillère à café",
+        "es": "cucharadita",
+        "it": "cucchiaino",
+        "pt": "colher de chá",
+        "pl": "łyżeczka",
+        "ru": "чайная ложка",
+        "zh": "茶匙",
+        "ja": "小さじ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "dough",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Cooking",
+      "ipa": "/doʊ/",
+      "definition": "A soft mixture of flour and water used to make bread or pizza.",
+      "examples": [
+        "Leave the dough in a warm place for an hour."
+      ],
+      "translations": {
+        "uk": "тісто",
+        "de": "Teig",
+        "fr": "pâte",
+        "es": "masa",
+        "it": "impasto",
+        "pt": "massa",
+        "pl": "ciasto",
+        "ru": "тесто",
+        "zh": "面团",
+        "ja": "生地"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "knead",
+      "part_of_speech": "verb",
+      "cefr": "C1",
+      "topic": "Cooking",
+      "ipa": "/niːd/",
+      "definition": "To press and fold dough with your hands to make it smooth.",
+      "examples": [
+        "Knead the dough for ten minutes."
+      ],
+      "translations": {
+        "uk": "місити",
+        "de": "kneten",
+        "fr": "pétrir",
+        "es": "amasar",
+        "it": "impastare",
+        "pt": "sovar",
+        "pl": "wyrabiać",
+        "ru": "месить",
+        "zh": "揉面",
+        "ja": "こねる"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "flip",
+      "part_of_speech": "verb",
+      "cefr": "B1",
+      "topic": "Cooking",
+      "ipa": "/flɪp/",
+      "definition": "To turn something over quickly.",
+      "examples": [
+        "Flip the pancake when it's golden."
+      ],
+      "translations": {
+        "uk": "перевертати",
+        "de": "wenden",
+        "fr": "retourner",
+        "es": "dar la vuelta",
+        "it": "girare",
+        "pt": "virar",
+        "pl": "przewracać",
+        "ru": "переворачивать",
+        "zh": "翻面",
+        "ja": "ひっくり返す"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "drain",
+      "part_of_speech": "verb",
+      "cefr": "B2",
+      "topic": "Cooking",
+      "ipa": "/dreɪn/",
+      "definition": "To pour away the water from food after cooking it.",
+      "examples": [
+        "Drain the pasta and add the sauce."
+      ],
+      "translations": {
+        "uk": "зливати воду",
+        "de": "abgießen",
+        "fr": "égoutter",
+        "es": "escurrir",
+        "it": "scolare",
+        "pt": "escorrer",
+        "pl": "odcedzać",
+        "ru": "сливать воду",
+        "zh": "沥干",
+        "ja": "水を切る"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "spatula",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "Cooking",
+      "ipa": "/ˈspætʃələ/",
+      "definition": "A kitchen tool with a wide flat end, used for turning or spreading food.",
+      "examples": [
+        "Turn the eggs with a spatula."
+      ],
+      "translations": {
+        "uk": "лопатка",
+        "de": "Pfannenwender",
+        "fr": "spatule",
+        "es": "espátula",
+        "it": "spatola",
+        "pt": "espátula",
+        "pl": "łopatka",
+        "ru": "лопатка",
+        "zh": "锅铲",
+        "ja": "フライ返し"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "blender",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Cooking",
+      "ipa": "/ˈblendɚ/",
+      "definition": "An electric machine that mixes food or makes it into a liquid.",
+      "examples": [
+        "Put the bananas and milk in the blender."
+      ],
+      "translations": {
+        "uk": "блендер",
+        "de": "Mixer",
+        "fr": "mixeur",
+        "es": "licuadora",
+        "it": "frullatore",
+        "pt": "liquidificador",
+        "pl": "blender",
+        "ru": "блендер",
+        "zh": "搅拌机",
+        "ja": "ミキサー"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "leftovers",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Cooking",
+      "ipa": "/ˈleftoʊvɚz/",
+      "definition": "Food that is not eaten at a meal and is kept for later.",
+      "examples": [
+        "We had the leftovers for lunch the next day."
+      ],
+      "translations": {
+        "uk": "залишки їжі",
+        "de": "Reste",
+        "fr": "restes",
+        "es": "sobras",
+        "it": "avanzi",
+        "pt": "sobras",
+        "pl": "resztki",
+        "ru": "остатки еды",
+        "zh": "剩菜",
+        "ja": "残り物"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    }
+  ]
+}

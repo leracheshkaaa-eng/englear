@@ -1,0 +1,132 @@
+{
+  "package": "colors-2",
+  "kind": "words",
+  "description": "Shades of color.",
+  "words": [
+    {
+      "word": "beige",
+      "part_of_speech": "adjective",
+      "cefr": "B1",
+      "topic": "Colors",
+      "ipa": "/beɪʒ/",
+      "definition": "Light brown, like sand.",
+      "examples": [
+        "She bought a beige coat."
+      ],
+      "translations": {
+        "uk": "бежевий",
+        "de": "beige",
+        "fr": "beige",
+        "es": "beige",
+        "it": "beige",
+        "pt": "bege",
+        "pl": "beżowy",
+        "ru": "бежевый",
+        "zh": "米色的",
+        "ja": "ベージュの"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "turquoise",
+      "part_of_speech": "adjective",
+      "cefr": "B2",
+      "topic": "Colors",
+      "ipa": "/ˈtɝːkwɔɪz/",
+      "definition": "Greenish blue, like a tropical sea.",
+      "examples": [
+        "The water was a beautiful turquoise."
+      ],
+      "translations": {
+        "uk": "бірюзовий",
+        "de": "türkis",
+        "fr": "turquoise",
+        "es": "turquesa",
+        "it": "turchese",
+        "pt": "turquesa",
+        "pl": "turkusowy",
+        "ru": "бирюзовый",
+        "zh": "绿松石色的",
+        "ja": "ターコイズの"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "navy",
+      "part_of_speech": "adjective",
+      "cefr": "B1",
+      "topic": "Colors",
+      "ipa": "/ˈneɪvi/",
+      "definition": "Very dark blue.",
+      "examples": [
+        "He wore a navy suit."
+      ],
+      "translations": {
+        "uk": "темно-синій",
+        "de": "marineblau",
+        "fr": "bleu marine",
+        "es": "azul marino",
+        "it": "blu navy",
+        "pt": "azul-marinho",
+        "pl": "granatowy",
+        "ru": "тёмно-синий",
+        "zh": "藏青色的",
+        "ja": "紺色の"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "bright",
+      "part_of_speech": "adjective",
+      "cefr": "A2",
+      "topic": "Colors",
+      "ipa": "/braɪt/",
+      "definition": "Strong and easy to see; full of light.",
+      "examples": [
+        "She painted her room bright yellow."
+      ],
+      "translations": {
+        "uk": "яскравий",
+        "de": "hell",
+        "fr": "vif",
+        "es": "brillante",
+        "it": "vivace",
+        "pt": "vivo",
+        "pl": "jasny",
+        "ru": "яркий",
+        "zh": "鲜艳的",
+        "ja": "明るい"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "pale",
+      "part_of_speech": "adjective",
+      "cefr": "B1",
+      "topic": "Colors",
+      "ipa": "/peɪl/",
+      "definition": "Light, with not much color.",
+      "examples": [
+        "He was wearing a pale blue shirt."
+      ],
+      "translations": {
+        "uk": "блідий",
+        "de": "blass",
+        "fr": "pâle",
+        "es": "pálido",
+        "it": "pallido",
+        "pt": "pálido",
+        "pl": "blady",
+        "ru": "бледный",
+        "zh": "浅色的",
+        "ja": "淡い"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    }
+  ]
+}

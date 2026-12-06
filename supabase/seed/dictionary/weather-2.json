@@ -1,0 +1,282 @@
+{
+  "package": "weather-2",
+  "kind": "words",
+  "description": "More weather words.",
+  "words": [
+    {
+      "word": "drizzle",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Weather",
+      "ipa": "/ˈdrɪzəl/",
+      "definition": "Light rain with very small drops.",
+      "examples": [
+        "It's only a drizzle — we don't need an umbrella."
+      ],
+      "translations": {
+        "uk": "мряка",
+        "de": "Nieselregen",
+        "fr": "bruine",
+        "es": "llovizna",
+        "it": "pioggerella",
+        "pt": "garoa",
+        "pl": "mżawka",
+        "ru": "морось",
+        "zh": "毛毛雨",
+        "ja": "霧雨"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "foggy",
+      "part_of_speech": "adjective",
+      "cefr": "A2",
+      "topic": "Weather",
+      "ipa": "/ˈfɑːɡi/",
+      "definition": "With thick cloud near the ground, so it is hard to see.",
+      "examples": [
+        "It's very foggy this morning, so drive slowly."
+      ],
+      "translations": {
+        "uk": "туманний",
+        "de": "neblig",
+        "fr": "brumeux",
+        "es": "con niebla",
+        "it": "nebbioso",
+        "pt": "com neblina",
+        "pl": "mglisty",
+        "ru": "туманный",
+        "zh": "有雾的",
+        "ja": "霧の深い"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "hail",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "Weather",
+      "ipa": "/heɪl/",
+      "definition": "Small balls of ice that fall from the sky like rain.",
+      "examples": [
+        "The hail damaged the cars in the street."
+      ],
+      "translations": {
+        "uk": "град",
+        "de": "Hagel",
+        "fr": "grêle",
+        "es": "granizo",
+        "it": "grandine",
+        "pt": "granizo",
+        "pl": "grad",
+        "ru": "град",
+        "zh": "冰雹",
+        "ja": "ひょう"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "frost",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Weather",
+      "ipa": "/frɔːst/",
+      "definition": "A thin white layer of ice on surfaces when it is very cold.",
+      "examples": [
+        "There was frost on the car this morning."
+      ],
+      "translations": {
+        "uk": "іній",
+        "de": "Frost",
+        "fr": "givre",
+        "es": "escarcha",
+        "it": "brina",
+        "pt": "geada",
+        "pl": "szron",
+        "ru": "иней",
+        "zh": "霜",
+        "ja": "霜"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "breeze",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Weather",
+      "ipa": "/briːz/",
+      "definition": "A light, pleasant wind.",
+      "examples": [
+        "A cool breeze came from the sea."
+      ],
+      "translations": {
+        "uk": "вітерець",
+        "de": "Brise",
+        "fr": "brise",
+        "es": "brisa",
+        "it": "brezza",
+        "pt": "brisa",
+        "pl": "bryza",
+        "ru": "ветерок",
+        "zh": "微风",
+        "ja": "そよ風"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "heatwave",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "Weather",
+      "ipa": "/ˈhiːtweɪv/",
+      "definition": "A period of unusually hot weather.",
+      "examples": [
+        "During the heatwave, the schools closed early."
+      ],
+      "translations": {
+        "uk": "спека",
+        "de": "Hitzewelle",
+        "fr": "canicule",
+        "es": "ola de calor",
+        "it": "ondata di caldo",
+        "pt": "onda de calor",
+        "pl": "fala upałów",
+        "ru": "жара",
+        "zh": "热浪",
+        "ja": "熱波"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "stormy",
+      "part_of_speech": "adjective",
+      "cefr": "A2",
+      "topic": "Weather",
+      "ipa": "/ˈstɔːrmi/",
+      "definition": "With strong winds, heavy rain and often thunder.",
+      "examples": [
+        "It was a dark and stormy night."
+      ],
+      "translations": {
+        "uk": "штормовий",
+        "de": "stürmisch",
+        "fr": "orageux",
+        "es": "tormentoso",
+        "it": "tempestoso",
+        "pt": "tempestuoso",
+        "pl": "burzowy",
+        "ru": "штормовой",
+        "zh": "暴风雨的",
+        "ja": "嵐の"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "puddle",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Weather",
+      "ipa": "/ˈpʌdəl/",
+      "definition": "A small pool of rain water on the ground.",
+      "examples": [
+        "The kids jumped in every puddle."
+      ],
+      "translations": {
+        "uk": "калюжа",
+        "de": "Pfütze",
+        "fr": "flaque",
+        "es": "charco",
+        "it": "pozzanghera",
+        "pt": "poça",
+        "pl": "kałuża",
+        "ru": "лужа",
+        "zh": "水坑",
+        "ja": "水たまり"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "mild",
+      "part_of_speech": "adjective",
+      "cefr": "B1",
+      "topic": "Weather",
+      "ipa": "/maɪld/",
+      "definition": "Not too cold or too hot.",
+      "examples": [
+        "The winter here is usually mild."
+      ],
+      "translations": {
+        "uk": "м'який",
+        "de": "mild",
+        "fr": "doux",
+        "es": "templado",
+        "it": "mite",
+        "pt": "ameno",
+        "pl": "łagodny",
+        "ru": "мягкий",
+        "zh": "温和的",
+        "ja": "穏やかな"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "chilly",
+      "part_of_speech": "adjective",
+      "cefr": "B1",
+      "topic": "Weather",
+      "ipa": "/ˈtʃɪli/",
+      "definition": "Cold enough to be a little unpleasant.",
+      "examples": [
+        "It's chilly outside — take a jacket."
+      ],
+      "translations": {
+        "uk": "прохолодний",
+        "de": "kühl",
+        "fr": "frais",
+        "es": "fresco",
+        "it": "freddino",
+        "pt": "friozinho",
+        "pl": "chłodny",
+        "ru": "прохладный",
+        "zh": "寒冷的",
+        "ja": "肌寒い"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "soaked",
+      "part_of_speech": "adjective",
+      "cefr": "B1",
+      "topic": "Weather",
+      "ipa": "/soʊkt/",
+      "definition": "Completely wet.",
+      "examples": [
+        "We got soaked on the way home."
+      ],
+      "translations": {
+        "uk": "промоклий",
+        "de": "durchnässt",
+        "fr": "trempé",
+        "es": "empapado",
+        "it": "fradicio",
+        "pt": "encharcado",
+        "pl": "przemoczony",
+        "ru": "промокший",
+        "zh": "湿透的",
+        "ja": "ずぶ濡れの"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    }
+  ]
+}

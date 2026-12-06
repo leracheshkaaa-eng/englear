@@ -1,0 +1,482 @@
+{
+  "package": "shopping-2",
+  "kind": "words",
+  "description": "More shopping: paying, returns, sales.",
+  "words": [
+    {
+      "word": "refund",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Shopping",
+      "ipa": "/ˈriːfʌnd/",
+      "definition": "Money that is given back to you when you return something you bought.",
+      "examples": [
+        "The shoes broke, so I asked for a refund."
+      ],
+      "translations": {
+        "uk": "повернення грошей",
+        "de": "Rückerstattung",
+        "fr": "remboursement",
+        "es": "reembolso",
+        "it": "rimborso",
+        "pt": "reembolso",
+        "pl": "zwrot pieniędzy",
+        "ru": "возврат денег",
+        "zh": "退款",
+        "ja": "返金"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "checkout",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Shopping",
+      "ipa": "/ˈtʃekaʊt/",
+      "definition": "The place in a shop, or the last step online, where you pay.",
+      "examples": [
+        "There was a long line at the checkout."
+      ],
+      "translations": {
+        "uk": "каса",
+        "de": "Kasse",
+        "fr": "caisse",
+        "es": "caja",
+        "it": "cassa",
+        "pt": "caixa",
+        "pl": "kasa",
+        "ru": "касса",
+        "zh": "收银台",
+        "ja": "レジ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "aisle",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Shopping",
+      "ipa": "/aɪl/",
+      "definition": "A long passage between the shelves in a supermarket.",
+      "examples": [
+        "The rice is in aisle five."
+      ],
+      "translations": {
+        "uk": "прохід між полицями",
+        "de": "Gang",
+        "fr": "allée",
+        "es": "pasillo",
+        "it": "corsia",
+        "pt": "corredor",
+        "pl": "alejka",
+        "ru": "проход между рядами",
+        "zh": "过道",
+        "ja": "通路"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "basket",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Shopping",
+      "ipa": "/ˈbæskɪt/",
+      "definition": "A container with a handle that you carry things in while shopping.",
+      "examples": [
+        "I only need a basket, not a cart."
+      ],
+      "translations": {
+        "uk": "кошик",
+        "de": "Korb",
+        "fr": "panier",
+        "es": "cesta",
+        "it": "cestino",
+        "pt": "cesta",
+        "pl": "koszyk",
+        "ru": "корзина",
+        "zh": "购物篮",
+        "ja": "かご"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "fitting room",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Shopping",
+      "ipa": "/ˈfɪtɪŋ ruːm/",
+      "definition": "A small room in a clothes shop where you try clothes on.",
+      "examples": [
+        "Can I take these jeans to the fitting room?"
+      ],
+      "translations": {
+        "uk": "примірочна",
+        "de": "Umkleidekabine",
+        "fr": "cabine d'essayage",
+        "es": "probador",
+        "it": "camerino",
+        "pt": "provador",
+        "pl": "przymierzalnia",
+        "ru": "примерочная",
+        "zh": "试衣间",
+        "ja": "試着室"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "price tag",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Shopping",
+      "ipa": "/ˈpraɪs tæɡ/",
+      "definition": "A small label on a product that shows its price.",
+      "examples": [
+        "There's no price tag on this jacket."
+      ],
+      "translations": {
+        "uk": "цінник",
+        "de": "Preisschild",
+        "fr": "étiquette de prix",
+        "es": "etiqueta del precio",
+        "it": "cartellino del prezzo",
+        "pt": "etiqueta de preço",
+        "pl": "metka z ceną",
+        "ru": "ценник",
+        "zh": "价签",
+        "ja": "値札"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "on sale",
+      "part_of_speech": "phrase",
+      "cefr": "A2",
+      "topic": "Shopping",
+      "ipa": "/ɑːn ˈseɪl/",
+      "definition": "Sold at a lower price than usual for a short time.",
+      "examples": [
+        "These boots are on sale this week."
+      ],
+      "translations": {
+        "uk": "зі знижкою",
+        "de": "im Angebot",
+        "fr": "en solde",
+        "es": "en oferta",
+        "it": "in saldo",
+        "pt": "em promoção",
+        "pl": "w promocji",
+        "ru": "со скидкой",
+        "zh": "打折",
+        "ja": "セール中"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "out of stock",
+      "part_of_speech": "phrase",
+      "cefr": "B1",
+      "topic": "Shopping",
+      "ipa": "/ˌaʊt əv ˈstɑːk/",
+      "definition": "Not available in a shop because all of it has been sold.",
+      "examples": [
+        "Sorry, that size is out of stock."
+      ],
+      "translations": {
+        "uk": "немає в наявності",
+        "de": "ausverkauft",
+        "fr": "en rupture de stock",
+        "es": "agotado",
+        "it": "esaurito",
+        "pt": "esgotado",
+        "pl": "niedostępny",
+        "ru": "нет в наличии",
+        "zh": "缺货",
+        "ja": "在庫切れ"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "delivery",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Shopping",
+      "ipa": "/dɪˈlɪvəri/",
+      "definition": "Bringing things you bought to your home.",
+      "examples": [
+        "Delivery is free for orders over 30 dollars."
+      ],
+      "translations": {
+        "uk": "доставка",
+        "de": "Lieferung",
+        "fr": "livraison",
+        "es": "entrega",
+        "it": "consegna",
+        "pt": "entrega",
+        "pl": "dostawa",
+        "ru": "доставка",
+        "zh": "送货",
+        "ja": "配達"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "coupon",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Shopping",
+      "ipa": "/ˈkuːpɑːn/",
+      "definition": "A piece of paper or a code that gives you money off something.",
+      "examples": [
+        "I used a coupon and saved five dollars."
+      ],
+      "translations": {
+        "uk": "купон",
+        "de": "Gutschein",
+        "fr": "bon de réduction",
+        "es": "cupón",
+        "it": "buono sconto",
+        "pt": "cupom",
+        "pl": "kupon",
+        "ru": "купон",
+        "zh": "优惠券",
+        "ja": "クーポン"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "window-shopping",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Shopping",
+      "ipa": "/ˈwɪndoʊ ˌʃɑːpɪŋ/",
+      "definition": "Looking at things in shops without planning to buy anything.",
+      "examples": [
+        "We went window-shopping because we had no money."
+      ],
+      "translations": {
+        "uk": "розглядання вітрин",
+        "de": "Schaufensterbummel",
+        "fr": "lèche-vitrine",
+        "es": "mirar escaparates",
+        "it": "guardare le vetrine",
+        "pt": "olhar vitrines",
+        "pl": "oglądanie wystaw",
+        "ru": "разглядывание витрин",
+        "zh": "逛街看橱窗",
+        "ja": "ウィンドウショッピング"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "loyalty card",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Shopping",
+      "ipa": "/ˈlɔɪəlti kɑːrd/",
+      "definition": "A card from a shop that gives you points or discounts when you buy there often.",
+      "examples": [
+        "Do you have a loyalty card with us?"
+      ],
+      "translations": {
+        "uk": "картка лояльності",
+        "de": "Kundenkarte",
+        "fr": "carte de fidélité",
+        "es": "tarjeta de fidelización",
+        "it": "carta fedeltà",
+        "pt": "cartão fidelidade",
+        "pl": "karta lojalnościowa",
+        "ru": "карта лояльности",
+        "zh": "会员卡",
+        "ja": "ポイントカード"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "shopping list",
+      "part_of_speech": "noun",
+      "cefr": "A1",
+      "topic": "Shopping",
+      "ipa": "/ˈʃɑːpɪŋ lɪst/",
+      "definition": "A list of things you need to buy.",
+      "examples": [
+        "Put milk on the shopping list."
+      ],
+      "translations": {
+        "uk": "список покупок",
+        "de": "Einkaufsliste",
+        "fr": "liste de courses",
+        "es": "lista de la compra",
+        "it": "lista della spesa",
+        "pt": "lista de compras",
+        "pl": "lista zakupów",
+        "ru": "список покупок",
+        "zh": "购物清单",
+        "ja": "買い物リスト"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "second-hand",
+      "part_of_speech": "adjective",
+      "cefr": "B1",
+      "topic": "Shopping",
+      "ipa": "/ˌsekənd ˈhænd/",
+      "definition": "Owned by someone else before you.",
+      "examples": [
+        "I bought a second-hand bike for my brother."
+      ],
+      "translations": {
+        "uk": "вживаний",
+        "de": "gebraucht",
+        "fr": "d'occasion",
+        "es": "de segunda mano",
+        "it": "di seconda mano",
+        "pt": "usado",
+        "pl": "używany",
+        "ru": "подержанный",
+        "zh": "二手的",
+        "ja": "中古の"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "overpriced",
+      "part_of_speech": "adjective",
+      "cefr": "B2",
+      "topic": "Shopping",
+      "ipa": "/ˌoʊvɚˈpraɪst/",
+      "definition": "Costing more than it is worth.",
+      "examples": [
+        "The drinks at the airport are really overpriced."
+      ],
+      "translations": {
+        "uk": "завищений у ціні",
+        "de": "überteuert",
+        "fr": "trop cher",
+        "es": "demasiado caro",
+        "it": "troppo caro",
+        "pt": "caro demais",
+        "pl": "przepłacony",
+        "ru": "слишком дорогой",
+        "zh": "定价过高的",
+        "ja": "高すぎる"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "warranty",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "Shopping",
+      "ipa": "/ˈwɔːrənti/",
+      "definition": "A written promise that a company will repair or replace a product if it breaks.",
+      "examples": [
+        "The laptop has a two-year warranty."
+      ],
+      "translations": {
+        "uk": "гарантія",
+        "de": "Garantie",
+        "fr": "garantie",
+        "es": "garantía",
+        "it": "garanzia",
+        "pt": "garantia",
+        "pl": "gwarancja",
+        "ru": "гарантия",
+        "zh": "保修",
+        "ja": "保証"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "shopkeeper",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Shopping",
+      "ipa": "/ˈʃɑːpkiːpɚ/",
+      "definition": "A person who owns or runs a small shop.",
+      "examples": [
+        "The shopkeeper gave us a free apple."
+      ],
+      "translations": {
+        "uk": "власник крамниці",
+        "de": "Ladenbesitzer",
+        "fr": "commerçant",
+        "es": "tendero",
+        "it": "negoziante",
+        "pt": "lojista",
+        "pl": "sklepikarz",
+        "ru": "владелец магазина",
+        "zh": "店主",
+        "ja": "店主"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "haggle",
+      "part_of_speech": "verb",
+      "cefr": "C1",
+      "topic": "Shopping",
+      "ipa": "/ˈhæɡəl/",
+      "definition": "To argue about the price of something to make it cheaper.",
+      "examples": [
+        "At the market, people haggle over every price."
+      ],
+      "translations": {
+        "uk": "торгуватися",
+        "de": "feilschen",
+        "fr": "marchander",
+        "es": "regatear",
+        "it": "contrattare",
+        "pt": "pechinchar",
+        "pl": "targować się",
+        "ru": "торговаться",
+        "zh": "讨价还价",
+        "ja": "値切る"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "impulse buy",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "Shopping",
+      "ipa": "/ˈɪmpʌls baɪ/",
+      "definition": "Something you buy suddenly without planning to.",
+      "examples": [
+        "The sunglasses were an impulse buy."
+      ],
+      "translations": {
+        "uk": "спонтанна покупка",
+        "de": "Spontankauf",
+        "fr": "achat impulsif",
+        "es": "compra impulsiva",
+        "it": "acquisto d'impulso",
+        "pt": "compra por impulso",
+        "pl": "zakup pod wpływem impulsu",
+        "ru": "спонтанная покупка",
+        "zh": "冲动消费",
+        "ja": "衝動買い"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "package": "places-2",
+  "kind": "words",
+  "description": "Places in a town and in nature.",
+  "words": [
+    {
+      "word": "gallery",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Places",
+      "ipa": "/ˈɡæləri/",
+      "definition": "A building where people can look at paintings and other art.",
+      "examples": [
+        "We spent the afternoon at the art gallery."
+      ],
+      "translations": {
+        "uk": "галерея",
+        "de": "Galerie",
+        "fr": "galerie",
+        "es": "galería",
+        "it": "galleria",
+        "pt": "galeria",
+        "pl": "galeria",
+        "ru": "галерея",
+        "zh": "美术馆",
+        "ja": "美術館"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "cathedral",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Places",
+      "ipa": "/kəˈθiːdrəl/",
+      "definition": "A large and important church.",
+      "examples": [
+        "The old cathedral is in the center of the city."
+      ],
+      "translations": {
+        "uk": "собор",
+        "de": "Kathedrale",
+        "fr": "cathédrale",
+        "es": "catedral",
+        "it": "cattedrale",
+        "pt": "catedral",
+        "pl": "katedra",
+        "ru": "собор",
+        "zh": "大教堂",
+        "ja": "大聖堂"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "harbor",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Places",
+      "ipa": "/ˈhɑːrbɚ/",
+      "definition": "An area of water by the coast where ships and boats stay safely.",
+      "examples": [
+        "Fishing boats were coming back into the harbor."
+      ],
+      "translations": {
+        "uk": "гавань",
+        "de": "Hafen",
+        "fr": "port",
+        "es": "puerto",
+        "it": "porto",
+        "pt": "porto",
+        "pl": "przystań",
+        "ru": "гавань",
+        "zh": "港湾",
+        "ja": "港"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "port",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Places",
+      "ipa": "/pɔːrt/",
+      "definition": "A town or city with a harbor where ships load and unload.",
+      "examples": [
+        "Hamburg is a big port."
+      ],
+      "translations": {
+        "uk": "порт",
+        "de": "Hafenstadt",
+        "fr": "port",
+        "es": "puerto",
+        "it": "porto",
+        "pt": "porto",
+        "pl": "port",
+        "ru": "порт",
+        "zh": "港口",
+        "ja": "港町"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "temple",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Places",
+      "ipa": "/ˈtempəl/",
+      "definition": "A building where people of some religions go to pray.",
+      "examples": [
+        "We visited an old temple in Kyoto."
+      ],
+      "translations": {
+        "uk": "храм",
+        "de": "Tempel",
+        "fr": "temple",
+        "es": "templo",
+        "it": "tempio",
+        "pt": "templo",
+        "pl": "świątynia",
+        "ru": "храм",
+        "zh": "寺庙",
+        "ja": "寺"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "mosque",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Places",
+      "ipa": "/mɑːsk/",
+      "definition": "A building where Muslims go to pray.",
+      "examples": [
+        "The mosque has a beautiful blue dome."
+      ],
+      "translations": {
+        "uk": "мечеть",
+        "de": "Moschee",
+        "fr": "mosquée",
+        "es": "mezquita",
+        "it": "moschea",
+        "pt": "mesquita",
+        "pl": "meczet",
+        "ru": "мечеть",
+        "zh": "清真寺",
+        "ja": "モスク"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "monument",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Places",
+      "ipa": "/ˈmɑːnjəmənt/",
+      "definition": "A statue or building made to remember a person or an event.",
+      "examples": [
+        "There's a monument to the poet in the park."
+      ],
+      "translations": {
+        "uk": "пам'ятник",
+        "de": "Denkmal",
+        "fr": "monument",
+        "es": "monumento",
+        "it": "monumento",
+        "pt": "monumento",
+        "pl": "pomnik",
+        "ru": "памятник",
+        "zh": "纪念碑",
+        "ja": "記念碑"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "fountain",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Places",
+      "ipa": "/ˈfaʊntən/",
+      "definition": "A structure that sends water up into the air, often in a park or square.",
+      "examples": [
+        "The children threw coins into the fountain."
+      ],
+      "translations": {
+        "uk": "фонтан",
+        "de": "Brunnen",
+        "fr": "fontaine",
+        "es": "fuente",
+        "it": "fontana",
+        "pt": "fonte",
+        "pl": "fontanna",
+        "ru": "фонтан",
+        "zh": "喷泉",
+        "ja": "噴水"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "pier",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "Places",
+      "ipa": "/pɪr/",
+      "definition": "A long structure that goes from the land out into the sea.",
+      "examples": [
+        "We walked to the end of the pier."
+      ],
+      "translations": {
+        "uk": "пірс",
+        "de": "Seebrücke",
+        "fr": "jetée",
+        "es": "muelle",
+        "it": "molo",
+        "pt": "píer",
+        "pl": "molo",
+        "ru": "пирс",
+        "zh": "码头",
+        "ja": "桟橋"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "lighthouse",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Places",
+      "ipa": "/ˈlaɪthaʊs/",
+      "definition": "A tall tower by the sea with a strong light to guide ships.",
+      "examples": [
+        "The old lighthouse is now a small museum."
+      ],
+      "translations": {
+        "uk": "маяк",
+        "de": "Leuchtturm",
+        "fr": "phare",
+        "es": "faro",
+        "it": "faro",
+        "pt": "farol",
+        "pl": "latarnia morska",
+        "ru": "маяк",
+        "zh": "灯塔",
+        "ja": "灯台"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "cave",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Places",
+      "ipa": "/keɪv/",
+      "definition": "A large hole in the side of a hill or under the ground.",
+      "examples": [
+        "Bats live in the cave."
+      ],
+      "translations": {
+        "uk": "печера",
+        "de": "Höhle",
+        "fr": "grotte",
+        "es": "cueva",
+        "it": "grotta",
+        "pt": "caverna",
+        "pl": "jaskinia",
+        "ru": "пещера",
+        "zh": "山洞",
+        "ja": "洞窟"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "waterfall",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Places",
+      "ipa": "/ˈwɔːtɚfɔːl/",
+      "definition": "A place where a river falls from a high place.",
+      "examples": [
+        "We swam under the waterfall."
+      ],
+      "translations": {
+        "uk": "водоспад",
+        "de": "Wasserfall",
+        "fr": "cascade",
+        "es": "cascada",
+        "it": "cascata",
+        "pt": "cachoeira",
+        "pl": "wodospad",
+        "ru": "водопад",
+        "zh": "瀑布",
+        "ja": "滝"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "playground",
+      "part_of_speech": "noun",
+      "cefr": "A1",
+      "topic": "Places",
+      "ipa": "/ˈpleɪɡraʊnd/",
+      "definition": "An outdoor area where children play, often with swings and slides.",
+      "examples": [
+        "The kids are at the playground."
+      ],
+      "translations": {
+        "uk": "дитячий майданчик",
+        "de": "Spielplatz",
+        "fr": "aire de jeux",
+        "es": "parque infantil",
+        "it": "parco giochi",
+        "pt": "parquinho",
+        "pl": "plac zabaw",
+        "ru": "детская площадка",
+        "zh": "游乐场",
+        "ja": "遊び場"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "aquarium",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Places",
+      "ipa": "/əˈkweriəm/",
+      "definition": "A building where people can see fish and other sea animals.",
+      "examples": [
+        "We saw sharks at the aquarium."
+      ],
+      "translations": {
+        "uk": "акваріум",
+        "de": "Aquarium",
+        "fr": "aquarium",
+        "es": "acuario",
+        "it": "acquario",
+        "pt": "aquário",
+        "pl": "akwarium",
+        "ru": "океанариум",
+        "zh": "水族馆",
+        "ja": "水族館"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "cinema",
+      "part_of_speech": "noun",
+      "cefr": "A1",
+      "topic": "Places",
+      "ipa": "/ˈsɪnəmə/",
+      "definition": "A building where people go to watch films; in the US often called a movie theater.",
+      "examples": [
+        "Let's go to the cinema on Friday."
+      ],
+      "translations": {
+        "uk": "кінотеатр",
+        "de": "Kino",
+        "fr": "cinéma",
+        "es": "cine",
+        "it": "cinema",
+        "pt": "cinema",
+        "pl": "kino",
+        "ru": "кинотеатр",
+        "zh": "电影院",
+        "ja": "映画館"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "fire station",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Places",
+      "ipa": "/ˈfaɪɚ ˌsteɪʃən/",
+      "definition": "A building where firefighters and fire engines wait for calls.",
+      "examples": [
+        "The fire station is next to the school."
+      ],
+      "translations": {
+        "uk": "пожежна частина",
+        "de": "Feuerwache",
+        "fr": "caserne de pompiers",
+        "es": "estación de bomberos",
+        "it": "caserma dei pompieri",
+        "pt": "quartel de bombeiros",
+        "pl": "remiza strażacka",
+        "ru": "пожарная часть",
+        "zh": "消防站",
+        "ja": "消防署"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "town hall",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Places",
+      "ipa": "/ˌtaʊn ˈhɔːl/",
+      "definition": "The building where a town's local government works.",
+      "examples": [
+        "You can get a new ID at the town hall."
+      ],
+      "translations": {
+        "uk": "ратуша",
+        "de": "Rathaus",
+        "fr": "mairie",
+        "es": "ayuntamiento",
+        "it": "municipio",
+        "pt": "prefeitura",
+        "pl": "ratusz",
+        "ru": "ратуша",
+        "zh": "市政厅",
+        "ja": "市役所"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "embassy",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "Places",
+      "ipa": "/ˈembəsi/",
+      "definition": "The building where people who represent their country in a foreign country work.",
+      "examples": [
+        "She went to the embassy to get a visa."
+      ],
+      "translations": {
+        "uk": "посольство",
+        "de": "Botschaft",
+        "fr": "ambassade",
+        "es": "embajada",
+        "it": "ambasciata",
+        "pt": "embaixada",
+        "pl": "ambasada",
+        "ru": "посольство",
+        "zh": "大使馆",
+        "ja": "大使館"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    }
+  ]
+}

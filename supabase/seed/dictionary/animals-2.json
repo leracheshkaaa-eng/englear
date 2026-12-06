@@ -1,0 +1,582 @@
+{
+  "package": "animals-2",
+  "kind": "words",
+  "description": "Wild animals, pets and animal body parts.",
+  "words": [
+    {
+      "word": "hedgehog",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Animals",
+      "ipa": "/ˈhedʒhɑːɡ/",
+      "definition": "A small brown animal covered in sharp spines.",
+      "examples": [
+        "We saw a hedgehog in the garden at night."
+      ],
+      "translations": {
+        "uk": "їжак",
+        "de": "Igel",
+        "fr": "hérisson",
+        "es": "erizo",
+        "it": "riccio",
+        "pt": "ouriço",
+        "pl": "jeż",
+        "ru": "ёж",
+        "zh": "刺猬",
+        "ja": "ハリネズミ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "squirrel",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Animals",
+      "ipa": "/ˈskwɝːəl/",
+      "definition": "A small animal with a long fluffy tail that lives in trees.",
+      "examples": [
+        "A squirrel took the nut from my hand."
+      ],
+      "translations": {
+        "uk": "білка",
+        "de": "Eichhörnchen",
+        "fr": "écureuil",
+        "es": "ardilla",
+        "it": "scoiattolo",
+        "pt": "esquilo",
+        "pl": "wiewiórka",
+        "ru": "белка",
+        "zh": "松鼠",
+        "ja": "リス"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "owl",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Animals",
+      "ipa": "/aʊl/",
+      "definition": "A bird with big eyes that hunts at night.",
+      "examples": [
+        "We heard an owl in the forest."
+      ],
+      "translations": {
+        "uk": "сова",
+        "de": "Eule",
+        "fr": "hibou",
+        "es": "búho",
+        "it": "gufo",
+        "pt": "coruja",
+        "pl": "sowa",
+        "ru": "сова",
+        "zh": "猫头鹰",
+        "ja": "フクロウ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "eagle",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Animals",
+      "ipa": "/ˈiːɡəl/",
+      "definition": "A large strong bird that hunts small animals.",
+      "examples": [
+        "An eagle flew high above the mountains."
+      ],
+      "translations": {
+        "uk": "орел",
+        "de": "Adler",
+        "fr": "aigle",
+        "es": "águila",
+        "it": "aquila",
+        "pt": "águia",
+        "pl": "orzeł",
+        "ru": "орёл",
+        "zh": "鹰",
+        "ja": "ワシ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "parrot",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Animals",
+      "ipa": "/ˈperət/",
+      "definition": "A colorful bird that can copy human words.",
+      "examples": [
+        "Our parrot can say \"hello\"."
+      ],
+      "translations": {
+        "uk": "папуга",
+        "de": "Papagei",
+        "fr": "perroquet",
+        "es": "loro",
+        "it": "pappagallo",
+        "pt": "papagaio",
+        "pl": "papuga",
+        "ru": "попугай",
+        "zh": "鹦鹉",
+        "ja": "オウム"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "octopus",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Animals",
+      "ipa": "/ˈɑːktəpəs/",
+      "definition": "A sea animal with a soft body and eight long arms.",
+      "examples": [
+        "An octopus can change its color."
+      ],
+      "translations": {
+        "uk": "восьминіг",
+        "de": "Krake",
+        "fr": "pieuvre",
+        "es": "pulpo",
+        "it": "polpo",
+        "pt": "polvo",
+        "pl": "ośmiornica",
+        "ru": "осьминог",
+        "zh": "章鱼",
+        "ja": "タコ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "turtle",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Animals",
+      "ipa": "/ˈtɝːtəl/",
+      "definition": "An animal with a hard shell that lives in or near water.",
+      "examples": [
+        "We swam with a sea turtle."
+      ],
+      "translations": {
+        "uk": "черепаха",
+        "de": "Schildkröte",
+        "fr": "tortue",
+        "es": "tortuga",
+        "it": "tartaruga",
+        "pt": "tartaruga",
+        "pl": "żółw",
+        "ru": "черепаха",
+        "zh": "海龟",
+        "ja": "カメ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "lizard",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Animals",
+      "ipa": "/ˈlɪzɚd/",
+      "definition": "A small animal with four short legs, a long tail and dry skin.",
+      "examples": [
+        "A lizard was sitting on the warm stone."
+      ],
+      "translations": {
+        "uk": "ящірка",
+        "de": "Eidechse",
+        "fr": "lézard",
+        "es": "lagarto",
+        "it": "lucertola",
+        "pt": "lagarto",
+        "pl": "jaszczurka",
+        "ru": "ящерица",
+        "zh": "蜥蜴",
+        "ja": "トカゲ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "mosquito",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Animals",
+      "ipa": "/məˈskiːtoʊ/",
+      "definition": "A small flying insect that bites people and drinks their blood.",
+      "examples": [
+        "I got three mosquito bites last night."
+      ],
+      "translations": {
+        "uk": "комар",
+        "de": "Mücke",
+        "fr": "moustique",
+        "es": "mosquito",
+        "it": "zanzara",
+        "pt": "mosquito",
+        "pl": "komar",
+        "ru": "комар",
+        "zh": "蚊子",
+        "ja": "蚊"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "deer",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Animals",
+      "ipa": "/dɪr/",
+      "definition": "A large wild animal; the male has horns like branches.",
+      "examples": [
+        "We saw two deer near the road."
+      ],
+      "translations": {
+        "uk": "олень",
+        "de": "Hirsch",
+        "fr": "cerf",
+        "es": "ciervo",
+        "it": "cervo",
+        "pt": "cervo",
+        "pl": "jeleń",
+        "ru": "олень",
+        "zh": "鹿",
+        "ja": "シカ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "fox",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Animals",
+      "ipa": "/fɑːks/",
+      "definition": "A wild animal like a small dog with red fur and a thick tail.",
+      "examples": [
+        "A fox ran across the field."
+      ],
+      "translations": {
+        "uk": "лисиця",
+        "de": "Fuchs",
+        "fr": "renard",
+        "es": "zorro",
+        "it": "volpe",
+        "pt": "raposa",
+        "pl": "lis",
+        "ru": "лиса",
+        "zh": "狐狸",
+        "ja": "キツネ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "hamster",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Animals",
+      "ipa": "/ˈhæmstɚ/",
+      "definition": "A small furry animal that people keep as a pet.",
+      "examples": [
+        "My hamster sleeps all day."
+      ],
+      "translations": {
+        "uk": "хом'як",
+        "de": "Hamster",
+        "fr": "hamster",
+        "es": "hámster",
+        "it": "criceto",
+        "pt": "hamster",
+        "pl": "chomik",
+        "ru": "хомяк",
+        "zh": "仓鼠",
+        "ja": "ハムスター"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "donkey",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Animals",
+      "ipa": "/ˈdɑːŋki/",
+      "definition": "An animal like a small horse with long ears.",
+      "examples": [
+        "The donkey carried the bags up the hill."
+      ],
+      "translations": {
+        "uk": "віслюк",
+        "de": "Esel",
+        "fr": "âne",
+        "es": "burro",
+        "it": "asino",
+        "pt": "burro",
+        "pl": "osioł",
+        "ru": "осёл",
+        "zh": "驴",
+        "ja": "ロバ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "camel",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Animals",
+      "ipa": "/ˈkæməl/",
+      "definition": "A large desert animal with one or two humps on its back.",
+      "examples": [
+        "We rode a camel in the desert."
+      ],
+      "translations": {
+        "uk": "верблюд",
+        "de": "Kamel",
+        "fr": "chameau",
+        "es": "camello",
+        "it": "cammello",
+        "pt": "camelo",
+        "pl": "wielbłąd",
+        "ru": "верблюд",
+        "zh": "骆驼",
+        "ja": "ラクダ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "kangaroo",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Animals",
+      "ipa": "/ˌkæŋɡəˈruː/",
+      "definition": "An Australian animal that jumps on its strong back legs.",
+      "examples": [
+        "A baby kangaroo lives in its mother's pocket."
+      ],
+      "translations": {
+        "uk": "кенгуру",
+        "de": "Känguru",
+        "fr": "kangourou",
+        "es": "canguro",
+        "it": "canguro",
+        "pt": "canguru",
+        "pl": "kangur",
+        "ru": "кенгуру",
+        "zh": "袋鼠",
+        "ja": "カンガルー"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "penguin",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Animals",
+      "ipa": "/ˈpeŋɡwɪn/",
+      "definition": "A black and white sea bird that cannot fly but swims very well.",
+      "examples": [
+        "Penguins live in very cold places."
+      ],
+      "translations": {
+        "uk": "пінгвін",
+        "de": "Pinguin",
+        "fr": "manchot",
+        "es": "pingüino",
+        "it": "pinguino",
+        "pt": "pinguim",
+        "pl": "pingwin",
+        "ru": "пингвин",
+        "zh": "企鹅",
+        "ja": "ペンギン"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "paw",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Animals",
+      "ipa": "/pɔː/",
+      "definition": "The foot of an animal such as a cat or a dog.",
+      "examples": [
+        "The dog gave me its paw."
+      ],
+      "translations": {
+        "uk": "лапа",
+        "de": "Pfote",
+        "fr": "patte",
+        "es": "pata",
+        "it": "zampa",
+        "pt": "pata",
+        "pl": "łapa",
+        "ru": "лапа",
+        "zh": "爪子",
+        "ja": "足"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "feather",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Animals",
+      "ipa": "/ˈfeðɚ/",
+      "definition": "One of the soft light things that cover a bird's body.",
+      "examples": [
+        "The pillow is filled with feathers."
+      ],
+      "translations": {
+        "uk": "перо",
+        "de": "Feder",
+        "fr": "plume",
+        "es": "pluma",
+        "it": "piuma",
+        "pt": "pena",
+        "pl": "pióro",
+        "ru": "перо",
+        "zh": "羽毛",
+        "ja": "羽"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "claw",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Animals",
+      "ipa": "/klɔː/",
+      "definition": "A sharp curved nail on an animal's foot.",
+      "examples": [
+        "The cat scratched me with its claws."
+      ],
+      "translations": {
+        "uk": "кіготь",
+        "de": "Kralle",
+        "fr": "griffe",
+        "es": "garra",
+        "it": "artiglio",
+        "pt": "garra",
+        "pl": "pazur",
+        "ru": "коготь",
+        "zh": "爪",
+        "ja": "かぎ爪"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "beak",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Animals",
+      "ipa": "/biːk/",
+      "definition": "The hard pointed mouth of a bird.",
+      "examples": [
+        "The bird held a worm in its beak."
+      ],
+      "translations": {
+        "uk": "дзьоб",
+        "de": "Schnabel",
+        "fr": "bec",
+        "es": "pico",
+        "it": "becco",
+        "pt": "bico",
+        "pl": "dziób",
+        "ru": "клюв",
+        "zh": "鸟嘴",
+        "ja": "くちばし"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "nest",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Animals",
+      "ipa": "/nest/",
+      "definition": "A home that a bird builds for its eggs.",
+      "examples": [
+        "There's a bird's nest in our tree."
+      ],
+      "translations": {
+        "uk": "гніздо",
+        "de": "Nest",
+        "fr": "nid",
+        "es": "nido",
+        "it": "nido",
+        "pt": "ninho",
+        "pl": "gniazdo",
+        "ru": "гнездо",
+        "zh": "鸟巢",
+        "ja": "巣"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "herd",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Animals",
+      "ipa": "/hɝːd/",
+      "definition": "A large group of animals of one kind that live together.",
+      "examples": [
+        "A herd of cows was crossing the road."
+      ],
+      "translations": {
+        "uk": "стадо",
+        "de": "Herde",
+        "fr": "troupeau",
+        "es": "manada",
+        "it": "mandria",
+        "pt": "manada",
+        "pl": "stado",
+        "ru": "стадо",
+        "zh": "兽群",
+        "ja": "群れ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "endangered species",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "Animals",
+      "ipa": "/ɪnˌdeɪndʒɚd ˈspiːʃiːz/",
+      "definition": "A kind of animal or plant that may soon disappear completely.",
+      "examples": [
+        "The snow leopard is an endangered species."
+      ],
+      "translations": {
+        "uk": "вид під загрозою зникнення",
+        "de": "bedrohte Art",
+        "fr": "espèce menacée",
+        "es": "especie en peligro de extinción",
+        "it": "specie in via di estinzione",
+        "pt": "espécie ameaçada",
+        "pl": "zagrożony gatunek",
+        "ru": "вымирающий вид",
+        "zh": "濒危物种",
+        "ja": "絶滅危惧種"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    }
+  ]
+}

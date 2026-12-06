@@ -1,0 +1,716 @@
+{
+  "package": "practice-4",
+  "description": "Nine reading and listening practices A1–C2 on the new dictionary topics: shopping, cooking, the internet, university, business and places. C2 gets its first listening.",
+  "lessons": [
+    {
+      "kind": "practice",
+      "skill": "reading",
+      "cefr": "A1",
+      "sequence": 20,
+      "topic": "School",
+      "title": "Tom's week at school",
+      "description": "Tom writes about his school week: his favorite days, his lunch and his friends.",
+      "material": {
+        "type": "blog",
+        "body": "Hi! My name is Tom. I am eleven, and I go to Hill Street School.\n\nOn Monday we have maths and English. I like English, but maths is hard for me. On Tuesday we have art. Art is my favorite lesson. We paint and draw, and our teacher, Miss Green, is very funny.\n\nOn Wednesday we have sport. We play football in the park next to the school. On Thursday we go to the library and read books. On Friday we have music, and I play the drums.\n\nI have lunch at school every day. I usually eat pasta and an apple. My best friend is Sam. He sits next to me in class. After school we walk home together."
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Before you read: match the words with their meanings.",
+          "pairs": {
+            "library": "a room or building with a lot of books",
+            "lunch": "a meal in the middle of the day",
+            "drums": "a musical instrument you hit with sticks",
+            "favorite": "the one you like best"
+          }
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Tom is eleven years old.",
+          "answer": "true",
+          "explanation": "“I am eleven”"
+        },
+        {
+          "type": "choice",
+          "prompt": "What is Tom's favorite lesson?",
+          "options": ["maths", "art", "music"],
+          "answer": "art",
+          "explanation": "“Art is my favorite lesson.”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Maths is easy for Tom.",
+          "answer": "false",
+          "explanation": "“maths is hard for me”"
+        },
+        {
+          "type": "fill",
+          "prompt": "On Wednesday they play ___ in the park.",
+          "answer": "football",
+          "explanation": "“We play football in the park next to the school.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "What does Tom do on Friday?",
+          "options": ["He reads books.", "He plays the drums.", "He paints."],
+          "answer": "He plays the drums.",
+          "explanation": "“On Friday we have music, and I play the drums.”"
+        },
+        {
+          "type": "fill",
+          "prompt": "Tom's best friend is ___.",
+          "answer": "Sam",
+          "explanation": "“My best friend is Sam.”"
+        }
+      ]
+    },
+    {
+      "kind": "practice",
+      "skill": "listening",
+      "cefr": "A1",
+      "sequence": 21,
+      "topic": "Shopping",
+      "title": "Dialogue: in the clothes shop",
+      "description": "Maya buys a T-shirt. Listen to her talk to the shop assistant.",
+      "material": {
+        "type": "dialogue",
+        "segments": [
+          { "speaker": "Assistant", "text": "Hello! Can I help you?" },
+          { "speaker": "Maya", "text": "Yes, please. I'm looking for a T-shirt." },
+          { "speaker": "Assistant", "text": "What color would you like?" },
+          { "speaker": "Maya", "text": "Blue, please. Size small." },
+          { "speaker": "Assistant", "text": "Here you are. The fitting room is over there." },
+          { "speaker": "Maya", "text": "Thank you. ... It's good. How much is it?" },
+          { "speaker": "Assistant", "text": "It's twelve dollars. But it's on sale today, so it's ten dollars." },
+          { "speaker": "Maya", "text": "Great! Can I pay by card?" },
+          { "speaker": "Assistant", "text": "Yes, of course. Do you want a bag?" },
+          { "speaker": "Maya", "text": "No, thanks. I have a bag." }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Before you listen: match the words with their meanings.",
+          "pairs": {
+            "fitting room": "a small room where you try clothes on",
+            "on sale": "cheaper than usual for a short time",
+            "card": "a small plastic thing you can pay with",
+            "size": "how big or small clothes are"
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "What does Maya want to buy?",
+          "options": ["a T-shirt", "a jacket", "a bag"],
+          "answer": "a T-shirt",
+          "explanation": "“I'm looking for a T-shirt.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "What color does she want?",
+          "options": ["red", "blue", "black"],
+          "answer": "blue",
+          "explanation": "“Blue, please.”"
+        },
+        {
+          "type": "fill",
+          "prompt": "She wants size ___.",
+          "answer": "small",
+          "explanation": "“Size small.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "How much does Maya pay?",
+          "options": ["ten dollars", "twelve dollars", "twenty dollars"],
+          "answer": "ten dollars",
+          "explanation": "“it's on sale today, so it's ten dollars”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Maya pays by card.",
+          "answer": "true",
+          "explanation": "“Can I pay by card?” — “Yes, of course.”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Maya takes a bag from the shop.",
+          "answer": "false",
+          "explanation": "“No, thanks. I have a bag.”"
+        },
+        {
+          "type": "listen",
+          "text": "I'm looking for a T-shirt"
+        }
+      ]
+    },
+    {
+      "kind": "practice",
+      "skill": "reading",
+      "cefr": "A2",
+      "sequence": 22,
+      "topic": "Internet",
+      "title": "An email to a new online friend",
+      "description": "Lucía writes her first email to Ben, a boy she met in an online game.",
+      "material": {
+        "type": "email",
+        "body": "Hi Ben,\n\nIt's Lucía from the game! Thanks for adding me as a friend yesterday. You asked about my life, so here it is.\n\nI live in Valencia, in Spain, with my mum, my dad and my little brother, Pablo. He is eight and he loves dinosaurs. I'm fourteen and I'm in my third year at secondary school.\n\nI don't play games every day. My parents say I can only play at the weekend, for two hours. During the week I do my homework and I go to swimming practice on Tuesdays and Thursdays.\n\nI also have a small channel where I post videos about drawing. It has only fifty subscribers, but I'm happy because people leave nice comments. My next video is about drawing cats. I'll send you the link when it's ready.\n\nWhat about you? Where do you live? Do you have any brothers or sisters? Write soon!\n\nLucía\n\nP.S. Can you send me a screenshot of your new castle in the game? It looks amazing."
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Before you read: match the words with their meanings.",
+          "pairs": {
+            "subscriber": "a person who follows a channel",
+            "link": "text you click to go to a web page",
+            "screenshot": "a picture of what is on your screen",
+            "comment": "a short message under a post or video"
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "Where did Lucía and Ben meet?",
+          "options": ["at school", "in an online game", "at swimming practice"],
+          "answer": "in an online game",
+          "explanation": "“It's Lucía from the game! Thanks for adding me as a friend yesterday.”"
+        },
+        {
+          "type": "fill",
+          "prompt": "Lucía's brother is called ___.",
+          "answer": "Pablo",
+          "explanation": "“my little brother, Pablo”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Lucía plays games every day after school.",
+          "answer": "false",
+          "explanation": "“My parents say I can only play at the weekend, for two hours.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "When does Lucía go swimming?",
+          "options": ["on Mondays and Wednesdays", "on Tuesdays and Thursdays", "at the weekend"],
+          "answer": "on Tuesdays and Thursdays",
+          "explanation": "“I go to swimming practice on Tuesdays and Thursdays”"
+        },
+        {
+          "type": "fill",
+          "prompt": "Her channel has ___ subscribers.",
+          "answer": "fifty",
+          "accept": ["50"],
+          "explanation": "“It has only fifty subscribers”"
+        },
+        {
+          "type": "choice",
+          "prompt": "What is her next video about?",
+          "options": ["drawing cats", "dinosaurs", "swimming"],
+          "answer": "drawing cats",
+          "explanation": "“My next video is about drawing cats.”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Lucía wants a screenshot of Ben's castle.",
+          "answer": "true",
+          "explanation": "“Can you send me a screenshot of your new castle in the game?”"
+        }
+      ]
+    },
+    {
+      "kind": "practice",
+      "skill": "listening",
+      "cefr": "A2",
+      "sequence": 23,
+      "topic": "Cooking",
+      "title": "Dialogue: pancakes with Grandma",
+      "description": "Leo makes pancakes with his grandmother. Listen to the steps.",
+      "material": {
+        "type": "dialogue",
+        "segments": [
+          { "speaker": "Grandma", "text": "Right, Leo. Are you ready to make pancakes?" },
+          { "speaker": "Leo", "text": "Yes! What do we need?" },
+          { "speaker": "Grandma", "text": "Two eggs, a cup of flour, a cup of milk and a little salt. Oh, and a tablespoon of sugar." },
+          { "speaker": "Leo", "text": "OK. I've got the eggs. What first?" },
+          { "speaker": "Grandma", "text": "Put the flour and the sugar in the big bowl. Now add the eggs and whisk them." },
+          { "speaker": "Leo", "text": "Like this? It's very thick." },
+          { "speaker": "Grandma", "text": "That's fine. Now pour in the milk slowly and mix again. Good. Now it's smooth." },
+          { "speaker": "Leo", "text": "Can I use the frying pan?" },
+          { "speaker": "Grandma", "text": "Yes, but be careful, it's hot. Put a little butter in the pan first." },
+          { "speaker": "Leo", "text": "How long do I cook it?" },
+          { "speaker": "Grandma", "text": "About one minute. When it's golden, flip it. ... Oh! It's on the floor!" },
+          { "speaker": "Leo", "text": "Sorry, Grandma! The next one will be better. I promise." }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Before you listen: match the words with their meanings.",
+          "pairs": {
+            "whisk": "to mix very quickly",
+            "frying pan": "a flat pan for cooking food in oil",
+            "flip": "to turn over quickly",
+            "tablespoon": "a big spoon used to measure food"
+          }
+        },
+        {
+          "type": "fill",
+          "prompt": "They need ___ eggs.",
+          "answer": "two",
+          "accept": ["2"],
+          "explanation": "“Two eggs, a cup of flour, a cup of milk”"
+        },
+        {
+          "type": "choice",
+          "prompt": "How much sugar do they need?",
+          "options": ["a cup", "a tablespoon", "a teaspoon"],
+          "answer": "a tablespoon",
+          "explanation": "“a tablespoon of sugar”"
+        },
+        {
+          "type": "order",
+          "prompt": "Put the steps in order.",
+          "order": ["Put the flour and sugar in a bowl.", "Add the eggs and whisk them.", "Pour in the milk and mix.", "Put butter in the pan.", "Flip the pancake."]
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Grandma says the frying pan is hot.",
+          "answer": "true",
+          "explanation": "“be careful, it's hot”"
+        },
+        {
+          "type": "choice",
+          "prompt": "When should Leo flip the pancake?",
+          "options": ["after ten minutes", "when it's golden", "when it's black"],
+          "answer": "when it's golden",
+          "explanation": "“When it's golden, flip it.”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "The first pancake is perfect.",
+          "answer": "false",
+          "explanation": "“Oh! It's on the floor!”"
+        },
+        {
+          "type": "listen",
+          "text": "Pour in the milk slowly and mix again"
+        }
+      ]
+    },
+    {
+      "kind": "practice",
+      "skill": "reading",
+      "cefr": "B1",
+      "sequence": 24,
+      "topic": "Internet",
+      "title": "Five ways to keep your accounts safe",
+      "description": "A short guide from a school newsletter about passwords, codes and strange messages.",
+      "material": {
+        "type": "article",
+        "body": "Last month, three students at our school lost their gaming accounts to hackers. In every case, the problem started with a simple mistake. Here are five easy ways to make sure it doesn't happen to you.\n\n1. Use a different password for every account. If you use the same one everywhere and a hacker finds it, they can open all your accounts at once. A password manager can remember them for you.\n\n2. Turn on verification codes. With this setting, the app sends a short code to your phone every time someone tries to log in from a new device. Even if a hacker knows your password, they can't get in without the code.\n\n3. Never share a code with anyone. Real companies will never ask you for it in a message. If someone does, it's a trick.\n\n4. Be careful with links. Many spam messages say that you have won a prize or that your account will be closed. They want you to click a link and type your password on a fake page. If you are not sure, open the app yourself instead of clicking.\n\n5. Log out on shared computers. If you use a computer at school or in a library, always log out before you leave. Otherwise the next person can use your account.\n\nNone of these steps takes more than five minutes, but together they make your accounts much harder to steal."
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Before you read: match the words with their meanings.",
+          "pairs": {
+            "hacker": "a person who gets into other people's accounts without permission",
+            "verification code": "a short number that proves it is really you",
+            "spam": "unwanted messages sent to many people",
+            "log out": "to stop using your account on a device"
+          }
+        },
+        {
+          "type": "fill",
+          "prompt": "Last month, ___ students at the school lost their gaming accounts.",
+          "answer": "three",
+          "accept": ["3"],
+          "explanation": "“three students at our school lost their gaming accounts to hackers”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Why is it dangerous to use the same password everywhere?",
+          "options": [
+            "A hacker who finds it can open all your accounts.",
+            "You will forget it more easily.",
+            "Apps do not allow the same password twice."
+          ],
+          "answer": "A hacker who finds it can open all your accounts.",
+          "explanation": "“If you use the same one everywhere and a hacker finds it, they can open all your accounts at once.”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "With verification codes, a hacker who knows your password can still not log in.",
+          "answer": "true",
+          "explanation": "“Even if a hacker knows your password, they can't get in without the code.”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Real companies sometimes ask for your code in a message.",
+          "answer": "false",
+          "explanation": "“Real companies will never ask you for it in a message.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "What should you do if you are not sure about a link?",
+          "options": [
+            "Click it quickly and close the page.",
+            "Open the app yourself instead.",
+            "Send it to a friend."
+          ],
+          "answer": "Open the app yourself instead.",
+          "explanation": "“If you are not sure, open the app yourself instead of clicking.”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "The school library has new computers.",
+          "answer": "not_given",
+          "explanation": "The article mentions computers in a library but says nothing about new ones."
+        },
+        {
+          "type": "fill",
+          "prompt": "None of the steps takes more than ___ minutes.",
+          "answer": "five",
+          "accept": ["5"],
+          "explanation": "“None of these steps takes more than five minutes”"
+        }
+      ]
+    },
+    {
+      "kind": "practice",
+      "skill": "listening",
+      "cefr": "B1",
+      "sequence": 25,
+      "topic": "University",
+      "title": "Interview: my first week at university",
+      "description": "A student radio show talks to Priya about her first week on campus.",
+      "material": {
+        "type": "interview",
+        "segments": [
+          { "speaker": "Host", "text": "Welcome back to Campus Radio. With me today is Priya, a freshman studying biology. Priya, how was your first week?" },
+          { "speaker": "Priya", "text": "Honestly? Exciting, but a bit scary. On the first day I got lost three times. The campus is huge, and all the buildings look the same." },
+          { "speaker": "Host", "text": "Where are you living?" },
+          { "speaker": "Priya", "text": "In a dormitory on the north side. I share a room with a girl called Hana. She's studying music, so our room is never quiet — she practices the violin every evening. But she's really kind, and we cook dinner together." },
+          { "speaker": "Host", "text": "What surprised you most about the classes?" },
+          { "speaker": "Priya", "text": "How different they are from school. In lectures there are about three hundred students, so the professor doesn't know your name. Nobody checks if you've done the reading. You have to organize yourself." },
+          { "speaker": "Host", "text": "Any advice for next year's freshmen?" },
+          { "speaker": "Priya", "text": "Two things. First, read the syllabus for every course on the first day — it has all the deadlines. Second, go to your professors' office hours. I was nervous, but my chemistry professor explained a whole topic to me in ten minutes. It's free help, and most students never use it." },
+          { "speaker": "Host", "text": "Great advice. Thanks, Priya." }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Before you listen: match the words with their meanings.",
+          "pairs": {
+            "freshman": "a student in the first year",
+            "dormitory": "a building where students live",
+            "syllabus": "a plan of a course with its topics and tests",
+            "office hours": "times when a teacher is free to help students"
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "What does Priya study?",
+          "options": ["music", "biology", "chemistry"],
+          "answer": "biology",
+          "explanation": "“a freshman studying biology”"
+        },
+        {
+          "type": "fill",
+          "prompt": "On the first day she got lost ___ times.",
+          "answer": "three",
+          "accept": ["3"],
+          "explanation": "“On the first day I got lost three times.”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Priya's roommate plays the violin every evening.",
+          "answer": "true",
+          "explanation": "“she practices the violin every evening”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Why doesn't the professor know the students' names?",
+          "options": [
+            "There are about three hundred students in a lecture.",
+            "The professor is new.",
+            "The students never come to class."
+          ],
+          "answer": "There are about three hundred students in a lecture.",
+          "explanation": "“In lectures there are about three hundred students, so the professor doesn't know your name.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Why should freshmen read the syllabus on the first day?",
+          "options": ["It has all the deadlines.", "It has the professors' phone numbers.", "It is a test."],
+          "answer": "It has all the deadlines.",
+          "explanation": "“read the syllabus for every course on the first day — it has all the deadlines”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Priya's chemistry professor charged her for extra help.",
+          "answer": "false",
+          "explanation": "“It's free help, and most students never use it.”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Priya wants to move to a different dormitory.",
+          "answer": "not_given",
+          "explanation": "She talks about her dormitory and roommate but never says she wants to move."
+        }
+      ]
+    },
+    {
+      "kind": "practice",
+      "skill": "reading",
+      "cefr": "B2",
+      "sequence": 26,
+      "topic": "Business",
+      "title": "How small shops are fighting back",
+      "description": "An article about independent shops that compete with online giants — and sometimes win.",
+      "material": {
+        "type": "article",
+        "body": "Ten years ago, many people predicted the end of the small independent shop. Online retail was growing fast, delivery was getting cheaper, and big chains could always offer lower prices. On many high streets, empty windows seemed to prove them right.\n\nYet in some towns, a surprising number of small shops are not only surviving but growing. What are they doing differently?\n\nThe first answer is that they have stopped trying to compete on price. \"If a customer only wants the cheapest option, they will always find it online,\" says Ruth Mendel, who runs a bookshop in a small town in Vermont. \"I can't beat that, so I don't try. What I can offer is advice. People come in, tell me what they read last, and leave with something they would never have found by scrolling.\"\n\nThe second is turning the shop into a place where things happen. Ruth's shop holds a reading club every Thursday and a story hour for children on Saturday mornings. Other shops run repair workshops, tasting evenings or classes. Customers come for the event and often leave with a purchase.\n\nThird, many independent shops have learned to use the internet rather than fear it. They post on social media, take orders through simple websites and offer local delivery by bike. A loyalty card, once a paper card with stamps, is now often an app.\n\nNone of this is easy. Rents in town centers remain high, and owners often work six or seven days a week. But the shops that survive have understood something the big chains find hard to copy: people still enjoy talking to someone who knows and cares about what they sell."
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Before you read: match the words with their meanings.",
+          "pairs": {
+            "retail": "selling goods to the public",
+            "chain": "a group of shops owned by one company",
+            "purchase": "something that you buy",
+            "loyalty card": "a card that rewards you for buying often"
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "What did many people predict ten years ago?",
+          "options": [
+            "that small shops would disappear",
+            "that online shopping would become more expensive",
+            "that big chains would close"
+          ],
+          "answer": "that small shops would disappear",
+          "explanation": "“many people predicted the end of the small independent shop”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Ruth Mendel tries to sell books more cheaply than online shops.",
+          "answer": "false",
+          "explanation": "“I can't beat that, so I don't try. What I can offer is advice.”"
+        },
+        {
+          "type": "fill",
+          "prompt": "Ruth's shop has a reading club every ___.",
+          "answer": "Thursday",
+          "explanation": "“a reading club every Thursday”"
+        },
+        {
+          "type": "choice",
+          "prompt": "According to the article, why are events useful for shops?",
+          "options": [
+            "Customers who come for them often buy something.",
+            "The town pays the shop for them.",
+            "They are cheaper than advertising online."
+          ],
+          "answer": "Customers who come for them often buy something.",
+          "explanation": "“Customers come for the event and often leave with a purchase.”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Some independent shops deliver locally by bike.",
+          "answer": "true",
+          "explanation": "“offer local delivery by bike”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Ruth's bookshop made more money this year than last year.",
+          "answer": "not_given",
+          "explanation": "The article doesn't give any figures for Ruth's shop."
+        },
+        {
+          "type": "choice",
+          "prompt": "What is the main idea of the last paragraph?",
+          "options": [
+            "Running a small shop is easy now.",
+            "Big chains will soon copy small shops.",
+            "It is hard work, but personal knowledge and care keep small shops alive."
+          ],
+          "answer": "It is hard work, but personal knowledge and care keep small shops alive.",
+          "explanation": "“None of this is easy … people still enjoy talking to someone who knows and cares about what they sell.”"
+        }
+      ]
+    },
+    {
+      "kind": "practice",
+      "skill": "listening",
+      "cefr": "C1",
+      "sequence": 27,
+      "topic": "Places",
+      "title": "Podcast: the last lighthouse keeper",
+      "description": "A travel podcast meets a man who spent twenty years looking after a lighthouse.",
+      "material": {
+        "type": "podcast",
+        "segments": [
+          { "speaker": "Host", "text": "Most lighthouses today run themselves — the lamps switch on automatically and nobody lives there. But for twenty-two years, Alan Price was the keeper of a lighthouse on a small island off the coast of Maine. Alan, what made you take the job?" },
+          { "speaker": "Alan", "text": "To be honest, I needed work, and I've never minded my own company. I was thirty-one, I'd just left the navy, and the advert said: must be comfortable with isolation. I remember thinking, well, that's me." },
+          { "speaker": "Host", "text": "What did a typical day look like?" },
+          { "speaker": "Alan", "text": "People imagine you just sit there watching the sea. In reality, it was mostly maintenance. Salt gets into everything — the metal, the glass, the engine that ran the generator. I'd clean the lens every morning, check the weather instruments every three hours and write it all down in the log book. In winter, if a storm cut us off, the supply boat sometimes couldn't land for two or three weeks, so you learned to plan your food very carefully." },
+          { "speaker": "Host", "text": "Were you ever frightened?" },
+          { "speaker": "Alan", "text": "Once, properly. In 1998 a fishing boat lost its engine in a storm and was drifting toward the rocks. I could see their lights. All I could do was radio the coast guard and keep the lamp turning. They were rescued about forty minutes later, but those were the longest forty minutes of my life." },
+          { "speaker": "Host", "text": "The lighthouse was automated in 2006. How did that feel?" },
+          { "speaker": "Alan", "text": "Mixed, if I'm honest. I understood it — a machine is cheaper and it doesn't get the flu. But it felt like the end of something that had gone on for two hundred years. These days I give tours there in the summer. Visitors always ask if I miss it. I tell them I miss the silence, but not the salt." }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Before you listen: match the words with their meanings.",
+          "pairs": {
+            "keeper": "a person whose job is to look after a place",
+            "isolation": "being far away from other people",
+            "maintenance": "work done to keep something in good condition",
+            "drift": "to be moved slowly by water or wind"
+          }
+        },
+        {
+          "type": "fill",
+          "prompt": "Alan was the keeper of the lighthouse for ___ years.",
+          "answer": "twenty-two",
+          "accept": ["22", "twenty two"],
+          "explanation": "“for twenty-two years, Alan Price was the keeper”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Why did Alan feel the job suited him?",
+          "options": [
+            "He didn't mind being alone.",
+            "He had always loved the sea.",
+            "He wanted to write a book about lighthouses."
+          ],
+          "answer": "He didn't mind being alone.",
+          "explanation": "“I've never minded my own company … must be comfortable with isolation … that's me.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "According to Alan, what took up most of his time?",
+          "options": ["watching the sea", "keeping the equipment in good condition", "talking to the coast guard"],
+          "answer": "keeping the equipment in good condition",
+          "explanation": "“In reality, it was mostly maintenance.”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "In winter the supply boat was sometimes unable to reach the island for weeks.",
+          "answer": "true",
+          "explanation": "“the supply boat sometimes couldn't land for two or three weeks”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Alan rescued the fishermen himself in his own boat.",
+          "answer": "false",
+          "explanation": "“All I could do was radio the coast guard and keep the lamp turning.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "How did Alan feel when the lighthouse was automated?",
+          "options": [
+            "Relieved, because the job was too hard.",
+            "Angry, because he lost his job without warning.",
+            "He understood the reasons but felt something important had ended."
+          ],
+          "answer": "He understood the reasons but felt something important had ended.",
+          "explanation": "“Mixed … I understood it … But it felt like the end of something”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Alan's tours are free for children.",
+          "answer": "not_given",
+          "explanation": "He says he gives tours in the summer but says nothing about prices."
+        }
+      ]
+    },
+    {
+      "kind": "practice",
+      "skill": "listening",
+      "cefr": "C2",
+      "sequence": 28,
+      "topic": "Internet",
+      "title": "Radio talk: who is paying for your attention?",
+      "description": "A short radio talk on the attention economy: why free apps are free, and what that does to us.",
+      "material": {
+        "type": "radio",
+        "segments": [
+          { "speaker": "Speaker", "text": "There's an old saying in technology circles: if you're not paying for the product, you are the product. It's a neat line, but I'd argue it's slightly misleading. What's actually being sold isn't you — it's your attention, sliced into tiny, measurable pieces and auctioned off to the highest bidder, often in the fraction of a second it takes a page to load." },
+          { "speaker": "Speaker", "text": "Once you see it in those terms, a great deal of modern design starts to make sense. The infinite feed that never quite reaches an end. The notification that arrives, conveniently, just as you were about to put the phone down. The video that begins playing before you've decided whether you want to watch it. None of this is accidental. Each feature is tested, measured and refined according to a single question: does it keep people here for longer?" },
+          { "speaker": "Speaker", "text": "Now, I want to be careful not to overstate the case. Plenty of free services are genuinely useful, and advertising has funded newspapers and broadcasting for well over a century. The difference, I think, lies in precision. A newspaper advertiser in 1950 knew roughly who read the paper. A platform today knows what you lingered on, at what time of night, and how that compares with millions of people like you. That isn't merely a more efficient version of the old model; it's a different relationship altogether." },
+          { "speaker": "Speaker", "text": "So what do we do about it? Banning the business model outright strikes me as neither realistic nor desirable. But there's a reasonable case for transparency — for requiring platforms to show, in plain language, what they collect and why — and for giving users a version of the service that isn't optimized for engagement, even if they have to pay a modest fee for it. At the very least, we'd find out how many of us value our attention enough to buy it back." }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "match",
+          "prompt": "Before you listen: match the words with their meanings.",
+          "pairs": {
+            "misleading": "giving the wrong idea",
+            "auction": "to sell to the person who offers the most",
+            "linger": "to stay longer than necessary",
+            "transparency": "being open about what you do and why"
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "Why does the speaker call the old saying \"slightly misleading\"?",
+          "options": [
+            "Because users are not really sold — their attention is.",
+            "Because most apps are not free any more.",
+            "Because advertisers pay users directly."
+          ],
+          "answer": "Because users are not really sold — their attention is.",
+          "explanation": "“What's actually being sold isn't you — it's your attention”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "The speaker believes features like the infinite feed appear by chance.",
+          "answer": "false",
+          "explanation": "“None of this is accidental. Each feature is tested, measured and refined”"
+        },
+        {
+          "type": "fill",
+          "prompt": "According to the speaker, every feature is judged by one question: does it keep people here for ___?",
+          "answer": "longer",
+          "explanation": "“does it keep people here for longer?”"
+        },
+        {
+          "type": "choice",
+          "prompt": "What, for the speaker, is the key difference between old and new advertising?",
+          "options": ["its precision", "its price", "the number of adverts"],
+          "answer": "its precision",
+          "explanation": "“The difference, I think, lies in precision.”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "The speaker thinks that advertising-funded services should be banned.",
+          "answer": "false",
+          "explanation": "“Banning the business model outright strikes me as neither realistic nor desirable.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Which two measures does the speaker support?",
+          "options": [
+            "transparency about data and a paid version not built for engagement",
+            "higher taxes on platforms and age limits",
+            "free newspapers and fewer notifications"
+          ],
+          "answer": "transparency about data and a paid version not built for engagement",
+          "explanation": "“a reasonable case for transparency … and for giving users a version of the service that isn't optimized for engagement”"
+        },
+        {
+          "type": "truefalse",
+          "prompt": "The speaker works for a technology company.",
+          "answer": "not_given",
+          "explanation": "The talk never says where the speaker works."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,557 @@
+{
+  "package": "business",
+  "kind": "words",
+  "description": "Companies, money and deals.",
+  "words": [
+    {
+      "word": "invoice",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "Business",
+      "ipa": "/ˈɪnvɔɪs/",
+      "definition": "A document that lists goods or work and says how much the customer must pay.",
+      "examples": [
+        "We'll send you the invoice at the end of the month."
+      ],
+      "translations": {
+        "uk": "рахунок-фактура",
+        "de": "Rechnung",
+        "fr": "facture",
+        "es": "factura",
+        "it": "fattura",
+        "pt": "fatura",
+        "pl": "faktura",
+        "ru": "счёт-фактура",
+        "zh": "发票",
+        "ja": "請求書"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "investor",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "Business",
+      "ipa": "/ɪnˈvestɚ/",
+      "definition": "A person or company that puts money into a business to make a profit.",
+      "examples": [
+        "The startup found two investors in its first year."
+      ],
+      "translations": {
+        "uk": "інвестор",
+        "de": "Investor",
+        "fr": "investisseur",
+        "es": "inversor",
+        "it": "investitore",
+        "pt": "investidor",
+        "pl": "inwestor",
+        "ru": "инвестор",
+        "zh": "投资者",
+        "ja": "投資家"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "shareholder",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "Business",
+      "ipa": "/ˈʃerhoʊldɚ/",
+      "definition": "A person who owns part of a company.",
+      "examples": [
+        "The shareholders voted for the new plan."
+      ],
+      "translations": {
+        "uk": "акціонер",
+        "de": "Aktionär",
+        "fr": "actionnaire",
+        "es": "accionista",
+        "it": "azionista",
+        "pt": "acionista",
+        "pl": "akcjonariusz",
+        "ru": "акционер",
+        "zh": "股东",
+        "ja": "株主"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "merger",
+      "part_of_speech": "noun",
+      "cefr": "C1",
+      "topic": "Business",
+      "ipa": "/ˈmɝːdʒɚ/",
+      "definition": "When two companies join to become one.",
+      "examples": [
+        "After the merger, many jobs were lost."
+      ],
+      "translations": {
+        "uk": "злиття",
+        "de": "Fusion",
+        "fr": "fusion",
+        "es": "fusión",
+        "it": "fusione",
+        "pt": "fusão",
+        "pl": "fuzja",
+        "ru": "слияние",
+        "zh": "合并",
+        "ja": "合併"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "brand",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Business",
+      "ipa": "/brænd/",
+      "definition": "The name of a product or a company that people know.",
+      "examples": [
+        "Which brand of trainers do you like?"
+      ],
+      "translations": {
+        "uk": "бренд",
+        "de": "Marke",
+        "fr": "marque",
+        "es": "marca",
+        "it": "marca",
+        "pt": "marca",
+        "pl": "marka",
+        "ru": "бренд",
+        "zh": "品牌",
+        "ja": "ブランド"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "competitor",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "Business",
+      "ipa": "/kəmˈpetətɚ/",
+      "definition": "A company that sells the same kind of things as another company.",
+      "examples": [
+        "Our prices are lower than our competitors'."
+      ],
+      "translations": {
+        "uk": "конкурент",
+        "de": "Konkurrent",
+        "fr": "concurrent",
+        "es": "competidor",
+        "it": "concorrente",
+        "pt": "concorrente",
+        "pl": "konkurent",
+        "ru": "конкурент",
+        "zh": "竞争对手",
+        "ja": "競合他社"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "supplier",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "Business",
+      "ipa": "/səˈplaɪɚ/",
+      "definition": "A company that sells goods or materials to other businesses.",
+      "examples": [
+        "We changed our coffee supplier last year."
+      ],
+      "translations": {
+        "uk": "постачальник",
+        "de": "Lieferant",
+        "fr": "fournisseur",
+        "es": "proveedor",
+        "it": "fornitore",
+        "pt": "fornecedor",
+        "pl": "dostawca",
+        "ru": "поставщик",
+        "zh": "供应商",
+        "ja": "仕入れ先"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "client",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Business",
+      "ipa": "/ˈklaɪənt/",
+      "definition": "A person or company that pays for a professional service.",
+      "examples": [
+        "The lawyer is meeting a new client today."
+      ],
+      "translations": {
+        "uk": "клієнт",
+        "de": "Kunde",
+        "fr": "client",
+        "es": "cliente",
+        "it": "cliente",
+        "pt": "cliente",
+        "pl": "klient",
+        "ru": "клиент",
+        "zh": "客户",
+        "ja": "顧客"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "deal",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Business",
+      "ipa": "/diːl/",
+      "definition": "An agreement in business, especially one about buying or selling.",
+      "examples": [
+        "The two companies made a deal worth millions."
+      ],
+      "translations": {
+        "uk": "угода",
+        "de": "Geschäft",
+        "fr": "accord",
+        "es": "trato",
+        "it": "accordo",
+        "pt": "negócio",
+        "pl": "umowa",
+        "ru": "сделка",
+        "zh": "交易",
+        "ja": "取引"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "quarter",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "Business",
+      "ipa": "/ˈkwɔːrtɚ/",
+      "definition": "One of four three-month periods in a business year.",
+      "examples": [
+        "Sales went up in the third quarter."
+      ],
+      "translations": {
+        "uk": "квартал",
+        "de": "Quartal",
+        "fr": "trimestre",
+        "es": "trimestre",
+        "it": "trimestre",
+        "pt": "trimestre",
+        "pl": "kwartał",
+        "ru": "квартал",
+        "zh": "季度",
+        "ja": "四半期"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "turnover",
+      "part_of_speech": "noun",
+      "cefr": "C1",
+      "topic": "Business",
+      "ipa": "/ˈtɝːnoʊvɚ/",
+      "definition": "The total money a business takes in a period of time.",
+      "examples": [
+        "The shop has a yearly turnover of half a million dollars."
+      ],
+      "translations": {
+        "uk": "оборот",
+        "de": "Umsatz",
+        "fr": "chiffre d'affaires",
+        "es": "facturación",
+        "it": "fatturato",
+        "pt": "faturamento",
+        "pl": "obrót",
+        "ru": "оборот",
+        "zh": "营业额",
+        "ja": "売上高"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "stakeholder",
+      "part_of_speech": "noun",
+      "cefr": "C1",
+      "topic": "Business",
+      "ipa": "/ˈsteɪkhoʊldɚ/",
+      "definition": "A person or group that is affected by a business and cares how it does.",
+      "examples": [
+        "The plan was discussed with all the stakeholders."
+      ],
+      "translations": {
+        "uk": "зацікавлена сторона",
+        "de": "Interessengruppe",
+        "fr": "partie prenante",
+        "es": "parte interesada",
+        "it": "portatore di interesse",
+        "pt": "parte interessada",
+        "pl": "interesariusz",
+        "ru": "заинтересованная сторона",
+        "zh": "利益相关者",
+        "ja": "利害関係者"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "headquarters",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "Business",
+      "ipa": "/ˈhedkwɔːrtɚz/",
+      "definition": "The main office of a company or organization.",
+      "examples": [
+        "The company's headquarters are in Seattle."
+      ],
+      "translations": {
+        "uk": "штаб-квартира",
+        "de": "Hauptsitz",
+        "fr": "siège social",
+        "es": "sede central",
+        "it": "sede centrale",
+        "pt": "sede",
+        "pl": "siedziba główna",
+        "ru": "штаб-квартира",
+        "zh": "总部",
+        "ja": "本社"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "branch",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Business",
+      "ipa": "/bræntʃ/",
+      "definition": "One of the offices or shops of a large company in different places.",
+      "examples": [
+        "The bank has a branch near my school."
+      ],
+      "translations": {
+        "uk": "філія",
+        "de": "Filiale",
+        "fr": "succursale",
+        "es": "sucursal",
+        "it": "filiale",
+        "pt": "filial",
+        "pl": "oddział",
+        "ru": "филиал",
+        "zh": "分店",
+        "ja": "支店"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "CEO",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "Business",
+      "ipa": "/ˌsiː iː ˈoʊ/",
+      "definition": "The person with the most power in a company (chief executive officer).",
+      "examples": [
+        "The CEO announced the results on Monday."
+      ],
+      "translations": {
+        "uk": "генеральний директор",
+        "de": "Geschäftsführer",
+        "fr": "PDG",
+        "es": "director ejecutivo",
+        "it": "amministratore delegato",
+        "pt": "CEO",
+        "pl": "prezes",
+        "ru": "генеральный директор",
+        "zh": "首席执行官",
+        "ja": "最高経営責任者"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "market share",
+      "part_of_speech": "noun",
+      "cefr": "C1",
+      "topic": "Business",
+      "ipa": "/ˈmɑːrkɪt ʃer/",
+      "definition": "The part of all sales in a market that one company has.",
+      "examples": [
+        "The new phone helped them win market share."
+      ],
+      "translations": {
+        "uk": "частка ринку",
+        "de": "Marktanteil",
+        "fr": "part de marché",
+        "es": "cuota de mercado",
+        "it": "quota di mercato",
+        "pt": "participação de mercado",
+        "pl": "udział w rynku",
+        "ru": "доля рынка",
+        "zh": "市场份额",
+        "ja": "市場シェア"
+      },
+      "word_type": "collocation",
+      "ielts_category": null
+    },
+    {
+      "word": "partnership",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "Business",
+      "ipa": "/ˈpɑːrtnɚʃɪp/",
+      "definition": "When two people or companies work together and share the results.",
+      "examples": [
+        "The café started a partnership with a local bakery."
+      ],
+      "translations": {
+        "uk": "партнерство",
+        "de": "Partnerschaft",
+        "fr": "partenariat",
+        "es": "asociación",
+        "it": "partnership",
+        "pt": "parceria",
+        "pl": "partnerstwo",
+        "ru": "партнёрство",
+        "zh": "合作关系",
+        "ja": "提携"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "sales",
+      "part_of_speech": "noun",
+      "cefr": "B1",
+      "topic": "Business",
+      "ipa": "/seɪlz/",
+      "definition": "The number of things a company sells, or the part of a company that sells them.",
+      "examples": [
+        "Sales of ice cream go up in summer."
+      ],
+      "translations": {
+        "uk": "продажі",
+        "de": "Verkaufszahlen",
+        "fr": "ventes",
+        "es": "ventas",
+        "it": "vendite",
+        "pt": "vendas",
+        "pl": "sprzedaż",
+        "ru": "продажи",
+        "zh": "销售额",
+        "ja": "売上"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "logo",
+      "part_of_speech": "noun",
+      "cefr": "A2",
+      "topic": "Business",
+      "ipa": "/ˈloʊɡoʊ/",
+      "definition": "A small picture or design that a company uses as its sign.",
+      "examples": [
+        "The logo is printed on every bag."
+      ],
+      "translations": {
+        "uk": "логотип",
+        "de": "Logo",
+        "fr": "logo",
+        "es": "logotipo",
+        "it": "logo",
+        "pt": "logotipo",
+        "pl": "logo",
+        "ru": "логотип",
+        "zh": "标志",
+        "ja": "ロゴ"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "pitch",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "Business",
+      "ipa": "/pɪtʃ/",
+      "definition": "A short talk that tries to persuade someone to buy something or to invest.",
+      "examples": [
+        "She gave a two-minute pitch to the investors."
+      ],
+      "translations": {
+        "uk": "презентація ідеї",
+        "de": "Pitch",
+        "fr": "pitch",
+        "es": "presentación",
+        "it": "presentazione",
+        "pt": "apresentação",
+        "pl": "prezentacja oferty",
+        "ru": "питч",
+        "zh": "推介",
+        "ja": "売り込み"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "retail",
+      "part_of_speech": "noun",
+      "cefr": "B2",
+      "topic": "Business",
+      "ipa": "/ˈriːteɪl/",
+      "definition": "The business of selling goods to the public in shops or online.",
+      "examples": [
+        "She has worked in retail for ten years."
+      ],
+      "translations": {
+        "uk": "роздрібна торгівля",
+        "de": "Einzelhandel",
+        "fr": "commerce de détail",
+        "es": "venta minorista",
+        "it": "vendita al dettaglio",
+        "pt": "varejo",
+        "pl": "handel detaliczny",
+        "ru": "розничная торговля",
+        "zh": "零售",
+        "ja": "小売"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    },
+    {
+      "word": "wholesale",
+      "part_of_speech": "adjective",
+      "cefr": "C1",
+      "topic": "Business",
+      "ipa": "/ˈhoʊlseɪl/",
+      "definition": "Sold in large amounts, usually to shops, at a lower price.",
+      "examples": [
+        "The restaurant buys vegetables at wholesale prices."
+      ],
+      "translations": {
+        "uk": "оптовий",
+        "de": "Großhandels-",
+        "fr": "de gros",
+        "es": "al por mayor",
+        "it": "all'ingrosso",
+        "pt": "atacadista",
+        "pl": "hurtowy",
+        "ru": "оптовый",
+        "zh": "批发的",
+        "ja": "卸売りの"
+      },
+      "word_type": "word",
+      "ielts_category": null
+    }
+  ]
+}
