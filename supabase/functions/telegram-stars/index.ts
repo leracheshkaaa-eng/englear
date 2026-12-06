@@ -55,13 +55,16 @@ async function createInvoice(req: Request, body: Record<string, unknown>) {
   const jwt = (req.headers.get('Authorization') ?? '').replace(/^Bearer\s+/i, '')
   const { data: auth } = await admin.auth.getUser(jwt)
   if (!auth?.user) return json({ error: 'unauthorized' }, 401)
-  const { data: p } = await admin.from('store_products').select('code, kind, interval, stars, active')
+  const { data: p } = await admin.from('store_products').select('code, kind, interval, stars, stars_promo, promo_until, active')
     .eq('code', String(body.product ?? '')).maybeSingle()
   if (!p || !p.active || !p.stars) return json({ error: 'not_found' }, 404)
 
+  // the promo price while a promo runs; the order keeps it (subscriptions renew at it)
+  const promo = p.stars_promo && p.promo_until && new Date(p.promo_until) > new Date()
+  const stars: number = promo ? p.stars_promo : p.stars
   const recurring = p.kind === 'subscription' && p.interval === 'month'
   const { data: order, error } = await admin.from('star_orders')
-    .insert({ user_id: auth.user.id, product_code: p.code, stars: p.stars, recurring }).select('id').single()
+    .insert({ user_id: auth.user.id, product_code: p.code, stars, recurring }).select('id').single()
   if (error) throw error
   const name = NAMES[p.code] ?? { title: p.code, description: 'EngLean purchase' }
   const url = await tg('createInvoiceLink', {
@@ -69,7 +72,7 @@ async function createInvoice(req: Request, body: Record<string, unknown>) {
     description: name.description,
     payload: order.id,
     currency: 'XTR',
-    prices: [{ label: name.title, amount: p.stars }],
+    prices: [{ label: promo ? `${name.title} (−${Math.round(100 - (100 * stars) / p.stars)}% offer)` : name.title, amount: stars }],
     ...(recurring ? { subscription_period: SUBSCRIPTION_PERIOD } : {}),
   })
   return json({ url })

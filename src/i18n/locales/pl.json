@@ -754,7 +754,8 @@
     "starsHint": "Płatność w Telegram Stars: faktura otworzy się w Telegramie, a monety lub plan pojawią się na koncie zaraz po zapłacie.",
     "starsRenews": "odnawia się co 30 dni, anulujesz w każdej chwili w Telegramie",
     "signInToBuy": "Zaloguj się, aby kupić.",
-    "payFailed": "Nie udało się utworzyć płatności. Spróbuj ponownie."
+    "payFailed": "Nie udało się utworzyć płatności. Spróbuj ponownie.",
+    "promo": "−{{pct}}% do {{date}}"
   },
   "footer": {
     "pricing": "Cennik",

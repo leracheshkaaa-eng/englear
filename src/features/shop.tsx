@@ -272,12 +272,25 @@ export function PriceList({ products }: { products: StoreProduct[] }) {
       setBusy(null)
     }
   }
-  const stars = (p: StoreProduct) =>
-    p.stars ? (
-      <span className="inline-flex items-center gap-1 text-sm text-mute">
-        <I.IconStar className="fill-honey text-[#d9a93a]" /> {p.stars}
+  const stars = (p: StoreProduct) => {
+    const s = api.starsNow(p)
+    if (!s) return null
+    return (
+      <span className="inline-flex flex-wrap items-center justify-center gap-x-1.5 gap-y-1 text-sm text-mute">
+        <I.IconStar className="fill-honey text-[#d9a93a]" />
+        {s.was && <s className="opacity-70">{s.was}</s>}
+        <span className={s.was ? 'font-semibold text-plum' : ''}>{s.stars}</span>
+        {s.was && s.until && (
+          <Badge>
+            {t('shop.promo', {
+              pct: Math.round(100 - (100 * s.stars) / s.was),
+              date: new Date(s.until.getTime() - 1).toLocaleDateString(i18n.language, { day: 'numeric', month: 'long' }),
+            })}
+          </Badge>
+        )}
       </span>
-    ) : null
+    )
+  }
   const payButton = (p: StoreProduct, className = '') => (
     <Button onClick={() => pay(p)} disabled={!p.stars || busy !== null} className={className}>
       {p.stars ? t('shop.payStars') : t('shop.soon')}

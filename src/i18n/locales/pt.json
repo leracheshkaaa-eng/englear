@@ -734,7 +734,8 @@
     "starsHint": "O pagamento é em Telegram Stars: a fatura abre no Telegram, e as moedas ou o plano aparecem na sua conta logo após o pagamento.",
     "starsRenews": "renova a cada 30 dias, cancele quando quiser no Telegram",
     "signInToBuy": "Entre para comprar.",
-    "payFailed": "Não foi possível criar o pagamento. Tente novamente."
+    "payFailed": "Não foi possível criar o pagamento. Tente novamente.",
+    "promo": "−{{pct}}% até {{date}}"
   },
   "footer": {
     "pricing": "Preços",

@@ -724,7 +724,8 @@
     "starsHint": "使用 Telegram Stars 支付：账单会在 Telegram 中打开，付款后金币或会员会立即到账。",
     "starsRenews": "每 30 天自动续订，可随时在 Telegram 中取消",
     "signInToBuy": "请先登录再购买。",
-    "payFailed": "无法创建付款，请重试。"
+    "payFailed": "无法创建付款，请重试。",
+    "promo": "{{date}}前 −{{pct}}%"
   },
   "footer": {
     "pricing": "价格",

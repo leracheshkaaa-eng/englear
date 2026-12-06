@@ -734,7 +734,8 @@
     "starsHint": "Le paiement se fait en Telegram Stars : la facture s’ouvre dans Telegram, et les pièces ou l’abonnement arrivent sur votre compte dès le paiement.",
     "starsRenews": "se renouvelle tous les 30 jours, résiliable à tout moment dans Telegram",
     "signInToBuy": "Connectez-vous pour acheter.",
-    "payFailed": "Impossible de créer le paiement. Veuillez réessayer."
+    "payFailed": "Impossible de créer le paiement. Veuillez réessayer.",
+    "promo": "−{{pct}} % jusqu’au {{date}}"
   },
   "footer": {
     "pricing": "Tarifs",

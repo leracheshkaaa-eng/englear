@@ -1299,12 +1299,20 @@ export async function buyItem(code: string): Promise<Wallet> {
   return data as Wallet
 }
 
-export type StoreProduct = { code: string; kind: 'coins' | 'subscription'; coins: number; price_cents: number; currency: string; interval: 'month' | 'year' | null; stars: number | null; data: Record<string, unknown> }
+export type StoreProduct = { code: string; kind: 'coins' | 'subscription'; coins: number; price_cents: number; currency: string; interval: 'month' | 'year' | null; stars: number | null; stars_promo: number | null; promo_until: string | null; data: Record<string, unknown> }
 /** Coin packs and subscriptions for real money (payments are connected separately). */
 export async function storeProducts(): Promise<StoreProduct[]> {
-  const { data, error } = await supabase.from('store_products').select('code, kind, coins, price_cents, currency, interval, stars, data').eq('active', true).order('position')
+  const { data, error } = await supabase.from('store_products').select('code, kind, coins, price_cents, currency, interval, stars, stars_promo, promo_until, data').eq('active', true).order('position')
   if (error) throw error
   return (data ?? []) as StoreProduct[]
+}
+
+/** The Stars price now: the promo price while a promo runs (the server charges the same). */
+export function starsNow(p: StoreProduct): { stars: number; was: number | null; until: Date | null } | null {
+  if (!p.stars) return null
+  const until = p.promo_until ? new Date(p.promo_until) : null
+  if (p.stars_promo && until && until > new Date()) return { stars: p.stars_promo, was: p.stars, until }
+  return { stars: p.stars, was: null, until: null }
 }
 
 /** A Telegram Stars invoice link for a product (the `telegram-stars` function; the buyer must be signed in). */
