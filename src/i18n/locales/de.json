@@ -729,7 +729,12 @@
       "owned": "Das gehört dir schon.",
       "generic": "Kauf nicht möglich. Bitte versuche es noch einmal."
     },
-    "avatarsTitle": "Avatare"
+    "avatarsTitle": "Avatare",
+    "payStars": "In Telegram bezahlen",
+    "starsHint": "Bezahlt wird mit Telegram Stars: Die Rechnung öffnet sich in Telegram, Münzen oder das Abo sind direkt nach der Zahlung in deinem Konto.",
+    "starsRenews": "verlängert sich alle 30 Tage, jederzeit in Telegram kündbar",
+    "signInToBuy": "Melde dich an, um zu kaufen.",
+    "payFailed": "Die Zahlung konnte nicht erstellt werden. Bitte versuche es noch einmal."
   },
   "footer": {
     "pricing": "Preise",

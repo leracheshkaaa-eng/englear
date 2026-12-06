@@ -1,4 +1,5 @@
-import { supabase } from './supabase'
+import { supabase, SUPABASE_URL } from './supabase'
+import { publicAnonKey } from '../../utils/supabase/info'
 import { exerciseToRow, rowToExercise, type Exercise, type ExerciseRow, type Response } from './exercises'
 import { translationLanguage } from '../i18n'
 
@@ -1298,12 +1299,26 @@ export async function buyItem(code: string): Promise<Wallet> {
   return data as Wallet
 }
 
-export type StoreProduct = { code: string; kind: 'coins' | 'subscription'; coins: number; price_cents: number; currency: string; interval: 'month' | 'year' | null; data: Record<string, unknown> }
+export type StoreProduct = { code: string; kind: 'coins' | 'subscription'; coins: number; price_cents: number; currency: string; interval: 'month' | 'year' | null; stars: number | null; data: Record<string, unknown> }
 /** Coin packs and subscriptions for real money (payments are connected separately). */
 export async function storeProducts(): Promise<StoreProduct[]> {
-  const { data, error } = await supabase.from('store_products').select('code, kind, coins, price_cents, currency, interval, data').eq('active', true).order('position')
+  const { data, error } = await supabase.from('store_products').select('code, kind, coins, price_cents, currency, interval, stars, data').eq('active', true).order('position')
   if (error) throw error
   return (data ?? []) as StoreProduct[]
+}
+
+/** A Telegram Stars invoice link for a product (the `telegram-stars` function; the buyer must be signed in). */
+export async function starsInvoice(product: string): Promise<string> {
+  const { data } = await supabase.auth.getSession()
+  const token = data.session?.access_token
+  if (!token) throw new Error('signed_out')
+  const res = await fetch(`${SUPABASE_URL}/functions/v1/telegram-stars`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}`, apikey: publicAnonKey },
+    body: JSON.stringify({ action: 'invoice', product }),
+  })
+  if (!res.ok) throw new Error(`stars ${res.status}`)
+  return (await res.json()).url as string
 }
 
 /* ============================================================

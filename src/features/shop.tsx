@@ -254,6 +254,35 @@ export function Shop({ wallet, onWallet }: { wallet: Wallet; onWallet: (w: Walle
 /** Coin packs and subscriptions with prices (shop and the public pricing page). */
 export function PriceList({ products }: { products: StoreProduct[] }) {
   const { t, i18n } = useTranslation()
+  const [busy, setBusy] = useState<string | null>(null)
+  const [error, setError] = useState<string | null>(null)
+  // Opens the Telegram invoice. The tab is opened before the request, or browsers block it as a popup.
+  async function pay(p: StoreProduct) {
+    setError(null)
+    setBusy(p.code)
+    const tab = window.open('', '_blank')
+    try {
+      const url = await api.starsInvoice(p.code)
+      if (tab) tab.location.href = url
+      else window.location.href = url
+    } catch (e) {
+      tab?.close()
+      setError(e instanceof Error && e.message === 'signed_out' ? t('shop.signInToBuy') : t('shop.payFailed'))
+    } finally {
+      setBusy(null)
+    }
+  }
+  const stars = (p: StoreProduct) =>
+    p.stars ? (
+      <span className="inline-flex items-center gap-1 text-sm text-mute">
+        <I.IconStar className="fill-honey text-[#d9a93a]" /> {p.stars}
+      </span>
+    ) : null
+  const payButton = (p: StoreProduct, className = '') => (
+    <Button onClick={() => pay(p)} disabled={!p.stars || busy !== null} className={className}>
+      {p.stars ? t('shop.payStars') : t('shop.soon')}
+    </Button>
+  )
   const packs = products.filter((p) => p.kind === 'coins')
   const plans = products.filter((p) => p.kind === 'subscription')
   const card = 'rounded-2xl border border-line bg-paper p-4'
@@ -262,14 +291,16 @@ export function PriceList({ products }: { products: StoreProduct[] }) {
   return (
     <>
       <h3 className="mt-10 mb-1 font-display text-2xl font-semibold">{t('shop.buyCoins')}</h3>
-      <p className="mb-3 text-sm text-mute">{t('shop.paymentsSoon')}</p>
+      <p className="mb-3 text-sm text-mute">{t('shop.starsHint')}</p>
+      {error && <p className="mb-3 rounded-xl bg-blush/50 px-4 py-2 text-sm text-warn">{error}</p>}
       <div className="grid gap-3 sm:grid-cols-3">
         {packs.map((p) => (
           <div key={p.code} className={`${card} flex flex-col items-center gap-2 text-center`}>
             <p className="font-display text-3xl font-semibold text-plum"><I.IconCoin /> {p.coins}</p>
             {typeof p.data.bonus_pct === 'number' && <Badge>+{p.data.bonus_pct as number}%</Badge>}
             <p className="font-semibold">{eur(p.price_cents, i18n.language)}</p>
-            <Button disabled>{t('shop.soon')}</Button>
+            {stars(p)}
+            {payButton(p)}
           </div>
         ))}
       </div>
@@ -284,14 +315,16 @@ export function PriceList({ products }: { products: StoreProduct[] }) {
               <p className="font-semibold text-plum">
                 {eur(p.price_cents, i18n.language)} / {t(p.interval === 'year' ? 'shop.year' : 'shop.month')}
               </p>
+              <p className="flex flex-wrap items-center gap-x-2">
+                {stars(p)}
+                {p.stars && p.interval === 'month' && <span className="text-xs text-mute">{t('shop.starsRenews')}</span>}
+              </p>
               <ul className="space-y-1 text-sm text-ink/80">
                 {(tt(`shop.planFeatures.${plan}`, { returnObjects: true }) as string[]).map((f) => (
                   <li key={f}>✓ {f}</li>
                 ))}
               </ul>
-              <Button disabled className="mt-auto">
-                {t('shop.soon')}
-              </Button>
+              {payButton(p, 'mt-auto')}
             </div>
           )
         })}

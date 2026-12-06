@@ -749,7 +749,12 @@
       "owned": "To już jest twoje.",
       "generic": "Nie udało się kupić. Spróbuj ponownie."
     },
-    "avatarsTitle": "Awatary"
+    "avatarsTitle": "Awatary",
+    "payStars": "Zapłać w Telegramie",
+    "starsHint": "Płatność w Telegram Stars: faktura otworzy się w Telegramie, a monety lub plan pojawią się na koncie zaraz po zapłacie.",
+    "starsRenews": "odnawia się co 30 dni, anulujesz w każdej chwili w Telegramie",
+    "signInToBuy": "Zaloguj się, aby kupić.",
+    "payFailed": "Nie udało się utworzyć płatności. Spróbuj ponownie."
   },
   "footer": {
     "pricing": "Cennik",

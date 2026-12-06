@@ -719,7 +719,12 @@
       "owned": "すでに持っています。",
       "generic": "購入できませんでした。もう一度お試しください。"
     },
-    "avatarsTitle": "アバター"
+    "avatarsTitle": "アバター",
+    "payStars": "Telegramで支払う",
+    "starsHint": "お支払いはTelegram Starsです。請求書がTelegramで開き、支払い後すぐにコインやプランがアカウントに反映されます。",
+    "starsRenews": "30日ごとに自動更新、Telegramでいつでも解約できます",
+    "signInToBuy": "購入するにはログインしてください。",
+    "payFailed": "支払いを作成できませんでした。もう一度お試しください。"
   },
   "footer": {
     "pricing": "料金",

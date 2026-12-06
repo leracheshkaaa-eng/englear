@@ -729,7 +729,12 @@
       "owned": "C’est déjà à toi.",
       "generic": "Achat impossible. Réessaie."
     },
-    "avatarsTitle": "Avatars"
+    "avatarsTitle": "Avatars",
+    "payStars": "Payer dans Telegram",
+    "starsHint": "Le paiement se fait en Telegram Stars : la facture s’ouvre dans Telegram, et les pièces ou l’abonnement arrivent sur votre compte dès le paiement.",
+    "starsRenews": "se renouvelle tous les 30 jours, résiliable à tout moment dans Telegram",
+    "signInToBuy": "Connectez-vous pour acheter.",
+    "payFailed": "Impossible de créer le paiement. Veuillez réessayer."
   },
   "footer": {
     "pricing": "Tarifs",

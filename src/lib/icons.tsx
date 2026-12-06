@@ -47,6 +47,7 @@ import {
   Settings,
   Snowflake,
   Sparkles,
+  Star,
   Speech,
   Square,
   Sun,
@@ -98,6 +99,7 @@ export const IconStreak = wrap(Flame)
 export const IconFreeze = wrap(Snowflake)
 export const IconLock = wrap(Lock)
 export const IconSparkle = wrap(Sparkles)
+export const IconStar = wrap(Star)
 export const IconTime = wrap(Clock)
 export const IconBoardPlan = wrap(ClipboardList)
 export const IconDone = wrap(PartyPopper)

@@ -729,7 +729,12 @@
       "owned": "It is already yours.",
       "generic": "Could not buy it. Please try again."
     },
-    "avatarsTitle": "Avatars"
+    "avatarsTitle": "Avatars",
+    "payStars": "Pay in Telegram",
+    "starsHint": "Payment is in Telegram Stars: the invoice opens in Telegram, and coins or the plan appear in your account right after payment.",
+    "starsRenews": "renews every 30 days, cancel any time in Telegram",
+    "signInToBuy": "Sign in to buy.",
+    "payFailed": "Could not create the payment. Please try again."
   },
   "footer": {
     "pricing": "Pricing",
