@@ -1316,11 +1316,11 @@ export function starsNow(p: StoreProduct): { stars: number; was: number | null; 
 }
 
 /** English text of a recorded answer (the `stt` function, Google Speech-to-Text). Throws AiError. */
-export async function transcribe(wav: Blob): Promise<string> {
+export async function transcribe(wav: Blob, hint = ''): Promise<string> {
   const { data } = await supabase.auth.getSession()
   const token = data.session?.access_token
   if (!token) throw new AiError('sign_in_required')
-  const res = await fetch(`${SUPABASE_URL}/functions/v1/stt`, {
+  const res = await fetch(`${SUPABASE_URL}/functions/v1/stt?hint=${encodeURIComponent(hint.slice(0, 400))}`, {
     method: 'POST',
     headers: { 'Content-Type': 'audio/wav', Authorization: `Bearer ${token}`, apikey: publicAnonKey },
     body: wav,

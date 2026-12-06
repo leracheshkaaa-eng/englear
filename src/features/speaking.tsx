@@ -62,6 +62,7 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
   const [busy, setBusy] = useState(false)
   const [feedback, setFeedback] = useState<SpeakingFeedback | null | undefined>(undefined)
   const stopRef = useRef<(() => void) | null>(null)
+  const linesRef = useRef<Line[]>([])
   const bottom = useRef<HTMLDivElement>(null)
 
   // braces matter: newer browsers return a promise from scrollIntoView, and React must not get it back
@@ -69,6 +70,9 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
     bottom.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' })
   }, [lines, phase])
   useEffect(() => () => (stopRef.current?.(), stopSpeaking()), [])
+  useEffect(() => {
+    linesRef.current = lines // the recorder's callback runs later and needs the latest lines
+  }, [lines])
 
   const [mood, setMood] = useState<SpeakingMood>('neutral')
   const say = (text: string, m?: SpeakingMood) => {
@@ -142,7 +146,8 @@ export function Speaking({ status, plus, onSpent, onShop }: { status: AiKindStat
           }
           setPhase('thinking')
           try {
-            const text = await api.transcribe(wav)
+            const lastLean = [...linesRef.current].reverse().find((l) => l.role === 'lean')?.text ?? ''
+            const text = await api.transcribe(wav, lastLean)
             if (text) return send(text)
             setPhase('idle')
             setErr('not_heard')

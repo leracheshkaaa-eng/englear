@@ -35,6 +35,13 @@ Deno.serve(async (req) => {
     const apiKey = Deno.env.get('GOOGLE_TTS_API_KEY')
     if (!apiKey) return json({ error: 'stt_not_configured' }, 503)
 
+    // Lean's last line: the answer usually reuses its words, so they are given to Google as hints
+    const hint = (new URL(req.url).searchParams.get('hint') ?? '').slice(0, 400)
+    const phrases = [...new Set([
+      ...hint.split(/[.,!?;:…]+/).map((p) => p.trim()).filter((p) => p.length > 2 && p.length <= 100),
+      ...(hint.toLowerCase().match(/[a-z']{4,}/g) ?? []),
+    ])].slice(0, 50)
+
     const audio = new Uint8Array(await req.arrayBuffer())
     if (audio.length < 1000 || audio.length > MAX_BYTES) return json({ error: 'bad_audio' }, 400)
 
@@ -48,6 +55,7 @@ Deno.serve(async (req) => {
           languageCode: 'en-US',
           model: 'latest_long',
           enableAutomaticPunctuation: true,
+          ...(phrases.length ? { speechContexts: [{ phrases, boost: 6 }] } : {}),
         },
         audio: { content: base64(audio) },
       }),
