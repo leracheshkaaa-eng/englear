@@ -1821,9 +1821,12 @@ export type DailyPost = {
 }
 const DAILY_COLS = 'id, day, kind, status, content, source_url, origin, approved_at, created_at'
 
-/** The newest approved post of each kind (today's, or the latest before it). */
+/** The newest approved post of each kind (today's, or the latest before it).
+ *  Posts scheduled for later days stay hidden here too, even for admins (who can read them). */
 export async function dailyFeed(): Promise<Partial<Record<DailyKind, DailyPost>>> {
-  const { data, error } = await supabase.from('daily_posts').select(DAILY_COLS).eq('status', 'approved').order('day', { ascending: false }).limit(20)
+  const d = new Date()
+  const localToday = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
+  const { data, error } = await supabase.from('daily_posts').select(DAILY_COLS).eq('status', 'approved').lte('day', localToday).order('day', { ascending: false }).limit(20)
   if (error) throw error
   const out: Partial<Record<DailyKind, DailyPost>> = {}
   for (const p of (data ?? []) as DailyPost[]) if (!out[p.kind]) out[p.kind] = p
