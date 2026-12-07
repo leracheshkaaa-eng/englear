@@ -1440,6 +1440,12 @@
     "practiceWords": "Lesen und Hören üben",
     "welcomeTitle": "Willkommen, {{name}}!",
     "welcomeIntro": "Lass uns in etwa 5 Minuten dein Niveau herausfinden, damit ich passende Lektionen vorschlagen kann. Du kannst das überspringen und dein Niveau selbst wählen.",
-    "skip": "Überspringen"
+    "skip": "Überspringen",
+    "share": "Ergebnis teilen",
+    "shareTitle": "Mein Englischniveau",
+    "shareCta": "Und deins? Finde es in 2 Minuten heraus",
+    "shareText": "Mein Englischniveau ist {{level}} 🎉 Teste deins in 2 Minuten:",
+    "shareSaved": "Bild gespeichert und Text mit Link kopiert. Poste es in deiner Story!",
+    "shareFailed": "Das Bild konnte nicht erstellt werden, bitte versuch es noch einmal."
   }
 }

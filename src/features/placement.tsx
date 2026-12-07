@@ -6,6 +6,7 @@ import { CEFR_LEVELS, PLACEMENT_KEY, type CefrLevel } from '../lib/config'
 import { LeanSays } from '../lib/lean'
 import { Badge, Button } from '../lib/ui'
 import { openGrammarTopic } from './study'
+import { ShareResult } from './shareResult'
 
 /* ============================================================
    Placement test: an optional, short check of the learner's level.
@@ -258,6 +259,7 @@ export function PlacementTest({ go, welcome = false }: { go: (v: string) => void
         <Button variant="soft" onClick={() => go('study')}>
           {t('placement.toLessons')}
         </Button>
+        <ShareResult level={result} scores={scores} pass={PASS} />
         <Button variant="ghost" onClick={start}>
           {t('placement.again')}
         </Button>

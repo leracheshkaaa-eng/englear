@@ -1440,6 +1440,12 @@
     "practiceWords": "Practice reading and listening",
     "welcomeTitle": "Welcome, {{name}}!",
     "welcomeIntro": "Let’s find your level in about 5 minutes, so I can suggest the right lessons. You can skip it and choose a level yourself.",
-    "skip": "Skip for now"
+    "skip": "Skip for now",
+    "share": "Share my result",
+    "shareTitle": "My English level",
+    "shareCta": "What's yours? Find out in 2 minutes",
+    "shareText": "My English level is {{level}} 🎉 Check yours in 2 minutes:",
+    "shareSaved": "Picture saved and the text with the link copied. Post it to your story!",
+    "shareFailed": "Couldn't make the picture, please try again."
   }
 }

@@ -1430,6 +1430,12 @@
     "practiceWords": "练习阅读和听力",
     "welcomeTitle": "欢迎你，{{name}}！",
     "welcomeIntro": "花大约 5 分钟测一下你的水平，我好为你推荐合适的课程。你也可以跳过，自己选择水平。",
-    "skip": "暂时跳过"
+    "skip": "暂时跳过",
+    "share": "分享结果",
+    "shareTitle": "我的英语水平",
+    "shareCta": "你的呢？2分钟测一测",
+    "shareText": "我的英语水平是{{level}} 🎉 2分钟测测你的：",
+    "shareSaved": "图片已保存，带链接的文字已复制。发到快拍吧！",
+    "shareFailed": "无法生成图片，请重试。"
   }
 }

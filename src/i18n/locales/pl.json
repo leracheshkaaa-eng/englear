@@ -1460,6 +1460,12 @@
     "practiceWords": "Ćwicz czytanie i słuchanie",
     "welcomeTitle": "Witaj, {{name}}!",
     "welcomeIntro": "Sprawdźmy w około 5 minut twój poziom, żebym mógł dobrać odpowiednie lekcje. Możesz to pominąć i wybrać poziom sam.",
-    "skip": "Pomiń na razie"
+    "skip": "Pomiń na razie",
+    "share": "Udostępnij wynik",
+    "shareTitle": "Mój poziom angielskiego",
+    "shareCta": "A jaki jest twój? Sprawdź w 2 minuty",
+    "shareText": "Mój poziom angielskiego to {{level}} 🎉 Sprawdź swój w 2 minuty:",
+    "shareSaved": "Obrazek zapisany, a tekst z linkiem skopiowany. Wrzuć go na relację!",
+    "shareFailed": "Nie udało się utworzyć obrazka, spróbuj ponownie."
   }
 }

@@ -1440,6 +1440,12 @@
     "practiceWords": "Practicar lectura y comprensión auditiva",
     "welcomeTitle": "¡Bienvenido, {{name}}!",
     "welcomeIntro": "Vamos a averiguar tu nivel en unos 5 minutos para sugerirte las lecciones adecuadas. Puedes saltarlo y elegir tu nivel tú mismo.",
-    "skip": "Saltar por ahora"
+    "skip": "Saltar por ahora",
+    "share": "Compartir resultado",
+    "shareTitle": "Mi nivel de inglés",
+    "shareCta": "¿Y el tuyo? Descúbrelo en 2 minutos",
+    "shareText": "Mi nivel de inglés es {{level}} 🎉 Comprueba el tuyo en 2 minutos:",
+    "shareSaved": "Imagen guardada y texto con el enlace copiado. ¡Súbela a tu historia!",
+    "shareFailed": "No se pudo crear la imagen, inténtalo de nuevo."
   }
 }

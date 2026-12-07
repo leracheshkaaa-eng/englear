@@ -1440,6 +1440,12 @@
     "practiceWords": "Esercitati con lettura e ascolto",
     "welcomeTitle": "Benvenuto, {{name}}!",
     "welcomeIntro": "Scopriamo il tuo livello in circa 5 minuti, così posso suggerirti le lezioni giuste. Puoi saltare e scegliere il livello da solo.",
-    "skip": "Salta per ora"
+    "skip": "Salta per ora",
+    "share": "Condividi il risultato",
+    "shareTitle": "Il mio livello di inglese",
+    "shareCta": "E il tuo? Scoprilo in 2 minuti",
+    "shareText": "Il mio livello di inglese è {{level}} 🎉 Scopri il tuo in 2 minuti:",
+    "shareSaved": "Immagine salvata e testo con il link copiato. Pubblicala nelle storie!",
+    "shareFailed": "Non è stato possibile creare l'immagine, riprova."
   }
 }

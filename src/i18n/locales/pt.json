@@ -1440,6 +1440,12 @@
     "practiceWords": "Praticar leitura e compreensão oral",
     "welcomeTitle": "Boas-vindas, {{name}}!",
     "welcomeIntro": "Vamos descobrir seu nível em cerca de 5 minutos para eu sugerir as aulas certas. Você pode pular e escolher o nível sozinho.",
-    "skip": "Pular por enquanto"
+    "skip": "Pular por enquanto",
+    "share": "Compartilhar resultado",
+    "shareTitle": "Meu nível de inglês",
+    "shareCta": "E o seu? Descubra em 2 minutos",
+    "shareText": "Meu nível de inglês é {{level}} 🎉 Descubra o seu em 2 minutos:",
+    "shareSaved": "Imagem salva e texto com o link copiado. Poste nos stories!",
+    "shareFailed": "Não foi possível criar a imagem, tente de novo."
   }
 }
