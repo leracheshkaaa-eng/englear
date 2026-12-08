@@ -22,8 +22,8 @@ export type LanguageCode = (typeof LANGUAGES)[number]['code']
 
 /** Used for strings missing in a translation. */
 export const FALLBACK_LANGUAGE: LanguageCode = 'en'
-/** The interface language when the browser's languages are not supported (content is made for the CIS first). */
-export const DEFAULT_LANGUAGE: LanguageCode = 'ru'
+/** The interface language when none of the browser's languages is supported. */
+export const DEFAULT_LANGUAGE: LanguageCode = 'en'
 
 export function isLanguageCode(code: unknown): code is LanguageCode {
   return typeof code === 'string' && LANGUAGES.some((l) => l.code === code)
@@ -35,10 +35,10 @@ export function matchLanguage(tag: string | null | undefined): LanguageCode | nu
   return isLanguageCode(base) ? base : null
 }
 
-/** First supported language from the browser/system preferences, else Russian.
-    English is skipped: it is the browser default for most people, and an English-speaking
-    browser says little about the learner — the content is made for the CIS first.
-    English stays one click away in the language selector (the choice is remembered). */
+/** First supported language from the browser/system preferences, else English.
+    English is looked at last: many people keep an English browser but also list their own language
+    (e.g. en-US, uk), and the interface is more useful in that language. With only English,
+    or only unsupported languages, the site is in English. The choice in the selector is remembered. */
 export function detectBrowserLanguage(): LanguageCode {
   if (typeof navigator === 'undefined') return DEFAULT_LANGUAGE
   const tags = navigator.languages?.length ? navigator.languages : [navigator.language]
