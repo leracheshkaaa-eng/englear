@@ -16,6 +16,7 @@ import { Homework, JoinPage } from './features/classes'
 import { LessonsHub, StudyPlayer } from './features/study'
 import { setPendingInsert } from './features/board/content'
 import { Footer, Pricing, Privacy, Refund, Terms, pageFromPath, type PublicPage } from './features/legal'
+import { Snowfall } from './lib/season'
 
 // sections most visitors never open load on demand
 const TeacherMode = lazy(() => import('./features/teacher').then((m) => ({ default: m.TeacherMode })))
@@ -195,6 +196,7 @@ function Shell() {
   return (
     <Page>
       <Header view={view} go={(v) => go(v as View)} wallet={wallet} />
+      <Snowfall />
 
       <main className="pb-16 md:pb-0">
         <Suspense fallback={<LeanLoading />}>

@@ -5,6 +5,7 @@ import { Lean, LeanSays, type LeanPose } from '../lib/lean'
 import { Button } from '../lib/ui'
 import * as I from '../lib/icons'
 import { LeanAsks, LeanDaily } from './daily'
+import { Garland, SnowCap, daysToNewYear, isNewYearSeason } from '../lib/season'
 
 /* ============================================================
    The home page: a landing for guests, a small dashboard for signed-in learners.
@@ -27,6 +28,7 @@ export function Landing({ go, count }: { go: (v: string) => void; count: number 
       {/* hero */}
       <section className="mx-auto grid max-w-6xl items-center gap-6 px-6 pt-6 pb-16 md:gap-10 md:grid-cols-[1.2fr_1fr] md:pt-16">
         <div className="text-center md:text-left">
+          {isNewYearSeason() && <NewYearPill />}
           <span className="inline-block rounded-full border border-line bg-paper px-4 py-1 font-body text-sm text-mute">{t('home.tagline')}</span>
           <h1 className="mt-6 font-display text-5xl font-semibold leading-[1.02] sm:text-6xl">
             {t('home.titleLine1')}
@@ -49,7 +51,8 @@ export function Landing({ go, count }: { go: (v: string) => void; count: number 
         </div>
         <div className="relative order-first mx-auto flex flex-col items-center md:order-none">
           <div className="absolute inset-x-6 top-10 bottom-4 -z-10 rounded-[3rem] bg-gradient-to-br from-honey/40 via-blush/40 to-mist/60 dark:from-[#7a5fd0]/35 dark:via-blush/60 dark:to-mist/80" />
-          <div className="lean-pop mb-2 rounded-2xl border border-line bg-paper px-5 py-3 font-display text-xl shadow-[0_8px_24px_-16px_rgba(47,42,51,0.5)]">
+          <div className="lean-pop relative mb-2 rounded-2xl border border-line bg-paper px-5 py-3 font-display text-xl shadow-[0_8px_24px_-16px_rgba(47,42,51,0.5)]">
+            <SnowCap seed={2} />
             {t('landing.hi')}
           </div>
           <Lean pose="front" size={340} motion="breathe" className="max-h-[48vw] md:max-h-none" />
@@ -60,8 +63,9 @@ export function Landing({ go, count }: { go: (v: string) => void; count: number 
       <section className="mx-auto max-w-6xl px-6 pb-16">
         <h2 className="text-center font-display text-3xl font-semibold sm:text-4xl">{t('landing.insideTitle')}</h2>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {features.map((f) => (
-            <button key={f.key} onClick={() => go(f.view)} className="group rounded-3xl border border-line bg-paper p-6 text-left transition hover:-translate-y-0.5 hover:border-plum/40 hover:shadow-[0_16px_40px_-28px_rgba(47,42,51,0.6)]">
+          {features.map((f, i) => (
+            <button key={f.key} onClick={() => go(f.view)} className="group relative rounded-3xl border border-line bg-paper p-6 text-left transition hover:-translate-y-0.5 hover:border-plum/40 hover:shadow-[0_16px_40px_-28px_rgba(47,42,51,0.6)]">
+              {i % 2 === 0 && <SnowCap seed={i + 11} className="inset-x-5 w-[calc(100%-2.5rem)]" />}
               <span className="grid h-12 w-12 place-items-center rounded-2xl bg-cream text-2xl text-plum"><f.icon /></span>
               <h3 className="mt-4 font-display text-xl font-semibold">{t(`landing.f.${f.key}.title` as 'landing.f.lessons.title')}</h3>
               <p className="mt-1.5 text-mute">{t(`landing.f.${f.key}.text` as 'landing.f.lessons.text')}</p>
@@ -72,7 +76,9 @@ export function Landing({ go, count }: { go: (v: string) => void; count: number 
 
       {/* Lean's pitch */}
       <section className="mx-auto max-w-5xl px-6 pb-16">
-        <div className="flex flex-col items-center gap-6 rounded-[2rem] bg-graphite p-8 text-chalk sm:flex-row sm:p-10">
+        <div className="relative flex flex-col items-center gap-6 rounded-[2rem] bg-graphite p-8 text-chalk sm:flex-row sm:p-10">
+          <SnowCap seed={9} className="inset-x-8 w-[calc(100%-4rem)]" />
+          <Garland className="absolute inset-x-10 top-3 h-5" count={20} />
           <Lean pose="sly" size={150} motion="breathe" />
           <div>
             <h2 className="font-display text-3xl font-semibold">{t('landing.leanTitle')}</h2>
@@ -137,7 +143,8 @@ export function Dashboard({
 
   return (
     <section className="mx-auto max-w-5xl px-6 pt-6 pb-16">
-      <div className="flex flex-col gap-6 rounded-[2rem] bg-gradient-to-br from-cream via-paper to-mist/60 p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
+      <div className="relative flex flex-col gap-6 rounded-[2rem] bg-gradient-to-br from-cream via-paper to-mist/60 p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
+        <SnowCap seed={3} className="inset-x-6 w-[calc(100%-3rem)]" />
         <LeanSays pose={pose} size={110}>
           <span className="font-display text-xl font-semibold">{t(`dash.hello.${part}` as 'dash.hello.morning', { name })}</span>
           <br />
@@ -150,6 +157,7 @@ export function Dashboard({
       </div>
 
       <div className="mt-6 space-y-6">
+        <NewYearCard />
         <LeanAsks />
         <LeanDaily />
       </div>
@@ -163,9 +171,11 @@ export function Dashboard({
         📈 {t('placement.cta')}
       </button>
 
+      <Garland className="relative mt-4 h-5" count={16} />
       <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-5">
-        {tiles.map((x) => (
-          <button key={x.view} onClick={() => go(x.view)} className="rounded-2xl border border-line bg-paper p-4 text-left font-semibold transition hover:border-plum/40">
+        {tiles.map((x, i) => (
+          <button key={x.view} onClick={() => go(x.view)} className="relative rounded-2xl border border-line bg-paper p-4 text-left font-semibold transition hover:border-plum/40">
+            {i % 3 === 0 && <SnowCap seed={i + 7} className="inset-x-2 w-[calc(100%-1rem)]" />}
             <span className="block text-2xl text-plum"><x.icon /></span>
             <span className="mt-2 block">{x.label}</span>
           </button>
@@ -173,6 +183,43 @@ export function Dashboard({
       </div>
     </section>
   )
+}
+
+/* ---------------- New Year (1 Dec – 14 Jan) ---------------- */
+
+/** Countdown to New Year on the dashboard; after midnight it turns into a greeting. */
+function NewYearCard() {
+  const { t } = useTranslation()
+  if (!isNewYearSeason()) return null
+  const days = daysToNewYear()
+  const now = new Date()
+  const year = days > 0 ? now.getFullYear() + 1 : now.getFullYear()
+  const title = days > 1 ? t('season.daysLeft', { count: days }) : days === 1 ? t('season.eve') : t('season.happy', { year })
+  const text = days > 1 ? t('season.countdownText', { year }) : days === 1 ? t('season.eveText') : t('season.happyText')
+  return (
+    <div className="relative flex items-center gap-4 rounded-3xl border border-line bg-gradient-to-br from-honey/35 via-blush/35 to-mist/60 p-5">
+      <SnowCap seed={5} />
+      <span aria-hidden="true" className="pointer-events-none absolute right-3 bottom-1 text-6xl opacity-30 select-none">🎄</span>
+      {days > 1 ? (
+        <span className="grid h-16 w-16 shrink-0 place-items-center rounded-2xl bg-paper font-display text-3xl font-semibold text-plum shadow-sm">{days}</span>
+      ) : (
+        <Lean pose="happy" size={64} motion="breathe" />
+      )}
+      <div className="relative">
+        <p className="font-display text-xl font-semibold">{title}</p>
+        <p className="mt-0.5 text-sm text-ink/75">{text}</p>
+      </div>
+    </div>
+  )
+}
+
+/** The same countdown as a small badge on the landing page. */
+function NewYearPill() {
+  const { t } = useTranslation()
+  const days = daysToNewYear()
+  const year = days > 0 ? new Date().getFullYear() + 1 : new Date().getFullYear()
+  const label = days > 1 ? t('season.daysLeft', { count: days }) : days === 1 ? t('season.eve') : t('season.happy', { year })
+  return <span className="mb-2 inline-block rounded-full bg-gradient-to-r from-honey/50 to-blush/60 px-4 py-1 font-body text-sm font-semibold text-ink md:mr-2">🎄 {label}</span>
 }
 
 function Stat({ icon, value, label, onClick }: { icon: React.ReactNode; value: number; label: string; onClick?: () => void }) {

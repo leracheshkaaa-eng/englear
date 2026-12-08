@@ -9,6 +9,7 @@ import angry from '../assets/mascot/lean-angry.png'
 import lying from '../assets/mascot/lean-lying.png'
 import curious from '../assets/mascot/lean-curious.png'
 import paw from '../assets/mascot/lean-paw.png'
+import { SantaHat } from './season'
 
 /* ============================================================
    Lean (Лин), the fennec mascot. Friendly, a little sly, speaks to the learner on "ты".
@@ -103,9 +104,10 @@ function Ears({ className = '' }: { className?: string }) {
     </>
   )
   return (
-    <svg viewBox={EARS_SVG.viewBox} aria-hidden="true" className={className}>
+    <svg viewBox={EARS_SVG.viewBox} aria-hidden="true" className={className} overflow="visible">
       {half}
       <g transform="translate(140 0) scale(-1 1)">{half}</g>
+      <SantaHat />
     </svg>
   )
 }

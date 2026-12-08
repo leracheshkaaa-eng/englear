@@ -158,6 +158,16 @@ body {
   .lean-breathe, .lean-hop, .lean-pop, .lean-talk, .lean-listen, .lean-dots span { animation: none; }
 }
 
+/* New Year garland (src/lib/season.tsx): each bulb glows in its own colour and fades in turn */
+@keyframes ny-twinkle {
+  0%, 100% { opacity: 1; box-shadow: 0 0 6px 1px currentColor; }
+  50% { opacity: 0.45; box-shadow: none; }
+}
+.ny-bulb { animation: ny-twinkle 1.85s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .ny-bulb { animation: none; }
+}
+
 /* Whiteboard: the colour / stroke panel can be folded away (button in the board's top bar) */
 .englear-hide-props .excalidraw .selected-shape-actions { display: none; }
 /* Our cards on the board are always interactive: no "click to interact" hint over them */

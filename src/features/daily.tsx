@@ -8,6 +8,7 @@ import { nextQuestion, today } from '../lib/interests'
 import { Lean, LeanSays, type LeanPose } from '../lib/lean'
 import { Button, inputCls } from '../lib/ui'
 import { errorMessage } from '../i18n/errors'
+import { SnowCap } from '../lib/season'
 
 /* ============================================================
    "Lean of the day" (meme, word, poll, news) and Lean's short interest questions.
@@ -113,7 +114,12 @@ export function LeanDaily() {
         </div>
       ) : (
         <div className="grid gap-4 md:grid-cols-2">
-          {feed.meme && <MemeCard m={feed.meme.content as DailyMeme} />}
+          {feed.meme && (
+            <div className="relative">
+              <SnowCap seed={4} className="inset-x-6 w-[calc(100%-3rem)]" />
+              <MemeCard m={feed.meme.content as DailyMeme} />
+            </div>
+          )}
           <div className="grid gap-4">
             {feed.word && <WordCard w={feed.word.content as DailyWord} />}
             {feed.poll && <PollCard post={feed.poll} />}

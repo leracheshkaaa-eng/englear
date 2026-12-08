@@ -1447,5 +1447,17 @@
     "shareText": "Mon niveau d'anglais est {{level}} 🎉 Teste le tien en 2 minutes :",
     "shareSaved": "Image enregistrée et texte avec le lien copié. Publie-la en story !",
     "shareFailed": "Impossible de créer l'image, réessaie."
+  },
+  "season": {
+    "snowOn": "Activer la neige",
+    "snowOff": "Désactiver la neige",
+    "daysLeft_one": "Plus que {{count}} jour avant le Nouvel An",
+    "daysLeft_many": "Plus que {{count}} jours avant le Nouvel An",
+    "daysLeft_other": "Plus que {{count}} jours avant le Nouvel An",
+    "countdownText": "Lean a déjà décoré le sapin. Une leçon par jour, et tu entreras en {{year}} avec de nouveaux mots.",
+    "eve": "C'est le réveillon ! 🎆",
+    "eveText": "Dernière leçon de l'année ? Lean est partant.",
+    "happy": "Bonne année {{year}} ! 🎉",
+    "happyText": "Que l'anglais te soit facile cette année. Lean croit en toi."
   }
 }

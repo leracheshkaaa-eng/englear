@@ -9,6 +9,7 @@ import * as I from '../lib/icons'
 import { WalletChip } from './shop'
 import { toggleTheme, useTheme } from '../lib/theme'
 import { BellButton, useUnreadMessages } from './messages'
+import { Garland, isNewYearSeason, toggleSnow, useSnow } from '../lib/season'
 
 /* ============================================================
    The site header: logo with Lean, the main sections, an "More" menu, the account menu;
@@ -34,6 +35,7 @@ export function Header({
   const [accountOpen, setAccountOpen] = useState(false)
   const [sheet, setSheet] = useState(false)
   const unread = useUnreadMessages(!!userId)
+  const snow = useSnow()
 
   const main: NavItem[] = [
     { view: 'home', label: t('nav.home'), icon: I.IconHome },
@@ -100,6 +102,17 @@ export function Header({
           </nav>
 
           <div className="flex items-center gap-2">
+            {isNewYearSeason() && (
+              <button
+                onClick={toggleSnow}
+                title={snow ? t('season.snowOff') : t('season.snowOn')}
+                aria-label={snow ? t('season.snowOff') : t('season.snowOn')}
+                aria-pressed={snow}
+                className={`grid h-9 w-9 place-items-center rounded-full text-lg transition-colors hover:bg-paper ${snow ? 'text-plum' : 'text-mute opacity-60'}`}
+              >
+                ❄
+              </button>
+            )}
             <button
               onClick={toggleTheme}
               title={t('common.toggleTheme')}
@@ -145,6 +158,7 @@ export function Header({
             )}
           </div>
         </div>
+        <Garland />
       </header>
 
       {/* phones: bottom bar + a sheet with everything */}

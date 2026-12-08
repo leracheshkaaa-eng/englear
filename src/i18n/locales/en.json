@@ -1447,5 +1447,16 @@
     "shareText": "My English level is {{level}} 🎉 Check yours in 2 minutes:",
     "shareSaved": "Picture saved and the text with the link copied. Post it to your story!",
     "shareFailed": "Couldn't make the picture, please try again."
+  },
+  "season": {
+    "snowOn": "Turn snow on",
+    "snowOff": "Turn snow off",
+    "daysLeft_one": "{{count}} day until New Year",
+    "daysLeft_other": "{{count}} days until New Year",
+    "countdownText": "Lean has already put up the tree. One lesson a day, and you'll meet {{year}} with new words.",
+    "eve": "It's New Year's Eve! 🎆",
+    "eveText": "Last lesson of the year? Lean's in.",
+    "happy": "Happy New Year {{year}}! 🎉",
+    "happyText": "May English come easy this year. Lean believes in you."
   }
 }

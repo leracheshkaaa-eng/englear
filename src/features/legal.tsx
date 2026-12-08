@@ -5,6 +5,7 @@ import type { StoreProduct } from '../lib/api'
 import { LEGAL, isPlaceholder } from '../lib/legal'
 import { Button } from '../lib/ui'
 import { PriceList } from './shop'
+import { Garland } from '../lib/season'
 
 /* ============================================================
    Public pages the payment provider checks: pricing, terms, refunds,
@@ -45,7 +46,8 @@ export function Footer({ onOpen }: { onOpen: (p: PublicPage) => void }) {
     </a>
   )
   return (
-    <footer className="mx-auto max-w-5xl border-t border-line px-6 py-8 font-body text-sm text-mute">
+    <footer className="relative mx-auto max-w-5xl border-t border-line px-6 py-8 font-body text-sm text-mute">
+      <Garland className="absolute inset-x-0 top-0 h-5" count={24} />
       <div className="flex flex-wrap items-center justify-between gap-4">
         <p>
           © {new Date().getFullYear()} {LEGAL.product} · <V v={LEGAL.seller} />

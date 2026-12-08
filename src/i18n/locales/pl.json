@@ -1467,5 +1467,18 @@
     "shareText": "Mój poziom angielskiego to {{level}} 🎉 Sprawdź swój w 2 minuty:",
     "shareSaved": "Obrazek zapisany, a tekst z linkiem skopiowany. Wrzuć go na relację!",
     "shareFailed": "Nie udało się utworzyć obrazka, spróbuj ponownie."
+  },
+  "season": {
+    "snowOn": "Włącz śnieg",
+    "snowOff": "Wyłącz śnieg",
+    "daysLeft_one": "Do Nowego Roku {{count}} dzień",
+    "daysLeft_few": "Do Nowego Roku {{count}} dni",
+    "daysLeft_many": "Do Nowego Roku {{count}} dni",
+    "daysLeft_other": "Do Nowego Roku {{count}} dnia",
+    "countdownText": "Lean już ubrał choinkę. Jedna lekcja dziennie — i powitasz {{year}} z nowymi słowami.",
+    "eve": "Dziś Sylwester! 🎆",
+    "eveText": "Ostatnia lekcja w tym roku? Lean wchodzi w to.",
+    "happy": "Szczęśliwego Nowego Roku {{year}}! 🎉",
+    "happyText": "Niech w tym roku angielski idzie łatwo. Lean w ciebie wierzy."
   }
 }

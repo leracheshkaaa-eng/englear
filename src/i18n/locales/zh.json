@@ -1437,5 +1437,15 @@
     "shareText": "我的英语水平是{{level}} 🎉 2分钟测测你的：",
     "shareSaved": "图片已保存，带链接的文字已复制。发到快拍吧！",
     "shareFailed": "无法生成图片，请重试。"
+  },
+  "season": {
+    "snowOn": "开启下雪",
+    "snowOff": "关闭下雪",
+    "daysLeft_other": "距离新年还有{{count}}天",
+    "countdownText": "Lean 已经把圣诞树装饰好了。每天一课，带着新单词迎接{{year}}年。",
+    "eve": "今天是除夕夜！🎆",
+    "eveText": "今年的最后一课？Lean 陪你。",
+    "happy": "{{year}}新年快乐！🎉",
+    "happyText": "愿今年学英语轻松顺利。Lean 相信你。"
   }
 }
