@@ -1,9 +1,9 @@
 import { createContext, useContext, useEffect, useState } from 'react'
 import { setSpeechAccent, supabase } from './supabase'
-import { claimAdmin, DEFAULT_SETTINGS, getProfile, getSettings, saveSettings, type Profile, type Role, type Settings } from './api'
+import { claimAdmin, DEFAULT_SETTINGS, getProfile, getSettings, recordPlacement, saveSettings, type PlacementResult, type Profile, type Role, type Settings } from './api'
 import { currentLanguage, setLanguage, setNativeLanguage } from '../i18n'
 import { isLanguageCode } from '../i18n/languages'
-import { CEFR_LEVELS, PLACEMENT_KEY } from './config'
+import { CEFR_LEVELS, PLACEMENT_KEY, PLACEMENT_RESULT_KEY } from './config'
 
 type AuthState = {
   loading: boolean
@@ -72,6 +72,14 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         }
       } catch {
         /* no storage */
+      }
+      // ...and the whole result goes to the team's placement results.
+      try {
+        const raw = localStorage.getItem(PLACEMENT_RESULT_KEY)
+        localStorage.removeItem(PLACEMENT_RESULT_KEY)
+        if (raw) recordPlacement('guest', JSON.parse(raw) as PlacementResult).catch(() => {})
+      } catch {
+        /* no storage or a broken value */
       }
       setNativeLanguage(s.native_language)
       setSpeechAccent(s.accent)

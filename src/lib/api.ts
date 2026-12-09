@@ -1978,6 +1978,22 @@ export async function submitFeedback(kind: FeedbackKind, body: string) {
   if (error) throw error
   window.dispatchEvent(new Event('englean:messages'))
 }
+/* ---------------- placement test results ---------------- */
+
+/** One wrong answer: level, grammar topic (null for vocabulary), question, the learner's answer ('' = don't know), the right one. */
+export type PlacementMiss = { l: string; t: string | null; q: string; g: string; a: string }
+export type PlacementResult = { level: string; scores: number[]; misses: PlacementMiss[]; takenAt?: string }
+export async function recordPlacement(source: 'welcome' | 'test' | 'guest', r: PlacementResult) {
+  const { error } = await supabase.rpc('record_placement', {
+    p_source: source,
+    p_level: r.level,
+    p_scores: r.scores,
+    p_misses: r.misses.slice(0, 30),
+    p_taken_at: r.takenAt ?? null,
+  })
+  if (error) throw error
+}
+
 export async function markFeedbackSeen() {
   const { error } = await supabase.rpc('mark_feedback_seen')
   if (error) throw error

@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import * as api from '../lib/api'
 import { useTranslation } from 'react-i18next'
 import { useAuth } from '../lib/auth'
-import { CEFR_LEVELS, PLACEMENT_KEY, type CefrLevel } from '../lib/config'
+import { CEFR_LEVELS, PLACEMENT_KEY, PLACEMENT_RESULT_KEY, type CefrLevel } from '../lib/config'
 import { LeanSays } from '../lib/lean'
 import { Badge, Button } from '../lib/ui'
 import { openGrammarTopic } from './study'
@@ -113,11 +113,9 @@ export function PlacementTest({ go, welcome = false }: { go: (v: string) => void
 
   function answer(option: string) {
     const right = option === deck[levelIdx][qIdx].answer
-    setGiven((g) => {
-      const next = g.map((x) => [...x])
-      ;(next[levelIdx] ??= [])[qIdx] = option
-      return next
-    })
+    const nextGiven = given.map((x) => [...x])
+    ;(nextGiven[levelIdx] ??= [])[qIdx] = option
+    setGiven(nextGiven)
     const nextScores = [...scores]
     nextScores[levelIdx] = (nextScores[levelIdx] ?? 0) + (right ? 1 : 0)
     if (qIdx + 1 < PER_LEVEL) {
@@ -132,17 +130,30 @@ export function PlacementTest({ go, welcome = false }: { go: (v: string) => void
       setQIdx(0)
     } else {
       setScores(nextScores)
-      finish(nextScores)
+      finish(nextScores, nextGiven)
     }
   }
 
-  function finish(final: number[]) {
+  function finish(final: number[], answers: string[][]) {
     let passed = 0
     while (passed < final.length && final[passed] >= PASS) passed++
     const level = CEFR_LEVELS[Math.max(0, passed - 1)]
-    if (!userId) {
+    const record: api.PlacementResult = {
+      level,
+      scores: final,
+      misses: missesOf(answers, deck).map((m) => ({ l: m.level, t: m.q.topic ?? null, q: m.q.q, g: m.given ?? '', a: m.q.answer })),
+      takenAt: new Date().toISOString(),
+    }
+    if (userId) {
+      api.recordPlacement(welcome ? 'welcome' : 'test', record).catch(() => {})
+      // right after sign-up the level is set straight away, so the first lessons already fit
+      if (welcome && level !== settings.english_level) {
+        updateSettings({ english_level: level }).then(() => setSaved(true)).catch(() => {})
+      }
+    } else {
       try {
         localStorage.setItem(PLACEMENT_KEY, level)
+        localStorage.setItem(PLACEMENT_RESULT_KEY, JSON.stringify(record))
       } catch {
         /* no storage: the guest just sees the result */
       }
@@ -281,6 +292,18 @@ type Miss = { level: CefrLevel; q: Q; given: string }
  * and the next step (wrong answers on the first level not passed — what to learn next).
  * Grammar mistakes link to their topic; vocabulary ones show the right word.
  */
+/** Every wrong answer (or "don't know") with its level, in test order. */
+function missesOf(given: string[][], deck: Q[][]): (Miss & { li: number })[] {
+  const out: (Miss & { li: number })[] = []
+  given.forEach((answers, li) =>
+    answers.forEach((a, qi) => {
+      const q = deck[li]?.[qi]
+      if (q && a !== q.answer) out.push({ level: CEFR_LEVELS[li], q, given: a, li })
+    }),
+  )
+  return out
+}
+
 function Gaps({ given, deck, go }: { given: string[][]; deck: Q[][]; go: (v: string) => void }) {
   const { t, i18n } = useTranslation()
   const [topics, setTopics] = useState<api.GrammarTopic[]>([])
@@ -291,13 +314,7 @@ function Gaps({ given, deck, go }: { given: string[][]; deck: Q[][]; go: (v: str
   // levels passed in a row from A1; the level right after them is where the test stopped
   let passed = 0
   while (passed < given.length && given[passed].filter((a, i) => a === deck[passed][i].answer).length >= PASS) passed++
-  const misses: (Miss & { li: number })[] = []
-  given.forEach((answers, li) =>
-    answers.forEach((a, qi) => {
-      const q = deck[li]?.[qi]
-      if (q && a !== q.answer) misses.push({ level: CEFR_LEVELS[li], q, given: a, li })
-    }),
-  )
+  const misses = missesOf(given, deck)
   const gaps = misses.filter((m) => m.li < passed)
   const next = misses.filter((m) => m.li === passed)
 
