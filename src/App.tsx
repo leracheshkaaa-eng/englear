@@ -318,7 +318,16 @@ function Shell() {
         {view === 'admin' && role === 'admin' && <AdminDashboard onMessage={(id) => { setInboxUser(id); setView('inbox') }} />}
         {view === 'inbox' && userId && <Inbox openUser={inboxUser} />}
         {view === 'feedback' && userId && <Inbox tab="feedback" />}
-        {view === 'placement' && <PlacementTest welcome={placementWelcome} go={(v) => go(v as View)} />}
+        {view === 'placement' && (
+          <PlacementTest
+            welcome={placementWelcome}
+            go={(v) => go(v as View)}
+            practice={(level, grammarId) => {
+              go('lessons')
+              setTasksPreset({ level, grammarId })
+            }}
+          />
+        )}
         {view === 'login' && (
           <Login
             onClose={(signedUp) => {

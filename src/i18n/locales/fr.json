@@ -1446,7 +1446,11 @@
     "shareCta": "Et toi ? Découvre-le en 2 minutes",
     "shareText": "Mon niveau d'anglais est {{level}} 🎉 Teste le tien en 2 minutes :",
     "shareSaved": "Image enregistrée et texte avec le lien copié. Publie-la en story !",
-    "shareFailed": "Impossible de créer l'image, réessaie."
+    "shareFailed": "Impossible de créer l'image, réessaie.",
+    "reviewTest": "Revoir le test",
+    "reviewScore": "{{right}} sur {{total}} correctes",
+    "reviewHint": "Toutes les questions que tu as eues. En vert la bonne réponse, en rouge la tienne si elle était fausse.",
+    "practiceTopic": "S'entraîner"
   },
   "season": {
     "snowOn": "Activer la neige",

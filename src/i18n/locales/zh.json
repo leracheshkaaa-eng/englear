@@ -1436,7 +1436,11 @@
     "shareCta": "你的呢？2分钟测一测",
     "shareText": "我的英语水平是{{level}} 🎉 2分钟测测你的：",
     "shareSaved": "图片已保存，带链接的文字已复制。发到快拍吧！",
-    "shareFailed": "无法生成图片，请重试。"
+    "shareFailed": "无法生成图片，请重试。",
+    "reviewTest": "测试回顾",
+    "reviewScore": "{{total}}题答对{{right}}题",
+    "reviewHint": "你做过的所有题目。绿色是正确答案，红色是你答错的选项。",
+    "practiceTopic": "练一练"
   },
   "season": {
     "snowOn": "开启下雪",

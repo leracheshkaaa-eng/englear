@@ -1446,7 +1446,11 @@
     "shareCta": "What's yours? Find out in 2 minutes",
     "shareText": "My English level is {{level}} 🎉 Check yours in 2 minutes:",
     "shareSaved": "Picture saved and the text with the link copied. Post it to your story!",
-    "shareFailed": "Couldn't make the picture, please try again."
+    "shareFailed": "Couldn't make the picture, please try again.",
+    "reviewTest": "Test review",
+    "reviewScore": "{{right}} of {{total}} correct",
+    "reviewHint": "Every question you got. The right answer is green; yours is red if it was wrong.",
+    "practiceTopic": "Practise"
   },
   "season": {
     "snowOn": "Turn snow on",

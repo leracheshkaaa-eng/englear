@@ -1466,7 +1466,11 @@
     "shareCta": "A jaki jest twój? Sprawdź w 2 minuty",
     "shareText": "Mój poziom angielskiego to {{level}} 🎉 Sprawdź swój w 2 minuty:",
     "shareSaved": "Obrazek zapisany, a tekst z linkiem skopiowany. Wrzuć go na relację!",
-    "shareFailed": "Nie udało się utworzyć obrazka, spróbuj ponownie."
+    "shareFailed": "Nie udało się utworzyć obrazka, spróbuj ponownie.",
+    "reviewTest": "Omówienie testu",
+    "reviewScore": "{{right}} z {{total}} poprawnie",
+    "reviewHint": "Wszystkie pytania, które ci się trafiły. Na zielono poprawna odpowiedź, na czerwono twoja, jeśli była błędna.",
+    "practiceTopic": "Poćwicz"
   },
   "season": {
     "snowOn": "Włącz śnieg",

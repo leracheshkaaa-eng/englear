@@ -1446,7 +1446,11 @@
     "shareCta": "¿Y el tuyo? Descúbrelo en 2 minutos",
     "shareText": "Mi nivel de inglés es {{level}} 🎉 Comprueba el tuyo en 2 minutos:",
     "shareSaved": "Imagen guardada y texto con el enlace copiado. ¡Súbela a tu historia!",
-    "shareFailed": "No se pudo crear la imagen, inténtalo de nuevo."
+    "shareFailed": "No se pudo crear la imagen, inténtalo de nuevo.",
+    "reviewTest": "Repaso del test",
+    "reviewScore": "{{right}} de {{total}} correctas",
+    "reviewHint": "Todas las preguntas que te tocaron. En verde, la respuesta correcta; en rojo, la tuya si era incorrecta.",
+    "practiceTopic": "Practicar"
   },
   "season": {
     "snowOn": "Activar la nieve",

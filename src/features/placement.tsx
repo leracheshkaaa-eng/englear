@@ -79,7 +79,10 @@ const shuffle = <T,>(a: T[]) => {
 type Stage = 'intro' | 'test' | 'result'
 
 /** `welcome`: shown right after sign-up — greets the new learner and can be skipped. */
-export function PlacementTest({ go, welcome = false }: { go: (v: string) => void; welcome?: boolean }) {
+/** Opens the Tasks section on the exercises of one grammar topic (level = the topic's level). */
+type Practice = (level: string, grammarId: string) => void
+
+export function PlacementTest({ go, welcome = false, practice }: { go: (v: string) => void; welcome?: boolean; practice?: Practice }) {
   const { t } = useTranslation()
   const { userId, profile, settings, updateSettings } = useAuth()
   const [stage, setStage] = useState<Stage>('intro')
@@ -278,7 +281,8 @@ export function PlacementTest({ go, welcome = false }: { go: (v: string) => void
       {userId && !saved && current !== result && <p className="mt-2 text-sm text-mute">{t('placement.currentLevel', { level: current })}</p>}
       {!userId && <p className="mt-2 text-sm text-mute">{t('placement.guestHint')}</p>}
 
-      <Gaps given={given} deck={deck} go={go} />
+      <Gaps given={given} deck={deck} go={go} practice={practice} />
+      <TestReview given={given} deck={deck} />
     </section>
   )
 }
@@ -304,7 +308,7 @@ function missesOf(given: string[][], deck: Q[][]): (Miss & { li: number })[] {
   return out
 }
 
-function Gaps({ given, deck, go }: { given: string[][]; deck: Q[][]; go: (v: string) => void }) {
+function Gaps({ given, deck, go, practice }: { given: string[][]; deck: Q[][]; go: (v: string) => void; practice?: Practice }) {
   const { t, i18n } = useTranslation()
   const [topics, setTopics] = useState<api.GrammarTopic[]>([])
   useEffect(() => {
@@ -322,13 +326,85 @@ function Gaps({ given, deck, go }: { given: string[][]; deck: Q[][]; go: (v: str
 
   return (
     <div className="mt-8 space-y-6">
-      {gaps.length > 0 && <MissList title={t('placement.gapsTitle')} hint={t('placement.gapsHint')} items={gaps} topics={topics} lang={i18n.language} go={go} />}
-      {next.length > 0 && <MissList title={t('placement.nextTitle')} hint={t('placement.nextHint')} items={next} topics={topics} lang={i18n.language} go={go} />}
+      {gaps.length > 0 && <MissList title={t('placement.gapsTitle')} hint={t('placement.gapsHint')} items={gaps} topics={topics} lang={i18n.language} go={go} practice={practice} />}
+      {next.length > 0 && <MissList title={t('placement.nextTitle')} hint={t('placement.nextHint')} items={next} topics={topics} lang={i18n.language} go={go} practice={practice} />}
     </div>
   )
 }
 
-function MissList({ title, hint, items, topics, lang, go }: { title: string; hint: string; items: Miss[]; topics: api.GrammarTopic[]; lang: string; go: (v: string) => void }) {
+/** The whole test, question by question: every option, the right one in green, a wrong choice in red. */
+function TestReview({ given, deck }: { given: string[][]; deck: Q[][] }) {
+  const { t } = useTranslation()
+  const [open, setOpen] = useState(false)
+  const asked = given.filter((a) => a.length > 0)
+  if (asked.length === 0) return null
+  const total = asked.reduce((n, a) => n + a.length, 0)
+  const right = asked.reduce((n, a, li) => n + a.filter((x, qi) => x === deck[li][qi].answer).length, 0)
+
+  return (
+    <div className="mt-8">
+      <button
+        onClick={() => setOpen(!open)}
+        className="flex w-full items-center justify-between gap-3 rounded-2xl border border-line bg-paper px-4 py-3 text-left font-semibold transition hover:border-plum/40"
+        aria-expanded={open}
+      >
+        <span>
+          🔍 {t('placement.reviewTest')} <span className="font-normal text-mute">· {t('placement.reviewScore', { right, total })}</span>
+        </span>
+        <span className={`text-plum transition-transform ${open ? 'rotate-180' : ''}`}>▾</span>
+      </button>
+      {open && (
+        <div className="mt-3 space-y-5">
+          <p className="text-sm text-mute">{t('placement.reviewHint')}</p>
+          {asked.map((answers, li) => (
+            <div key={li}>
+              <p className="mb-2 flex items-center gap-2 text-sm font-semibold">
+                <Badge>{CEFR_LEVELS[li]}</Badge>
+                <span className="text-mute">{answers.filter((x, qi) => x === deck[li][qi].answer).length}/{answers.length}</span>
+              </p>
+              <ol className="space-y-2">
+                {answers.map((a, qi) => {
+                  const q = deck[li][qi]
+                  const ok = a === q.answer
+                  const [before, after] = q.q.split('___')
+                  return (
+                    <li key={qi} className={`rounded-2xl border bg-paper p-3 ${ok ? 'border-good/40' : 'border-warn/40'}`}>
+                      <p className="font-body">
+                        <span className={`mr-1.5 font-bold ${ok ? 'text-good' : 'text-warn'}`}>{ok ? '✓' : '✗'}</span>
+                        {before}
+                        <b className="text-plum">{q.answer}</b>
+                        {after}
+                      </p>
+                      <div className="mt-2 flex flex-wrap gap-1.5 text-sm">
+                        {q.options.map((o) => (
+                          <span
+                            key={o}
+                            className={`rounded-full border px-2.5 py-0.5 ${
+                              o === q.answer
+                                ? 'border-good/50 bg-good/10 font-semibold text-good'
+                                : o === a
+                                  ? 'border-warn/50 bg-warn/10 text-warn line-through'
+                                  : 'border-line text-mute'
+                            }`}
+                          >
+                            {o}
+                          </span>
+                        ))}
+                        {a === '' && <span className="rounded-full border border-warn/50 bg-warn/10 px-2.5 py-0.5 text-warn">{t('placement.dontKnow')}</span>}
+                      </div>
+                    </li>
+                  )
+                })}
+              </ol>
+            </div>
+          ))}
+        </div>
+      )}
+    </div>
+  )
+}
+
+function MissList({ title, hint, items, topics, lang, go, practice }: { title: string; hint: string; items: Miss[]; topics: api.GrammarTopic[]; lang: string; go: (v: string) => void; practice?: Practice }) {
   const { t } = useTranslation()
   // one row per grammar topic (several mistakes on the same topic are shown together); vocabulary rows stay separate
   const rows: { key: string; level: CefrLevel; topic: api.GrammarTopic | null; misses: Miss[] }[] = []
@@ -362,16 +438,22 @@ function MissList({ title, hint, items, topics, lang, go }: { title: string; hin
               )
             })}
             {r.topic ? (
-              <Button
-                variant="soft"
-                className="mt-3"
-                onClick={() => {
-                  openGrammarTopic(r.topic!.id)
-                  go('study')
-                }}
-              >
-                {t('placement.review')}
-              </Button>
+              <div className="mt-3 flex flex-wrap gap-2">
+                <Button
+                  variant="soft"
+                  onClick={() => {
+                    openGrammarTopic(r.topic!.id)
+                    go('study')
+                  }}
+                >
+                  📖 {t('placement.review')}
+                </Button>
+                {practice && (
+                  <Button variant="ghost" onClick={() => practice(r.topic!.cefr ?? r.level, r.topic!.id)}>
+                    ✏️ {t('placement.practiceTopic')}
+                  </Button>
+                )}
+              </div>
             ) : (
               !r.misses[0].q.topic && (
                 <Button variant="ghost" className="mt-2" onClick={() => go('practice')}>
