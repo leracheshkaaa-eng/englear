@@ -1,4 +1,4 @@
-import { useEffect, useRef, useSyncExternalStore } from 'react'
+import { useEffect, useId, useRef, useState, useSyncExternalStore } from 'react'
 
 /* ============================================================
    New Year mode, on by itself from 1 December to 14 January:
@@ -161,35 +161,112 @@ export function Garland({ className = 'absolute inset-x-0 top-full h-5', count =
 
 /** A bumpy snow line for the top edge of a box, different for every seed: round lumps on top,
  *  a few small drips below. Coordinates are 0..200 × 0..30. */
-function capPath(seed: number) {
-  let x = seed * 9301 + 49297
-  const rnd = () => ((x = (x * 9301 + 49297) % 233280) / 233280)
-  const lumps = 9 + Math.floor(rnd() * 4)
-  let d = 'M0 20 '
-  for (let i = 0; i < lumps; i++) {
-    const x0 = (i / lumps) * 200
-    const x1 = ((i + 1) / lumps) * 200
-    const top = 1 + rnd() * 7
-    d += `C${x0 + (x1 - x0) * 0.1} ${top} ${x0 + (x1 - x0) * 0.9} ${top} ${x1} ${13 + rnd() * 4} `
+type Pt = [number, number]
+
+// A smooth curve through points (Catmull-Rom turned into cubic Béziers).
+function smooth(pts: Pt[]) {
+  let d = ''
+  for (let i = 0; i < pts.length - 1; i++) {
+    const p0 = pts[i - 1] ?? pts[i]
+    const [x1, y1] = pts[i]
+    const [x2, y2] = pts[i + 1]
+    const p3 = pts[i + 2] ?? pts[i + 1]
+    const c1x = x1 + (x2 - p0[0]) / 6
+    const c1y = y1 + (y2 - p0[1]) / 6
+    const c2x = x2 - (p3[0] - x1) / 6
+    const c2y = y2 - (p3[1] - y1) / 6
+    d += `C${c1x.toFixed(1)} ${c1y.toFixed(1)} ${c2x.toFixed(1)} ${c2y.toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)} `
   }
-  // the bottom edge, right to left, with three drips
-  const drips = [0.15 + rnd() * 0.15, 0.45 + rnd() * 0.15, 0.75 + rnd() * 0.12].map((f) => f * 200)
-  d += 'L200 21 '
-  for (const dx of [...drips].reverse()) d += `L${dx + 4} 21 Q${dx + 2} ${26 + rnd() * 3} ${dx} 21 `
-  return d + 'L0 21 Z'
+  return d
 }
 
-/** Snow lying on top of a box. Put it inside an element with `relative`; it overhangs the top edge a little. */
+// One drift drawn in real pixels (the SVG is measured, not stretched), so the
+// mounds keep their shape on any card width: a slab that thins out at both
+// ends, a few soft mounds of different sizes, a lumpy top, a slightly sagging
+// front edge and an occasional short icicle.
+const BASE = 26
+function drift(seed: number, W: number) {
+  let x = (seed * 7919 + 104729) % 233280
+  const rnd = () => ((x = (x * 9301 + 49297) % 233280) / 233280)
+  const mounds = Array.from({ length: Math.max(2, Math.round(W / 90 + rnd() * 1.5)) }, () => ({
+    at: 30 + rnd() * (W - 60),
+    w: 18 + rnd() * 45,
+    h: 5 + rnd() * 11,
+  }))
+  const lead = 14 + rnd() * 30
+  const tail = 14 + rnd() * 30
+  const slab = 6 + rnd() * 3
+  const thick = (px: number) => {
+    const edge = Math.sqrt(Math.min(1, Math.max(0, px / lead))) * Math.sqrt(Math.min(1, Math.max(0, (W - px) / tail)))
+    let t = slab
+    for (const m of mounds) t += m.h * Math.exp(-(((px - m.at) / m.w) ** 2))
+    return Math.min(BASE - 2, t) * edge
+  }
+  const top: Pt[] = [[0, BASE]]
+  for (let px = 0; px < W; ) {
+    px = Math.min(W, px + 9 + rnd() * 16)
+    const t = thick(px)
+    top.push([px, BASE - (px < W ? Math.max(0, t + (rnd() - 0.5) * Math.min(2.6, t * 0.35)) : 0)])
+  }
+  const drips: { at: number; len: number; w: number }[] = []
+  for (let i = 0, n = Math.max(1, Math.round(W / 170 + rnd())); i < n; i++) {
+    const at = 24 + rnd() * (W - 48)
+    if (thick(at) < 7 || drips.some((d) => Math.abs(d.at - at) < 30)) continue
+    drips.push({ at, len: 2.5 + rnd() * 6.5, w: 2.5 + rnd() * 2.5 })
+  }
+  drips.sort((a, b) => b.at - a.at)
+  // the front edge sags a little under the thicker parts
+  const under: Pt[] = []
+  for (let px = W; px > 0; ) {
+    px = Math.max(0, px - (12 + rnd() * 20))
+    under.push([px, BASE + (px > 0 ? Math.min(2.5, thick(px) * 0.12) + rnd() * 0.8 : 0)])
+  }
+  let d = `M0 ${BASE} ` + smooth(top)
+  let prev: Pt = [W, BASE]
+  const pts: Pt[] = [prev]
+  for (const pt of under) {
+    for (const dr of drips) {
+      if (dr.at < prev[0] && dr.at >= pt[0]) {
+        const t = (dr.at - pt[0]) / Math.max(1, prev[0] - pt[0])
+        const y = pt[1] + (prev[1] - pt[1]) * t - 0.4
+        pts.push([dr.at + dr.w, y], [dr.at + dr.w * 0.25, y + dr.len * 0.7], [dr.at, y + dr.len], [dr.at - dr.w * 0.2, y + dr.len * 0.55], [dr.at - dr.w * 0.6, y])
+      }
+    }
+    pts.push(pt)
+    prev = pt
+  }
+  d += smooth(pts).replace(/^/, `L${W} ${BASE} `)
+  return d + 'Z'
+}
+
 export function SnowCap({ seed = 1, className = '' }: { seed?: number; className?: string }) {
-  if (!isNewYearSeason()) return null
+  const id = useId().replace(/:/g, '')
+  const ref = useRef<SVGSVGElement>(null)
+  const [w, setW] = useState(0)
+  const on = isNewYearSeason()
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const ro = new ResizeObserver(() => setW(Math.round(el.getBoundingClientRect().width)))
+    ro.observe(el)
+    return () => ro.disconnect()
+  }, [on])
+  if (!on) return null
   return (
     <svg
-      viewBox="0 0 200 30"
-      preserveAspectRatio="none"
+      ref={ref}
+      viewBox={`0 0 ${w || 1} 40`}
       aria-hidden="true"
-      className={`pointer-events-none absolute inset-x-3 -top-[14px] z-10 h-7 w-[calc(100%-1.5rem)] drop-shadow-[0_2px_2px_rgba(91,63,160,0.22)] ${className}`}
+      className={`pointer-events-none absolute inset-x-3 -top-[22px] z-10 h-[40px] w-[calc(100%-1.5rem)] overflow-visible drop-shadow-[0_2px_2px_rgba(91,63,160,0.2)] ${className}`}
     >
-      <path d={capPath(seed)} className="fill-white stroke-[#cfc3ea] dark:fill-[#ece6f7] dark:stroke-transparent" strokeWidth="1" vectorEffect="non-scaling-stroke" />
+      <defs>
+        <linearGradient id={`snow${id}`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0.35" className="[stop-color:#ffffff]" />
+          <stop offset="0.66" className="[stop-color:#f8f6fd] dark:[stop-color:#f1edfa]" />
+          <stop offset="0.85" className="[stop-color:#e4ddf5] dark:[stop-color:#c9bee6]" />
+        </linearGradient>
+      </defs>
+      {w > 40 && <path d={drift(seed, w)} fill={`url(#snow${id})`} />}
     </svg>
   )
 }
