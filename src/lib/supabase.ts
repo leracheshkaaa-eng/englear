@@ -42,6 +42,14 @@ const rateOf = (voice: string) => (voice === LEAN_VOICE ? 1 : TTS_RATE)
 let accent: Accent = DEFAULT_ACCENT
 
 /** Use the voice of this accent (user_settings.accent) from now on. */
+/** Italian section (admin only): speak Italian with the browser's Italian voice. The cloud voice
+ *  is English-only for now (the tts function would answer with its default voice). */
+let italian = false
+export function setItalianSpeech(on: boolean) {
+  if (italian === on) return
+  italian = on
+  browserVoice = undefined
+}
 export function setSpeechAccent(code: string | null | undefined) {
   const next = accentFor(code)
   if (next.code === accent.code) return
@@ -117,6 +125,7 @@ export function speak(text: string, onEnd?: () => void, rate = 1, voice?: string
   }
   currentEnd = end
   const seq = ++playSeq
+  if (italian) return speakWithBrowser(clean, end)
   const v = voice ?? accent.ttsVoice
   ;(voice ? Promise.reject(new Error('own voice')) : playRecorded(clean, seq, end))
     .catch(() => (seq === playSeq ? playCloud(clean, v, seq, end) : end()))
@@ -223,15 +232,17 @@ async function generateAudio(text: string, voice: string): Promise<string> {
 
 // Browser fallback: always prefer the same, clearest available voice of the accent.
 const PREFERRED_VOICES = [/natural/i, /samantha/i, /google us english/i, /aria|jenny|zira/i]
+const PREFERRED_IT_VOICES = [/federica|emma|alice|федерика|эмма|элис/i, /google italiano/i, /elsa|isabella|natural/i]
+const speechLang = () => (italian ? 'it-IT' : accent.browserLang)
 let browserVoice: SpeechSynthesisVoice | null | undefined
 if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
   speechSynthesis.addEventListener?.('voiceschanged', () => (browserVoice = undefined))
 }
 
 function pickBrowserVoice(): SpeechSynthesisVoice | null {
-  const lang = accent.browserLang.toLowerCase()
+  const lang = speechLang().toLowerCase()
   const us = speechSynthesis.getVoices().filter((v) => v.lang.replace('_', '-').toLowerCase().startsWith(lang))
-  for (const re of PREFERRED_VOICES) {
+  for (const re of italian ? PREFERRED_IT_VOICES : PREFERRED_VOICES) {
     const v = us.find((x) => re.test(x.name))
     if (v) return v
   }
@@ -242,7 +253,7 @@ function speakWithBrowser(text: string, onEnd: () => void) {
   if (!('speechSynthesis' in window)) return onEnd()
   if (!browserVoice) browserVoice = pickBrowserVoice()
   const u = new SpeechSynthesisUtterance(text)
-  u.lang = accent.browserLang
+  u.lang = speechLang()
   u.rate = TTS_RATE * speed
   if (browserVoice) u.voice = browserVoice
   u.onend = onEnd

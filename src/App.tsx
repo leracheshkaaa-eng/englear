@@ -27,9 +27,10 @@ const AiTutor = lazy(() => import('./features/ai').then((m) => ({ default: m.AiT
 const Boards = lazy(() => import('./features/boards').then((m) => ({ default: m.Boards })))
 const PlacementTest = lazy(() => import('./features/placement').then((m) => ({ default: m.PlacementTest })))
 const Inbox = lazy(() => import('./features/messages').then((m) => ({ default: m.Inbox })))
+const Italian = lazy(() => import('./features/italian/Italian').then((m) => ({ default: m.Italian })))
 const AdminDashboard = lazy(() => import('./features/admin').then((m) => ({ default: m.AdminDashboard })))
 
-type View = 'home' | 'study' | 'lessons' | 'practice' | 'player' | 'shop' | 'teacher' | 'flashcards' | 'dictionary' | 'settings' | 'admin' | 'progress' | 'login' | 'ai' | 'boards' | 'inbox' | 'feedback' | 'placement' | 'notfound' | PublicPage
+type View = 'home' | 'study' | 'lessons' | 'practice' | 'player' | 'shop' | 'teacher' | 'flashcards' | 'dictionary' | 'settings' | 'admin' | 'progress' | 'login' | 'ai' | 'boards' | 'inbox' | 'feedback' | 'placement' | 'italian' | 'notfound' | PublicPage
 
 function Shell() {
   const { loading, userId, role, recovering } = useAuth()
@@ -315,6 +316,7 @@ function Shell() {
         )}
         {view === 'settings' && userId && <Settings />}
         {view === 'shop' && userId && <Shop wallet={wallet} onWallet={setWallet} />}
+        {view === 'italian' && role === 'admin' && <Italian />}
         {view === 'admin' && role === 'admin' && <AdminDashboard onMessage={(id) => { setInboxUser(id); setView('inbox') }} />}
         {view === 'inbox' && userId && <Inbox openUser={inboxUser} />}
         {view === 'feedback' && userId && <Inbox tab="feedback" />}

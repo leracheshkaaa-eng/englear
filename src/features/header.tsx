@@ -102,6 +102,17 @@ export function Header({
           </nav>
 
           <div className="flex items-center gap-2">
+            {role === 'admin' && (
+              <button
+                onClick={() => go('italian')}
+                title="Italiano"
+                aria-label="Italiano"
+                aria-pressed={view === 'italian'}
+                className={`grid h-9 w-9 place-items-center rounded-full text-lg transition-colors hover:bg-paper ${view === 'italian' ? 'bg-paper ring-2 ring-plum/30' : ''}`}
+              >
+                🇮🇹
+              </button>
+            )}
             {isNewYearSeason() && (
               <button
                 onClick={toggleSnow}
