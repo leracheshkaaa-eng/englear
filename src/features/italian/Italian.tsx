@@ -157,7 +157,7 @@ function Theory({ blocks }: { blocks: Block[] }) {
                     <tr key={r} className={r === 0 && b.head !== false ? 'bg-lilac/60 font-semibold' : r % 2 ? 'bg-paper' : 'bg-sand/40'}>
                       {row.map((c, k) => (
                         <td key={k} className={`border-b border-line px-3 py-2 ${k === 0 && (r > 0 || b.head === false) ? 'font-semibold text-plum-deep' : ''}`}>
-                          {c}
+                          <Rich text={c} />
                         </td>
                       ))}
                     </tr>
