@@ -1470,7 +1470,12 @@
     "reviewTest": "Omówienie testu",
     "reviewScore": "{{right}} z {{total}} poprawnie",
     "reviewHint": "Wszystkie pytania, które ci się trafiły. Na zielono poprawna odpowiedź, na czerwono twoja, jeśli była błędna.",
-    "practiceTopic": "Poćwicz"
+    "practiceTopic": "Poćwicz",
+    "firstStep": "Twój pierwszy krok",
+    "firstStepTopic": "Temat, w którym był błąd w teście",
+    "firstStepLevel": "Zadanie na poziomie {{level}}",
+    "firstStepMinutes": "≈ {{n}} min",
+    "firstStepGo": "Zacznij"
   },
   "season": {
     "snowOn": "Włącz śnieg",

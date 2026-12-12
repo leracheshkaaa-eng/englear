@@ -1470,7 +1470,12 @@
     "reviewTest": "Розбір тесту",
     "reviewScore": "{{right}} з {{total}} правильно",
     "reviewHint": "Усі питання, які тобі трапилися. Зеленим — правильна відповідь, червоним — твоя, якщо вона неправильна.",
-    "practiceTopic": "Потренуватися"
+    "practiceTopic": "Потренуватися",
+    "firstStep": "Твій перший крок",
+    "firstStepTopic": "Тема, у якій була помилка в тесті",
+    "firstStepLevel": "Завдання рівня {{level}}",
+    "firstStepMinutes": "≈ {{n}} хв",
+    "firstStepGo": "Почати"
   },
   "season": {
     "snowOn": "Увімкнути сніг",

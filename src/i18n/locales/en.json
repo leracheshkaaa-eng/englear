@@ -1450,7 +1450,12 @@
     "reviewTest": "Test review",
     "reviewScore": "{{right}} of {{total}} correct",
     "reviewHint": "Every question you got. The right answer is green; yours is red if it was wrong.",
-    "practiceTopic": "Practise"
+    "practiceTopic": "Practise",
+    "firstStep": "Your first step",
+    "firstStepTopic": "A topic you got wrong in the test",
+    "firstStepLevel": "A task at level {{level}}",
+    "firstStepMinutes": "≈ {{n}} min",
+    "firstStepGo": "Start"
   },
   "season": {
     "snowOn": "Turn snow on",

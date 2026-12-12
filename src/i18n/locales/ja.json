@@ -1440,7 +1440,12 @@
     "reviewTest": "テストの見直し",
     "reviewScore": "{{total}}問中{{right}}問正解",
     "reviewHint": "出題されたすべての問題です。緑が正解、赤は間違えたあなたの答えです。",
-    "practiceTopic": "練習する"
+    "practiceTopic": "練習する",
+    "firstStep": "最初の一歩",
+    "firstStepTopic": "テストで間違えたテーマ",
+    "firstStepLevel": "レベル {{level}} の課題",
+    "firstStepMinutes": "約 {{n}} 分",
+    "firstStepGo": "始める"
   },
   "season": {
     "snowOn": "雪をオンにする",

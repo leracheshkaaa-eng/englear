@@ -1450,7 +1450,12 @@
     "reviewTest": "Repaso del test",
     "reviewScore": "{{right}} de {{total}} correctas",
     "reviewHint": "Todas las preguntas que te tocaron. En verde, la respuesta correcta; en rojo, la tuya si era incorrecta.",
-    "practiceTopic": "Practicar"
+    "practiceTopic": "Practicar",
+    "firstStep": "Tu primer paso",
+    "firstStepTopic": "Un tema en el que te equivocaste en el test",
+    "firstStepLevel": "Una tarea de nivel {{level}}",
+    "firstStepMinutes": "≈ {{n}} min",
+    "firstStepGo": "Empezar"
   },
   "season": {
     "snowOn": "Activar la nieve",

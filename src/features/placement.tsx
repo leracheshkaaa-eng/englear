@@ -82,7 +82,7 @@ type Stage = 'intro' | 'test' | 'result'
 /** Opens the Tasks section on the exercises of one grammar topic (level = the topic's level). */
 type Practice = (level: string, grammarId: string) => void
 
-export function PlacementTest({ go, welcome = false, practice }: { go: (v: string) => void; welcome?: boolean; practice?: Practice }) {
+export function PlacementTest({ go, welcome = false, practice, openLesson }: { go: (v: string) => void; welcome?: boolean; practice?: Practice; openLesson?: (id: string) => void }) {
   const { t } = useTranslation()
   const { userId, profile, settings, updateSettings } = useAuth()
   const [stage, setStage] = useState<Stage>('intro')
@@ -246,6 +246,8 @@ export function PlacementTest({ go, welcome = false, practice }: { go: (v: strin
       </LeanSays>
       <p className="mt-5 text-ink/80">{t(`placement.about.${result}`)}</p>
 
+      {userId && openLesson && <FirstStep level={result} given={given} deck={deck} open={openLesson} />}
+
       <div className="mt-5 grid grid-cols-6 gap-1.5">
         {CEFR_LEVELS.map((l, i) => {
           const s = scores[i]
@@ -284,6 +286,61 @@ export function PlacementTest({ go, welcome = false, practice }: { go: (v: strin
       <Gaps given={given} deck={deck} go={go} practice={practice} />
       <TestReview given={given} deck={deck} />
     </section>
+  )
+}
+
+/* ---------------- the first lesson ---------------- */
+
+/** One concrete task set to start with right after the test: on a grammar topic the learner
+ *  got wrong (at their level or the next one), otherwise the first unfinished one of their level. */
+function FirstStep({ level, given, deck, open }: { level: CefrLevel; given: string[][]; deck: Q[][]; open: (id: string) => void }) {
+  const { t } = useTranslation()
+  const { userId } = useAuth()
+  const [pick, setPick] = useState<{ lesson: api.CatalogLesson; byTopic: boolean } | null>(null)
+
+  useEffect(() => {
+    let alive = true
+    const li = CEFR_LEVELS.indexOf(level)
+    const levels = CEFR_LEVELS.slice(li, li + 2)
+    Promise.all([
+      api.lessonCatalog({ scope: 'library', cefr: levels, kind: 'lesson' }, 0, 100).then((r) => r.lessons),
+      api.grammarTopics().catch(() => [] as api.GrammarTopic[]),
+      userId ? api.myProgress(userId).catch(() => []) : Promise.resolve([]),
+    ])
+      .then(([lessons, topics, progress]) => {
+        if (!alive) return
+        const done = new Set(progress.filter((p) => p.status === 'completed').map((p) => p.lesson_id))
+        const open = lessons.filter((l) => !done.has(l.id))
+        const idOf = new Map(topics.map((tp) => [tp.code, tp.id]))
+        for (const m of missesOf(given, deck)) {
+          const id = m.q.topic && idOf.get(m.q.topic)
+          const hit = id && open.find((l) => l.grammar_topic_id === id)
+          if (hit) return setPick({ lesson: hit, byTopic: true })
+        }
+        const first = open.find((l) => l.cefr === level) ?? open[0]
+        if (first) setPick({ lesson: first, byTopic: false })
+      })
+      .catch(() => {})
+    return () => {
+      alive = false
+    }
+  }, [level, given, deck, userId])
+
+  if (!pick) return null
+  const l = pick.lesson
+  const minutes = Math.max(3, Math.round(l.exercise_count / 2))
+  return (
+    <div className="mt-6 rounded-3xl border-2 border-plum/30 bg-gradient-to-br from-lilac/70 via-paper to-paper p-5 shadow-[0_14px_34px_-20px_rgba(60,42,112,0.6)]">
+      <p className="text-xs font-semibold uppercase tracking-wide text-plum">{t('placement.firstStep')}</p>
+      <p className="mt-1 font-display text-2xl font-semibold leading-tight">{l.title}</p>
+      <p className="mt-1 text-sm text-mute">
+        {pick.byTopic ? t('placement.firstStepTopic') : t('placement.firstStepLevel', { level: l.cefr ?? level })} ·{' '}
+        {t('placement.firstStepMinutes', { n: minutes })} · {t('lessons.exerciseCount', { count: l.exercise_count })}
+      </p>
+      <Button onClick={() => open(l.id)} className="mt-4 w-full sm:w-auto">
+        ▶ {t('placement.firstStepGo')}
+      </Button>
+    </div>
   )
 }
 

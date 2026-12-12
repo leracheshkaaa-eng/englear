@@ -1450,7 +1450,12 @@
     "reviewTest": "Test durchgehen",
     "reviewScore": "{{right}} von {{total}} richtig",
     "reviewHint": "Alle Fragen, die du hattest. Grün ist die richtige Antwort, rot deine, wenn sie falsch war.",
-    "practiceTopic": "Üben"
+    "practiceTopic": "Üben",
+    "firstStep": "Dein erster Schritt",
+    "firstStepTopic": "Ein Thema, bei dem du im Test einen Fehler gemacht hast",
+    "firstStepLevel": "Eine Aufgabe auf Niveau {{level}}",
+    "firstStepMinutes": "≈ {{n}} Min.",
+    "firstStepGo": "Starten"
   },
   "season": {
     "snowOn": "Schnee einschalten",

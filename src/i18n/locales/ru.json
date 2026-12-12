@@ -1470,7 +1470,12 @@
     "reviewTest": "Разбор теста",
     "reviewScore": "{{right}} из {{total}} верно",
     "reviewHint": "Все вопросы, которые тебе попались. Зелёным — правильный ответ, красным — твой, если он неверный.",
-    "practiceTopic": "Потренироваться"
+    "practiceTopic": "Потренироваться",
+    "firstStep": "Твой первый шаг",
+    "firstStepTopic": "Тема, в которой была ошибка в тесте",
+    "firstStepLevel": "Задание уровня {{level}}",
+    "firstStepMinutes": "≈ {{n}} мин",
+    "firstStepGo": "Начать"
   },
   "season": {
     "snowOn": "Включить снег",

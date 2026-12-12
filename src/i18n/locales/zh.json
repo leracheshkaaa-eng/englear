@@ -1440,7 +1440,12 @@
     "reviewTest": "测试回顾",
     "reviewScore": "{{total}}题答对{{right}}题",
     "reviewHint": "你做过的所有题目。绿色是正确答案，红色是你答错的选项。",
-    "practiceTopic": "练一练"
+    "practiceTopic": "练一练",
+    "firstStep": "你的第一步",
+    "firstStepTopic": "测试中出错的主题",
+    "firstStepLevel": "{{level}} 级别的练习",
+    "firstStepMinutes": "约 {{n}} 分钟",
+    "firstStepGo": "开始"
   },
   "season": {
     "snowOn": "开启下雪",

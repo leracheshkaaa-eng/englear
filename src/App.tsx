@@ -324,6 +324,14 @@ function Shell() {
           <PlacementTest
             welcome={placementWelcome}
             go={(v) => go(v as View)}
+            openLesson={async (id) => {
+              const lesson = await api.getLesson(id).catch(() => null)
+              if (!lesson) return
+              setActive(lesson)
+              setBackTo('lessons')
+              setView('player')
+              window.scrollTo(0, 0)
+            }}
             practice={(level, grammarId) => {
               go('lessons')
               setTasksPreset({ level, grammarId })
