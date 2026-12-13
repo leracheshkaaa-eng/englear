@@ -14,14 +14,15 @@ import { LEGAL } from '../lib/legal'
 import type { PublicPage } from './legal'
 
 /** `onClose(true)` after a new account was created (the app then offers the level test). */
-export function Login({ onClose, onOpenPage }: { onClose?: (signedUp?: boolean) => void; onOpenPage?: (p: PublicPage) => void }) {
+export function Login({ onClose, onOpenPage, initialMode = 'in' }: { onClose?: (signedUp?: boolean) => void; onOpenPage?: (p: PublicPage) => void; initialMode?: 'in' | 'up' }) {
   const { t } = useTranslation()
   const { signIn, signUp, sendPasswordReset } = useAuth()
-  const [mode, setMode] = useState<'in' | 'up' | 'reset'>('in')
+  const [mode, setMode] = useState<'in' | 'up' | 'reset'>(initialMode)
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
   const [nickname, setNickname] = useState('')
   const [avatar, setAvatar] = useState(DEFAULT_AVATAR)
+  const [customize, setCustomize] = useState(false)
   const [err, setErr] = useState('')
   const [info, setInfo] = useState('')
   const [busy, setBusy] = useState(false)
@@ -87,27 +88,34 @@ export function Login({ onClose, onOpenPage }: { onClose?: (signedUp?: boolean) 
           <>
             <div className="flex items-center gap-3 rounded-2xl border border-line bg-paper p-3">
               <Avatar id={avatar} size={52} ring />
-              <div>
-                <p className="font-body font-semibold">{nickname || t('auth.yourNickname')}</p>
+              <div className="min-w-0 flex-1">
+                <p className="truncate font-body font-semibold">{nickname || t('auth.yourNickname')}</p>
                 <p className="text-xs text-mute">{avatarLabel(avatar)}</p>
               </div>
+              <button type="button" onClick={() => setCustomize((c) => !c)} className="shrink-0 font-body text-sm font-semibold text-plum hover:underline">
+                {customize ? t('auth.customizeDone') : t('auth.customize')}
+              </button>
             </div>
-            <input value={nickname} onChange={(e) => setNickname(e.target.value)} placeholder={t('auth.nicknamePlaceholder')} className={`${inputCls} w-full`} />
-            <div>
-              <p className="mb-2 text-sm text-mute">{t('auth.pickAnimal')}</p>
-              <AvatarPicker value={avatar} onChange={setAvatar} />
-            </div>
-            <div>
-              <p className="mb-2 text-sm text-mute">{t('auth.interfaceLanguage')}</p>
-              <LanguageSelect />
-            </div>
+            {customize && (
+              <>
+                <div>
+                  <p className="mb-2 text-sm text-mute">{t('auth.pickAnimal')}</p>
+                  <AvatarPicker value={avatar} onChange={setAvatar} />
+                </div>
+                <div>
+                  <p className="mb-2 text-sm text-mute">{t('auth.interfaceLanguage')}</p>
+                  <LanguageSelect />
+                </div>
+              </>
+            )}
+            <input value={nickname} onChange={(e) => setNickname(e.target.value)} placeholder={t('auth.nicknamePlaceholder')} autoComplete="nickname" className={`${inputCls} w-full`} />
           </>
         )}
-        <input value={email} onChange={(e) => setEmail(e.target.value)} placeholder={t('auth.email')} className={`${inputCls} w-full`} />
+        <input value={email} onChange={(e) => setEmail(e.target.value)} type="email" inputMode="email" autoComplete="email" autoCapitalize="none" placeholder={t('auth.email')} className={`${inputCls} w-full`} />
         {mode === 'reset' ? (
           <p className="text-sm text-mute">{t('auth.resetHint')}</p>
         ) : (
-          <input value={password} onChange={(e) => setPassword(e.target.value)} type="password" placeholder={t('auth.password')} className={`${inputCls} w-full`} onKeyDown={(e) => e.key === 'Enter' && submit()} />
+          <input value={password} onChange={(e) => setPassword(e.target.value)} type="password" autoComplete={mode === 'up' ? 'new-password' : 'current-password'} placeholder={t('auth.password')} className={`${inputCls} w-full`} onKeyDown={(e) => e.key === 'Enter' && submit()} />
         )}
         {err && <p className="text-sm text-warn">{err}</p>}
         {info && <p className="rounded-xl bg-lilac/70 p-3 text-sm text-plum-deep">{info}</p>}

@@ -30,7 +30,7 @@ const Inbox = lazy(() => import('./features/messages').then((m) => ({ default: m
 const Italian = lazy(() => import('./features/italian/Italian').then((m) => ({ default: m.Italian })))
 const AdminDashboard = lazy(() => import('./features/admin').then((m) => ({ default: m.AdminDashboard })))
 
-type View = 'home' | 'study' | 'lessons' | 'practice' | 'player' | 'shop' | 'teacher' | 'flashcards' | 'dictionary' | 'settings' | 'admin' | 'progress' | 'login' | 'ai' | 'boards' | 'inbox' | 'feedback' | 'placement' | 'italian' | 'notfound' | PublicPage
+type View = 'home' | 'study' | 'lessons' | 'practice' | 'player' | 'shop' | 'teacher' | 'flashcards' | 'dictionary' | 'settings' | 'admin' | 'progress' | 'login' | 'signup' | 'ai' | 'boards' | 'inbox' | 'feedback' | 'placement' | 'italian' | 'notfound' | PublicPage
 
 function Shell() {
   const { loading, userId, role, recovering } = useAuth()
@@ -41,7 +41,7 @@ function Shell() {
   const [passes, setPasses] = useState<Record<string, api.PassSummary>>({})
   const [active, setActive] = useState<Lesson | null>(null)
   const [wallet, setWallet] = useState<api.Wallet>(api.EMPTY_WALLET)
-  const [backTo, setBackTo] = useState<'lessons' | 'practice' | 'study'>('lessons') // where the player returns
+  const [backTo, setBackTo] = useState<'lessons' | 'practice' | 'study' | 'home'>('lessons') // where the player returns
   const [flashTarget, setFlashTarget] = useState<api.SetProgress | null>(null) // set opened from Progress
   const [deepLink, setDeepLink] = useState<{ id: string; lesson: Lesson | null; denied: boolean } | null>(null)
   const [joinCode, setJoinCode] = useState<string | null>(null) // /join/<CODE> from a teacher's invite
@@ -171,6 +171,11 @@ function Shell() {
         {deepLink.lesson ? (
           <LessonPlayer
             lesson={deepLink.lesson}
+            onSignUp={() => {
+              history.pushState({}, '', '/')
+              setDeepLink(null)
+              go('signup')
+            }}
             onDone={() => {
               history.pushState({}, '', '/')
               setDeepLink(null)
@@ -238,6 +243,14 @@ function Shell() {
             <Dashboard
               go={(v) => go(v as View)}
               wallet={wallet}
+              openLesson={async (id) => {
+                const lesson = await api.getLesson(id).catch(() => null)
+                if (!lesson) return
+                setActive(lesson)
+                setBackTo('home')
+                setView('player')
+                window.scrollTo(0, 0)
+              }}
               homework={
                 <Homework
                   onOpenLesson={async (id) => {
@@ -291,7 +304,7 @@ function Shell() {
           </div>
         )}
         {view === 'player' && active && (
-          <LessonPlayer lesson={active} onDone={() => { reload(); setView(backTo) }} />
+          <LessonPlayer lesson={active} onDone={() => { reload(); setView(backTo) }} onSignUp={() => go('signup')} />
         )}
         {view === 'teacher' && isTeacher && <TeacherMode reload={reload} />}
         {view === 'flashcards' && userId && (
@@ -338,8 +351,10 @@ function Shell() {
             }}
           />
         )}
-        {view === 'login' && (
+        {(view === 'login' || view === 'signup') && (
           <Login
+            key={view}
+            initialMode={view === 'signup' ? 'up' : 'in'}
             onClose={(signedUp) => {
               reload()
               if (signedUp) {

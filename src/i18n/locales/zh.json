@@ -34,10 +34,10 @@
     "aiShort": "Lean"
   },
   "home": {
-    "tagline": "全家一起学英语",
-    "titleLine1": "从容学习，",
-    "titleLine2": "一步一个脚印",
-    "subtitle": "涵盖各项技能的练习、词典、单词卡和学习进度。课程、班级和作业——都在一个地方。",
+    "tagline": "免费 · 无需下载",
+    "titleLine1": "每天5分钟学英语，",
+    "titleLine2": "一步一步来",
+    "subtitle": "测出你的水平，做带即时批改的小练习。单词、闪卡，还有会告诉你下一步做什么的小狐狸 Lean。",
     "start": "开始上课",
     "signIn": "登录 →",
     "available": "可用课程：{{count}}"
@@ -68,7 +68,9 @@
     "newPassword": "新密码",
     "repeatPassword": "再次输入密码",
     "savePassword": "保存密码",
-    "passwordsDiffer": "两次输入的密码不一致。"
+    "passwordsDiffer": "两次输入的密码不一致。",
+    "customize": "修改",
+    "customizeDone": "完成"
   },
   "errors": {
     "invalidCredentials": "邮箱或密码错误。",
@@ -133,7 +135,7 @@
     "tryAgain": "再试一次",
     "finish": "完成",
     "noExercises": "这节课还没有练习。",
-    "guestNotice": "你还没有登录——进度不会被保存。登录后即可记录成绩。",
+    "guestNotice": "不注册也可以。想保存成绩和连续天数，就创建账号吧——只需20秒。",
     "errors": {
       "load": "无法加载课程。请检查网络后重新打开课程。",
       "saveAnswer": "无法保存你的答案。请检查网络——我们会再试一次。",
@@ -151,7 +153,10 @@
     "orderSentences": "把句子按正确顺序排列。",
     "orderHint": "按正确顺序点击各部分。",
     "matchInstruction": "为每一项找到对应的一项。",
-    "matchChoose": "请选择…"
+    "matchChoose": "请选择…",
+    "guestSaveTitle": "保存你的成绩",
+    "guestSaveText": "创建账号后，Lean 会为你挑选下一个练习，连续天数也会开始增长。",
+    "guestSaveButton": "创建账号 — 20秒"
   },
   "result": {
     "completed": "课程已完成",
@@ -1191,7 +1196,7 @@
     "faq": {
       "free": {
         "q": "免费吗？",
-        "a": "是的：课程、练习和实践都免费。AI 老师和附加功能使用金币或 Plus 方案。"
+        "a": "是的。水平测试、练习、实战、闪卡和词典都免费。带理论的完整课程可以免费解锁一节，其余需要 Plus。AI 老师用金币或 Plus 使用。"
       },
       "age": {
         "q": "适合谁？",
@@ -1206,7 +1211,9 @@
         "a": "在课程和练习中选择级别——或者问我，我来帮你。"
       }
     },
-    "finalCall": "准备好了吗？出发——我就在这儿"
+    "finalCall": "准备好了吗？出发——我就在这儿",
+    "ctaTest": "水平测试 · 5分钟",
+    "tryTask": "免注册试做一个练习"
   },
   "dash": {
     "hello": {

@@ -34,10 +34,10 @@
     "aiShort": "Lean"
   },
   "home": {
-    "tagline": "l'inglese per tutta la famiglia",
-    "titleLine1": "Impara con calma,",
+    "tagline": "gratis · senza download",
+    "titleLine1": "Inglese in 5 minuti al giorno,",
     "titleLine2": "passo dopo passo",
-    "subtitle": "Esercizi per tutte le abilità, un dizionario, flashcard e monitoraggio dei progressi. Lezioni, classi e compiti — tutto in un unico posto.",
+    "subtitle": "Scopri il tuo livello e risolvi brevi esercizi con correzione immediata. Parole, flashcard e Lean, la volpe che ti dice cosa fare dopo.",
     "start": "Inizia una lezione",
     "signIn": "Accedi →",
     "available": "Lezioni disponibili: {{count}}"
@@ -68,7 +68,9 @@
     "newPassword": "nuova password",
     "repeatPassword": "ripeti la password",
     "savePassword": "Salva la password",
-    "passwordsDiffer": "Le password non coincidono."
+    "passwordsDiffer": "Le password non coincidono.",
+    "customize": "Cambia",
+    "customizeDone": "Fatto"
   },
   "errors": {
     "invalidCredentials": "E-mail o password errate.",
@@ -134,7 +136,7 @@
     "tryAgain": "Riprova",
     "finish": "Termina",
     "noExercises": "Questa lezione non ha ancora esercizi.",
-    "guestNotice": "Non hai effettuato l'accesso — i tuoi progressi non verranno salvati. Accedi per seguire i tuoi risultati.",
+    "guestNotice": "Si può fare senza account. Per salvare il risultato e la serie, crea un account: bastano 20 secondi.",
     "errors": {
       "load": "Impossibile caricare la lezione. Controlla internet e riaprila.",
       "saveAnswer": "Impossibile salvare la risposta. Controlla internet — riproveremo.",
@@ -152,7 +154,10 @@
     "orderSentences": "Metti le frasi nell’ordine giusto.",
     "orderHint": "Tocca le parti nell’ordine giusto.",
     "matchInstruction": "Abbina ogni elemento alla sua coppia.",
-    "matchChoose": "Scegli…"
+    "matchChoose": "Scegli…",
+    "guestSaveTitle": "Salva il risultato",
+    "guestSaveText": "Crea un account: Lean sceglierà il prossimo esercizio e la tua serie di giorni inizierà a crescere.",
+    "guestSaveButton": "Crea un account — 20 secondi"
   },
   "result": {
     "completed": "Lezione completata",
@@ -1201,7 +1206,7 @@
     "faq": {
       "free": {
         "q": "È gratis?",
-        "a": "Sì: lezioni, esercizi e pratica sono gratis. Il prof IA e gli extra funzionano con le monete o con il piano Plus."
+        "a": "Sì. Il test di livello, gli esercizi, la pratica, le flashcard e il dizionario sono gratis. Una lezione completa con teoria si può sbloccare gratis, le altre con Plus. Il tutor IA funziona con le monete o con Plus."
       },
       "age": {
         "q": "Per chi è?",
@@ -1216,7 +1221,9 @@
         "a": "Scegli un livello in lezioni ed esercizi — o chiedimelo, ti aiuto io."
       }
     },
-    "finalCall": "Pronto? Si parte — sono qui"
+    "finalCall": "Pronto? Si parte — sono qui",
+    "ctaTest": "Test di livello · 5 min",
+    "tryTask": "Prova un esercizio senza registrarti"
   },
   "dash": {
     "hello": {

@@ -53,3 +53,28 @@ export function lessonLevelCode(level: string | null | undefined): LessonLevel {
 }
 export const lessonSkillLabel = (skill: string) => tKey(`lessonSkills.${skill}`, skill)
 export const lessonLevelLabel =(level: string | null | undefined) => tKey(`lessonLevels.${lessonLevelCode(level)}`)
+
+/** Where the visitor first came from (?src=tt in a link, or the referring site), kept from the first visit until sign-up. */
+export const SOURCE_KEY = 'englean.source'
+export function rememberSource() {
+  try {
+    if (localStorage.getItem(SOURCE_KEY)) return
+    const q = new URLSearchParams(location.search)
+    let src = q.get('src') || q.get('utm_source') || ''
+    if (!src && document.referrer) {
+      const host = new URL(document.referrer).hostname.replace(/^www\./, '')
+      if (!/englean\.app$|localhost/.test(host)) src = host
+    }
+    if (/tiktok/i.test(navigator.userAgent) && !src) src = 'tiktok-app'
+    localStorage.setItem(SOURCE_KEY, (src || 'direct').slice(0, 60))
+  } catch {
+    /* no storage */
+  }
+}
+export function firstSource(): string | undefined {
+  try {
+    return localStorage.getItem(SOURCE_KEY) ?? undefined
+  } catch {
+    return undefined
+  }
+}

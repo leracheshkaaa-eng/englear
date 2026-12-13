@@ -3,7 +3,7 @@ import { setSpeechAccent, supabase } from './supabase'
 import { claimAdmin, DEFAULT_SETTINGS, getProfile, getSettings, recordPlacement, saveSettings, type PlacementResult, type Profile, type Role, type Settings } from './api'
 import { currentLanguage, setLanguage, setNativeLanguage } from '../i18n'
 import { isLanguageCode } from '../i18n/languages'
-import { CEFR_LEVELS, PLACEMENT_KEY, PLACEMENT_RESULT_KEY } from './config'
+import { CEFR_LEVELS, PLACEMENT_KEY, PLACEMENT_RESULT_KEY, firstSource } from './config'
 
 type AuthState = {
   loading: boolean
@@ -124,7 +124,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         email: mail,
         password,
         // interface_language is stored in user_settings by the handle_new_user trigger
-        options: { data: { full_name: nickname, avatar, interface_language: interfaceLanguage } },
+        options: { data: { full_name: nickname, avatar, interface_language: interfaceLanguage, source: firstSource() } },
       })
       if (error) throw error
 

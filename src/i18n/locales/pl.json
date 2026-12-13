@@ -34,10 +34,10 @@
     "aiShort": "Lean"
   },
   "home": {
-    "tagline": "angielski dla całej rodziny",
-    "titleLine1": "Ucz się spokojnie,",
+    "tagline": "za darmo · bez pobierania",
+    "titleLine1": "Angielski po 5 minut dziennie,",
     "titleLine2": "krok po kroku",
-    "subtitle": "Ćwiczenia ze wszystkich umiejętności, słownik, fiszki i śledzenie postępów. Lekcje, klasy i zadania — wszystko w jednym miejscu.",
+    "subtitle": "Sprawdź swój poziom i rozwiązuj krótkie zadania z natychmiastowym sprawdzeniem. Słówka, fiszki i lisek Lean, który podpowie, co dalej.",
     "start": "Rozpocznij lekcję",
     "signIn": "Zaloguj się →",
     "available": "Dostępne lekcje: {{count}}"
@@ -68,7 +68,9 @@
     "newPassword": "nowe hasło",
     "repeatPassword": "powtórz hasło",
     "savePassword": "Zapisz hasło",
-    "passwordsDiffer": "Hasła nie są takie same."
+    "passwordsDiffer": "Hasła nie są takie same.",
+    "customize": "Zmień",
+    "customizeDone": "Gotowe"
   },
   "errors": {
     "invalidCredentials": "Nieprawidłowy e-mail lub hasło.",
@@ -136,7 +138,7 @@
     "tryAgain": "Jeszcze raz",
     "finish": "Zakończ",
     "noExercises": "Ta lekcja nie ma jeszcze zadań.",
-    "guestNotice": "Nie jesteś zalogowany(-a) — postęp nie zostanie zapisany. Zaloguj się, aby śledzić wyniki.",
+    "guestNotice": "Można bez konta. Aby zapisać wynik i serię, załóż konto — to 20 sekund.",
     "errors": {
       "load": "Nie udało się wczytać lekcji. Sprawdź internet i otwórz lekcję ponownie.",
       "saveAnswer": "Nie udało się zapisać odpowiedzi. Sprawdź internet — spróbujemy ponownie.",
@@ -154,7 +156,10 @@
     "orderSentences": "Ułóż zdania we właściwej kolejności.",
     "orderHint": "Stukaj w części we właściwej kolejności.",
     "matchInstruction": "Dopasuj każdy element do jego pary.",
-    "matchChoose": "Wybierz…"
+    "matchChoose": "Wybierz…",
+    "guestSaveTitle": "Zapisz wynik",
+    "guestSaveText": "Załóż konto — Lean dobierze kolejne zadanie, a twoja seria dni zacznie rosnąć.",
+    "guestSaveButton": "Załóż konto — 20 sekund"
   },
   "result": {
     "completed": "Lekcja ukończona",
@@ -1221,7 +1226,7 @@
     "faq": {
       "free": {
         "q": "Czy to jest darmowe?",
-        "a": "Tak: lekcje, zadania i praktyka są darmowe. Nauczyciel AI i dodatki działają za monety albo w planie Plus."
+        "a": "Tak. Test poziomujący, zadania, praktyka, fiszki i słownik są za darmo. Jedną pełną lekcję z teorią można odblokować za darmo, pozostałe z Plus. Nauczyciel AI działa za monety lub z Plus."
       },
       "age": {
         "q": "Dla kogo to jest?",
@@ -1236,7 +1241,9 @@
         "a": "Wybierz poziom w lekcjach i zadaniach — albo zapytaj mnie, pomogę."
       }
     },
-    "finalCall": "Gotowy? Ruszamy — jestem tuż obok"
+    "finalCall": "Gotowy? Ruszamy — jestem tuż obok",
+    "ctaTest": "Test poziomu · 5 min",
+    "tryTask": "Wypróbuj zadanie bez rejestracji"
   },
   "dash": {
     "hello": {

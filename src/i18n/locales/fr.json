@@ -34,10 +34,10 @@
     "aiShort": "Lean"
   },
   "home": {
-    "tagline": "l'anglais pour toute la famille",
-    "titleLine1": "Apprenez sereinement,",
+    "tagline": "gratuit · sans téléchargement",
+    "titleLine1": "L'anglais en 5 minutes par jour,",
     "titleLine2": "pas à pas",
-    "subtitle": "Des exercices pour toutes les compétences, un dictionnaire, des cartes mémoire et le suivi des progrès. Leçons, classes et devoirs — tout au même endroit.",
+    "subtitle": "Découvre ton niveau et fais de courts exercices corrigés aussitôt. Des mots, des cartes et Lean le renard, qui te dit quoi faire ensuite.",
     "start": "Commencer une leçon",
     "signIn": "Se connecter →",
     "available": "Leçons disponibles : {{count}}"
@@ -68,7 +68,9 @@
     "newPassword": "nouveau mot de passe",
     "repeatPassword": "répète le mot de passe",
     "savePassword": "Enregistrer le mot de passe",
-    "passwordsDiffer": "Les mots de passe ne correspondent pas."
+    "passwordsDiffer": "Les mots de passe ne correspondent pas.",
+    "customize": "Modifier",
+    "customizeDone": "OK"
   },
   "errors": {
     "invalidCredentials": "E-mail ou mot de passe incorrect.",
@@ -134,7 +136,7 @@
     "tryAgain": "Réessayer",
     "finish": "Terminer",
     "noExercises": "Cette leçon n'a pas encore d'exercices.",
-    "guestNotice": "Tu n'es pas connecté — ta progression ne sera pas enregistrée. Connecte-toi pour suivre tes résultats.",
+    "guestNotice": "Possible sans compte. Pour garder ton résultat et ta série, crée un compte — 20 secondes.",
     "errors": {
       "load": "Impossible de charger la leçon. Vérifie ta connexion et rouvre la leçon.",
       "saveAnswer": "Impossible d'enregistrer ta réponse. Vérifie ta connexion — nous réessaierons.",
@@ -152,7 +154,10 @@
     "orderSentences": "Remets les phrases dans le bon ordre.",
     "orderHint": "Touche les éléments dans le bon ordre.",
     "matchInstruction": "Associe chaque élément à sa paire.",
-    "matchChoose": "Choisir…"
+    "matchChoose": "Choisir…",
+    "guestSaveTitle": "Garde ton résultat",
+    "guestSaveText": "Crée un compte : Lean choisira ton prochain exercice et ta série de jours commencera à grandir.",
+    "guestSaveButton": "Créer un compte — 20 secondes"
   },
   "result": {
     "completed": "Leçon terminée",
@@ -1201,7 +1206,7 @@
     "faq": {
       "free": {
         "q": "C’est gratuit ?",
-        "a": "Oui : leçons, exercices et pratique sont gratuits. Le prof IA et les extras fonctionnent avec des pièces ou la formule Plus."
+        "a": "Oui. Le test de niveau, les exercices, la pratique, les cartes et le dictionnaire sont gratuits. Une leçon complète avec théorie peut être débloquée gratuitement, les autres avec Plus. Le tuteur IA fonctionne avec des pièces ou Plus."
       },
       "age": {
         "q": "C’est pour qui ?",
@@ -1216,7 +1221,9 @@
         "a": "Choisis un niveau dans les leçons et les exercices — ou demande-moi, je t’aide."
       }
     },
-    "finalCall": "Prêt ? C’est parti — je suis juste là"
+    "finalCall": "Prêt ? C’est parti — je suis juste là",
+    "ctaTest": "Test de niveau · 5 min",
+    "tryTask": "Essayer un exercice sans compte"
   },
   "dash": {
     "hello": {

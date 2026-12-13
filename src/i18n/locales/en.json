@@ -34,10 +34,10 @@
     "aiShort": "Lean"
   },
   "home": {
-    "tagline": "English for the whole family",
-    "titleLine1": "Learn calmly,",
+    "tagline": "free · no download",
+    "titleLine1": "English in 5 minutes a day,",
     "titleLine2": "step by step",
-    "subtitle": "Practice every skill with exercises, a dictionary, flashcards and progress tracking. Lessons, classes and assignments — all in one place.",
+    "subtitle": "Find your level and solve short tasks with instant feedback. Words, flashcards and Lean the fox, who tells you what to do next.",
     "start": "Start a lesson",
     "signIn": "Sign in →",
     "available": "Lessons available: {{count}}"
@@ -68,7 +68,9 @@
     "newPassword": "new password",
     "repeatPassword": "repeat the password",
     "savePassword": "Save the password",
-    "passwordsDiffer": "The passwords do not match."
+    "passwordsDiffer": "The passwords do not match.",
+    "customize": "Change",
+    "customizeDone": "Done"
   },
   "errors": {
     "invalidCredentials": "Wrong email or password.",
@@ -134,7 +136,7 @@
     "tryAgain": "Try again",
     "finish": "Finish",
     "noExercises": "This lesson has no exercises yet.",
-    "guestNotice": "You are not signed in — your progress won't be saved. Sign in to track your results.",
+    "guestNotice": "No account needed. To keep your result and streak, create an account — it takes 20 seconds.",
     "errors": {
       "load": "Couldn't load the lesson. Check your internet and open the lesson again.",
       "saveAnswer": "Couldn't save your answer. Check your internet — we'll try again.",
@@ -152,7 +154,10 @@
     "orderSentences": "Put the sentences in the right order.",
     "orderHint": "Tap the pieces in the right order.",
     "matchInstruction": "Match each item with its pair.",
-    "matchChoose": "Choose…"
+    "matchChoose": "Choose…",
+    "guestSaveTitle": "Save your result",
+    "guestSaveText": "Create an account and Lean will pick your next task, and your day streak will start growing.",
+    "guestSaveButton": "Create an account — 20 seconds"
   },
   "result": {
     "completed": "Lesson completed",
@@ -1201,7 +1206,7 @@
     "faq": {
       "free": {
         "q": "Is it free?",
-        "a": "Yes: lessons, tasks and practice are free. The AI tutor and extras work with coins or the Plus plan."
+        "a": "Yes. The level test, tasks, practice, flashcards and dictionary are free. One full lesson with theory is free to unlock, the rest come with Plus. The AI tutor works with coins or Plus."
       },
       "age": {
         "q": "Who is it for?",
@@ -1216,7 +1221,9 @@
         "a": "Pick a level in lessons and tasks — or ask me, and I will help you choose."
       }
     },
-    "finalCall": "Ready? Let's go — I'll be right here"
+    "finalCall": "Ready? Let's go — I'll be right here",
+    "ctaTest": "Level test · 5 min",
+    "tryTask": "Try a task without signing up"
   },
   "dash": {
     "hello": {

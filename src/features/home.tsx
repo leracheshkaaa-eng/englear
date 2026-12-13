@@ -6,6 +6,7 @@ import { Button } from '../lib/ui'
 import * as I from '../lib/icons'
 import { LeanAsks, LeanDaily } from './daily'
 import { Garland, SnowCap, daysToNewYear, isNewYearSeason } from '../lib/season'
+import { NextStep } from './nextStep'
 
 /* ============================================================
    The home page: a landing for guests, a small dashboard for signed-in learners.
@@ -18,7 +19,7 @@ export function Landing({ go, count }: { go: (v: string) => void; count: number 
     { icon: I.IconLessons, key: 'lessons', view: 'study' },
     { icon: I.IconTasks, key: 'tasks', view: 'lessons' },
     { icon: I.IconPractice, key: 'practice', view: 'practice' },
-    { icon: I.IconLean, key: 'ai', view: 'login' },
+    { icon: I.IconLean, key: 'ai', view: 'signup' },
     { icon: I.IconBoards, key: 'boards', view: 'login' },
     { icon: I.IconFamily, key: 'family', view: 'login' },
   ]
@@ -37,25 +38,25 @@ export function Landing({ go, count }: { go: (v: string) => void; count: number 
           </h1>
           <p className="mx-auto mt-6 max-w-xl text-lg text-mute md:mx-0">{t('home.subtitle')}</p>
           <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row md:justify-start">
-            <Button onClick={() => go('login')} className="px-8 py-4 text-lg">
+            <Button onClick={() => go('placement')} className="w-full px-8 py-4 text-lg sm:w-auto">
+              📈 {t('landing.ctaTest')}
+            </Button>
+            <Button variant="soft" onClick={() => go('signup')} className="w-full sm:w-auto">
               {t('landing.startFree')}
             </Button>
-            <Button variant="ghost" onClick={() => go('study')}>
-              {t('landing.look')}
-            </Button>
           </div>
-          <button onClick={() => go('placement')} className="mt-4 font-body text-sm font-semibold text-plum underline-offset-4 hover:underline">
-            📈 {t('placement.cta')}
+          <button onClick={() => go('lessons')} className="mt-4 font-body text-sm font-semibold text-plum underline-offset-4 hover:underline">
+            {t('landing.tryTask')} →
           </button>
           <p className="mt-5 font-body text-sm text-mute/80">{t('home.available', { count })}</p>
         </div>
-        <div className="relative order-first mx-auto flex flex-col items-center md:order-none">
+        <div className="relative mx-auto flex flex-col items-center">
           <div className="absolute inset-x-6 top-10 bottom-4 -z-10 rounded-[3rem] bg-gradient-to-br from-honey/40 via-blush/40 to-mist/60 dark:from-[#7a5fd0]/35 dark:via-blush/60 dark:to-mist/80" />
           <div className="lean-pop relative mb-2 rounded-2xl border border-line bg-paper px-5 py-3 font-display text-xl shadow-[0_8px_24px_-16px_rgba(47,42,51,0.5)]">
             <SnowCap seed={2} />
             {t('landing.hi')}
           </div>
-          <Lean pose="front" size={340} motion="breathe" className="max-h-[48vw] md:max-h-none" />
+          <Lean pose="front" size={340} motion="breathe" className="max-h-[38vw] md:max-h-none" />
         </div>
       </section>
 
@@ -106,7 +107,7 @@ export function Landing({ go, count }: { go: (v: string) => void; count: number 
         </div>
         <div className="mt-12 flex flex-col items-center gap-4 text-center">
           <LeanSays pose="happy" size={90}>{t('landing.finalCall')}</LeanSays>
-          <Button onClick={() => go('login')} className="px-8 py-4 text-lg">
+          <Button onClick={() => go('signup')} className="px-8 py-4 text-lg">
             {t('landing.startFree')}
           </Button>
         </div>
@@ -120,13 +121,15 @@ export function Dashboard({
   go,
   wallet,
   homework,
+  openLesson,
 }: {
   go: (v: string) => void
   wallet: api.Wallet
   homework: React.ReactNode
+  openLesson: (id: string) => void
 }) {
   const { t } = useTranslation()
-  const { profile } = useAuth()
+  const { profile, settings } = useAuth()
   const h = new Date().getHours()
   const part = h < 5 ? 'night' : h < 12 ? 'morning' : h < 18 ? 'day' : h < 23 ? 'evening' : 'night'
   const streak = api.liveStreak(wallet)
@@ -157,6 +160,7 @@ export function Dashboard({
       </div>
 
       <div className="mt-6 space-y-6">
+        <NextStep level={settings.english_level || 'A1'} open={openLesson} title="continue" />
         <NewYearCard />
         <LeanAsks />
         <LeanDaily />

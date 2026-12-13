@@ -34,10 +34,10 @@
     "aiShort": "Lean"
   },
   "home": {
-    "tagline": "Englisch für die ganze Familie",
-    "titleLine1": "Ganz entspannt lernen,",
+    "tagline": "kostenlos · ohne Download",
+    "titleLine1": "Englisch in 5 Minuten am Tag,",
     "titleLine2": "Schritt für Schritt",
-    "subtitle": "Übungen für alle Fertigkeiten, ein Wörterbuch, Karteikarten und Lernfortschritt. Lektionen, Klassen und Aufgaben — alles an einem Ort.",
+    "subtitle": "Finde dein Niveau und löse kurze Aufgaben mit sofortiger Prüfung. Wörter, Karteikarten und Lean, der Fuchs, der dir sagt, wie es weitergeht.",
     "start": "Lektion starten",
     "signIn": "Anmelden →",
     "available": "Verfügbare Lektionen: {{count}}"
@@ -68,7 +68,9 @@
     "newPassword": "neues Passwort",
     "repeatPassword": "Passwort wiederholen",
     "savePassword": "Passwort speichern",
-    "passwordsDiffer": "Die Passwörter stimmen nicht überein."
+    "passwordsDiffer": "Die Passwörter stimmen nicht überein.",
+    "customize": "Ändern",
+    "customizeDone": "Fertig"
   },
   "errors": {
     "invalidCredentials": "Falsche E-Mail oder falsches Passwort.",
@@ -134,7 +136,7 @@
     "tryAgain": "Nochmal",
     "finish": "Beenden",
     "noExercises": "Diese Lektion hat noch keine Aufgaben.",
-    "guestNotice": "Du bist nicht angemeldet — dein Fortschritt wird nicht gespeichert. Melde dich an, um deine Ergebnisse zu verfolgen.",
+    "guestNotice": "Geht auch ohne Konto. Um Ergebnis und Serie zu speichern, erstelle ein Konto — dauert 20 Sekunden.",
     "errors": {
       "load": "Die Lektion konnte nicht geladen werden. Prüfe dein Internet und öffne sie erneut.",
       "saveAnswer": "Deine Antwort konnte nicht gespeichert werden. Prüfe dein Internet — wir versuchen es erneut.",
@@ -152,7 +154,10 @@
     "orderSentences": "Bring die Sätze in die richtige Reihenfolge.",
     "orderHint": "Tippe die Teile in der richtigen Reihenfolge an.",
     "matchInstruction": "Ordne jedem Element sein Paar zu.",
-    "matchChoose": "Auswählen…"
+    "matchChoose": "Auswählen…",
+    "guestSaveTitle": "Ergebnis speichern",
+    "guestSaveText": "Erstelle ein Konto — Lean sucht dir die nächste Aufgabe aus und deine Tagesserie beginnt zu wachsen.",
+    "guestSaveButton": "Konto erstellen — 20 Sekunden"
   },
   "result": {
     "completed": "Lektion abgeschlossen",
@@ -1201,7 +1206,7 @@
     "faq": {
       "free": {
         "q": "Ist es kostenlos?",
-        "a": "Ja: Stunden, Aufgaben und Übungen sind kostenlos. Der KI-Lehrer und Extras laufen mit Münzen oder dem Plus-Tarif."
+        "a": "Ja. Einstufungstest, Aufgaben, Übungen, Karteikarten und Wörterbuch sind kostenlos. Eine vollständige Lektion mit Theorie kannst du gratis freischalten, die übrigen gibt es mit Plus. Der KI-Tutor funktioniert mit Münzen oder Plus."
       },
       "age": {
         "q": "Für wen ist das?",
@@ -1216,7 +1221,9 @@
         "a": "Wähle ein Niveau bei Stunden und Aufgaben — oder frag mich, ich helfe dir."
       }
     },
-    "finalCall": "Bereit? Los geht’s — ich bin gleich hier"
+    "finalCall": "Bereit? Los geht’s — ich bin gleich hier",
+    "ctaTest": "Einstufungstest · 5 Min.",
+    "tryTask": "Aufgabe ohne Anmeldung testen"
   },
   "dash": {
     "hello": {

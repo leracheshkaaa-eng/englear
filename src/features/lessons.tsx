@@ -380,9 +380,12 @@ const CEFR_ORDER: Record<string, number> = { A1: 0, A2: 1, B1: 2, B2: 3, C1: 4, 
 export function LessonPlayer({
   lesson,
   onDone,
+  onSignUp,
 }: {
   lesson: Lesson
   onDone: () => void
+  /** guests: open sign-up from the result screen */
+  onSignUp?: () => void
 }) {
   const { t } = useTranslation()
   const { userId, role, settings } = useAuth()
@@ -679,6 +682,7 @@ export function LessonPlayer({
         ) : phase === 'review' ? (
           <AnswersReview exs={reviewExs?.length === exs.length ? reviewExs : exs} answers={outcome.answers ?? {}} solutions={solutions} initialFilter={reviewFilter} onBack={() => setPhase('result')} />
         ) : (
+          <>
           <LessonResult
             outcome={outcome}
             earned={earned}
@@ -691,6 +695,16 @@ export function LessonPlayer({
             onRetry={tryAgain}
             onDone={leave}
           />
+          {!signedIn && onSignUp && (
+            <div className="mt-6 rounded-3xl border-2 border-plum/30 bg-gradient-to-br from-lilac/70 via-paper to-paper p-5 text-center">
+              <p className="font-display text-xl font-semibold">{t('player.guestSaveTitle')}</p>
+              <p className="mt-1 text-sm text-mute">{t('player.guestSaveText')}</p>
+              <Button onClick={onSignUp} className="mt-4 w-full sm:w-auto">
+                {t('player.guestSaveButton')}
+              </Button>
+            </div>
+          )}
+          </>
         )}
       </section>
     )

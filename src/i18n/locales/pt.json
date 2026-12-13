@@ -34,10 +34,10 @@
     "aiShort": "Lean"
   },
   "home": {
-    "tagline": "inglês para toda a família",
-    "titleLine1": "Aprenda com calma,",
+    "tagline": "grátis · sem download",
+    "titleLine1": "Inglês em 5 minutos por dia,",
     "titleLine2": "passo a passo",
-    "subtitle": "Exercícios para todas as habilidades, um dicionário, cartões de memorização e acompanhamento do progresso. Lições, turmas e tarefas — tudo em um só lugar.",
+    "subtitle": "Descobre o teu nível e resolve tarefas curtas com correção imediata. Palavras, cartões e a raposa Lean, que te diz o que fazer a seguir.",
     "start": "Começar uma lição",
     "signIn": "Entrar →",
     "available": "Lições disponíveis: {{count}}"
@@ -68,7 +68,9 @@
     "newPassword": "nova senha",
     "repeatPassword": "repita a senha",
     "savePassword": "Salvar a senha",
-    "passwordsDiffer": "As senhas não coincidem."
+    "passwordsDiffer": "As senhas não coincidem.",
+    "customize": "Alterar",
+    "customizeDone": "Pronto"
   },
   "errors": {
     "invalidCredentials": "E-mail ou senha incorretos.",
@@ -134,7 +136,7 @@
     "tryAgain": "De novo",
     "finish": "Concluir",
     "noExercises": "Esta lição ainda não tem exercícios.",
-    "guestNotice": "Você não entrou — seu progresso não será salvo. Entre para acompanhar seus resultados.",
+    "guestNotice": "Dá para fazer sem conta. Para guardar o resultado e a sequência, cria uma conta — são 20 segundos.",
     "errors": {
       "load": "Não foi possível carregar a lição. Verifique sua internet e abra-a de novo.",
       "saveAnswer": "Não foi possível salvar sua resposta. Verifique sua internet — tentaremos de novo.",
@@ -152,7 +154,10 @@
     "orderSentences": "Coloque as frases na ordem certa.",
     "orderHint": "Toque nas partes na ordem certa.",
     "matchInstruction": "Relacione cada item com o seu par.",
-    "matchChoose": "Escolha…"
+    "matchChoose": "Escolha…",
+    "guestSaveTitle": "Guarda o teu resultado",
+    "guestSaveText": "Cria uma conta e a Lean escolhe a tua próxima tarefa, e a tua sequência de dias começa a crescer.",
+    "guestSaveButton": "Criar conta — 20 segundos"
   },
   "result": {
     "completed": "Lição concluída",
@@ -1201,7 +1206,7 @@
     "faq": {
       "free": {
         "q": "É grátis?",
-        "a": "Sim: aulas, exercícios e prática são grátis. O professor IA e os extras funcionam com moedas ou com o plano Plus."
+        "a": "Sim. O teste de nível, as tarefas, a prática, os cartões e o dicionário são grátis. Uma aula completa com teoria pode ser desbloqueada grátis; as restantes, com Plus. O tutor de IA funciona com moedas ou com Plus."
       },
       "age": {
         "q": "Para quem é?",
@@ -1216,7 +1221,9 @@
         "a": "Escolha um nível nas aulas e nos exercícios — ou me pergunte, eu ajudo."
       }
     },
-    "finalCall": "Pronto? Bora — estou bem aqui"
+    "finalCall": "Pronto? Bora — estou bem aqui",
+    "ctaTest": "Teste de nível · 5 min",
+    "tryTask": "Experimentar uma tarefa sem registo"
   },
   "dash": {
     "hello": {
