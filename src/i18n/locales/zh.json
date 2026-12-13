@@ -1483,5 +1483,15 @@
     "wordsOn": "早上的每日单词",
     "weeklyOn": "每周日的周总结",
     "signedInWithTelegram": "已通过 Telegram 登录"
+  },
+  "app": {
+    "title": "把 EngLean 放到主屏幕",
+    "text": "把 EngLean 安装成应用：主屏幕上有图标，一点就开，没有地址栏。",
+    "button": "安装应用",
+    "iosStep1": "点按 Safari 底部的“分享”",
+    "iosStep2": "选择“添加到主屏幕”，完成！",
+    "later": "以后再说",
+    "done": "完成！在主屏幕上找找 EngLean 小狐狸吧。",
+    "settingsTitle": "手机上的应用"
   }
 }

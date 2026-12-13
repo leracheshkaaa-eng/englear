@@ -13,6 +13,7 @@ import { MeaningTabs } from './meanings'
 import { DeleteAccount } from './account'
 import { THEMES, setTheme, useTheme } from '../lib/theme'
 import { TelegramReminders } from './telegram'
+import { InstallApp } from './install'
 import * as I from '../lib/icons'
 
 const PARTS = ['noun', 'verb', 'adjective', 'adverb', 'preposition', 'pronoun', 'conjunction', 'number', 'article', 'idiom', 'phrasal verb', 'collocation']
@@ -466,6 +467,9 @@ export function Settings() {
         <p className="mb-3 font-body font-semibold">🔔 {t('tg.settingsTitle')}</p>
         <TelegramReminders variant="settings" />
       </div>
+
+      {/* EngLean on the home screen (shown only where it can be installed) */}
+      <InstallApp variant="settings" />
 
       {/* profile: nickname + avatar */}
       <div className="mb-6 space-y-4 rounded-2xl border border-line bg-paper p-6">

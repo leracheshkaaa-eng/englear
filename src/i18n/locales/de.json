@@ -1494,5 +1494,15 @@
     "wordsOn": "Wort des Tages am Morgen",
     "weeklyOn": "Wochenrückblick am Sonntag",
     "signedInWithTelegram": "Mit Telegram angemeldet"
+  },
+  "app": {
+    "title": "EngLean auf dem Startbildschirm",
+    "text": "Installiere EngLean als App: ein Symbol auf dem Startbildschirm, mit einem Tipp geöffnet, ohne Adressleiste.",
+    "button": "App installieren",
+    "iosStep1": "Tippe unten in Safari auf „Teilen“",
+    "iosStep2": "Wähle „Zum Home-Bildschirm“ – fertig!",
+    "later": "Nicht jetzt",
+    "done": "Fertig! Der EngLean-Fuchs wartet auf deinem Startbildschirm.",
+    "settingsTitle": "App auf dem Handy"
   }
 }

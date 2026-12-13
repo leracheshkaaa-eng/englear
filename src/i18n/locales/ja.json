@@ -1483,5 +1483,15 @@
     "wordsOn": "朝の今日の単語",
     "weeklyOn": "日曜日の週間まとめ",
     "signedInWithTelegram": "Telegram でログイン中"
+  },
+  "app": {
+    "title": "EngLean をホーム画面に",
+    "text": "EngLean をアプリとして追加：ホーム画面のアイコンからワンタップで開けて、アドレスバーもありません。",
+    "button": "アプリをインストール",
+    "iosStep1": "Safari の下にある「共有」をタップ",
+    "iosStep2": "「ホーム画面に追加」を選べば完了！",
+    "later": "あとで",
+    "done": "完了！ホーム画面の EngLean のキツネを探してね。",
+    "settingsTitle": "スマホのアプリ"
   }
 }

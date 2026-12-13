@@ -1494,5 +1494,15 @@
     "wordsOn": "Word of the day in the morning",
     "weeklyOn": "Weekly summary on Sundays",
     "signedInWithTelegram": "Signed in with Telegram"
+  },
+  "app": {
+    "title": "EngLean on your home screen",
+    "text": "Install EngLean as an app: an icon on your home screen, one tap to open, no address bar.",
+    "button": "Install the app",
+    "iosStep1": "Tap Share at the bottom of Safari",
+    "iosStep2": "Choose \"Add to Home Screen\" — done!",
+    "later": "Not now",
+    "done": "Done! Look for the EngLean fox on your home screen.",
+    "settingsTitle": "App on your phone"
   }
 }

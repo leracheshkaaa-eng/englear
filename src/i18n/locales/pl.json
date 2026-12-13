@@ -1516,5 +1516,15 @@
     "wordsOn": "Słówko dnia rano",
     "weeklyOn": "Podsumowanie tygodnia w niedziele",
     "signedInWithTelegram": "Zalogowano przez Telegram"
+  },
+  "app": {
+    "title": "EngLean na ekranie głównym",
+    "text": "Zainstaluj EngLean jak aplikację: ikona na ekranie głównym, otwiera się jednym dotknięciem, bez paska adresu.",
+    "button": "Zainstaluj aplikację",
+    "iosStep1": "Stuknij „Udostępnij” na dole Safari",
+    "iosStep2": "Wybierz „Do ekranu początkowego” — gotowe!",
+    "later": "Nie teraz",
+    "done": "Gotowe! Lisek EngLean czeka na ekranie głównym.",
+    "settingsTitle": "Aplikacja na telefonie"
   }
 }

@@ -1495,5 +1495,15 @@
     "wordsOn": "Parola del giorno al mattino",
     "weeklyOn": "Riepilogo della settimana la domenica",
     "signedInWithTelegram": "Accesso con Telegram"
+  },
+  "app": {
+    "title": "EngLean nella schermata Home",
+    "text": "Installa EngLean come app: un'icona nella schermata Home, si apre con un tocco, senza barra degli indirizzi.",
+    "button": "Installa l'app",
+    "iosStep1": "Tocca «Condividi» in basso in Safari",
+    "iosStep2": "Scegli «Aggiungi alla schermata Home» — fatto!",
+    "later": "Non ora",
+    "done": "Fatto! Cerca la volpe di EngLean nella schermata Home.",
+    "settingsTitle": "App sul telefono"
   }
 }

@@ -1495,5 +1495,15 @@
     "wordsOn": "Palabra del día por la mañana",
     "weeklyOn": "Resumen semanal los domingos",
     "signedInWithTelegram": "Sesión iniciada con Telegram"
+  },
+  "app": {
+    "title": "EngLean en tu pantalla de inicio",
+    "text": "Instala EngLean como app: un icono en la pantalla de inicio, se abre con un toque y sin barra de direcciones.",
+    "button": "Instalar la app",
+    "iosStep1": "Toca «Compartir» abajo en Safari",
+    "iosStep2": "Elige «Añadir a pantalla de inicio» y listo",
+    "later": "Ahora no",
+    "done": "¡Listo! Busca el zorrito de EngLean en tu pantalla de inicio.",
+    "settingsTitle": "App en el móvil"
   }
 }

@@ -29,6 +29,7 @@ function apply() {
   document.documentElement.classList.toggle('dark', dark)
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? BAR.dark : BAR.light)
   listeners.forEach((l) => l())
+  window.dispatchEvent(new Event('englean:theme')) // the Telegram Mini App repaints its header
 }
 
 export function setTheme(t: Theme) {

@@ -1495,5 +1495,15 @@
     "wordsOn": "Mot du jour le matin",
     "weeklyOn": "Bilan de la semaine le dimanche",
     "signedInWithTelegram": "Connecté avec Telegram"
+  },
+  "app": {
+    "title": "EngLean sur ton écran d'accueil",
+    "text": "Installe EngLean comme une appli : une icône sur l'écran d'accueil, ouverte d'un seul geste, sans barre d'adresse.",
+    "button": "Installer l'appli",
+    "iosStep1": "Touche « Partager » en bas de Safari",
+    "iosStep2": "Choisis « Sur l'écran d'accueil » — c'est fait !",
+    "later": "Plus tard",
+    "done": "C'est fait ! Le renard EngLean t'attend sur l'écran d'accueil.",
+    "settingsTitle": "Appli sur le téléphone"
   }
 }

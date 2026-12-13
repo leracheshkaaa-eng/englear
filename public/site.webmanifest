@@ -1,12 +1,19 @@
 {
-  "name": "EngLean",
+  "id": "/",
+  "name": "EngLean — English step by step",
   "short_name": "EngLean",
-  "start_url": "/",
+  "description": "Short English tasks, a word of the day and an AI tutor.",
+  "start_url": "/?src=app",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#f8f5fd",
   "theme_color": "#f6efe6",
   "icons": [
     { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Level test", "url": "/test?src=app", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] }
   ]
 }

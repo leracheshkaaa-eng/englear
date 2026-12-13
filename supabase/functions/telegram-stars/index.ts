@@ -9,6 +9,8 @@
 //      The same hourly call sends the word of the day (09:00 local) and the Sunday summary (18:00 local).
 //   5. "Sign in with Telegram" (see 0041): POST {action:'login_start'} → t.me/<bot>?start=login_<token>;
 //      the person presses Start; POST {action:'login_check', token} → a one-time token_hash for verifyOtp.
+//   6. The Mini App: the menu button and message buttons open the site inside Telegram; POST {action:'webapp_login',
+//      initData} checks Telegram's signature and signs that Telegram account in (same accounts as 5).
 //   The chat also has a quiz (/quiz, inline buttons): 3 right answers a day count as a day of the streak.
 //
 // Secret: TELEGRAM_BOT_TOKEN (from @BotFather). The webhook secret is derived from it.
@@ -119,7 +121,7 @@ const TXT = {
     plainNoTitle: '🦊 Лин на связи! 5 минут английского сегодня?',
     go: '▶ Начать',
     bye: 'Я напоминал несколько дней подряд и, кажется, мешаю — поэтому замолкаю. Захочешь вернуться к английскому — напиши /remind, и я снова буду рядом. 🦊',
-    hello: 'Привет! Я Лин, бот EngLean 🦊\nЯ напоминаю о занятиях и принимаю оплату Telegram Stars. Чтобы получать напоминания, открой englean.app и нажми «Подключить Telegram».',
+    hello: 'Привет! Я Лин, бот EngLean 🦊\nЯ напоминаю о занятиях и принимаю оплату Telegram Stars. Открой EngLean прямо здесь — кнопкой ниже или «EngLean» рядом с полем ввода. Вход сам, без пароля.',
   },
   uk: {
     linked: (h: number) => `Готово, я на зв'язку! 🦊\nЗранку надішлю слово дня, а о ${h}:00 нагадаю, якщо ти ще не позаймаєшся. Щонеділі — підсумки тижня.\n\n/quiz — міні-квіз просто тут\n/time 20 — інший час нагадування\n/words — вимкнути слово дня\n/stop — вимкнути нагадування`,
@@ -151,7 +153,7 @@ const TXT = {
     plainNoTitle: `🦊 Лін на зв'язку! 5 хвилин англійської сьогодні?`,
     go: '▶ Почати',
     bye: 'Я нагадував кілька днів поспіль і, здається, заважаю — тож замовкаю. Захочеш повернутися до англійської — напиши /remind, і я знову буду поруч. 🦊',
-    hello: 'Привіт! Я Лін, бот EngLean 🦊\nЯ нагадую про заняття й приймаю оплату Telegram Stars. Щоб отримувати нагадування, відкрий englean.app і натисни «Підключити Telegram».',
+    hello: 'Привіт! Я Лін, бот EngLean 🦊\nЯ нагадую про заняття й приймаю оплату Telegram Stars. Відкрий EngLean просто тут — кнопкою нижче або «EngLean» біля поля вводу. Вхід сам, без пароля.',
   },
   en: {
     linked: (h: number) => `Done, I'm here! 🦊\nIn the morning I'll send a word of the day, and at ${h}:00 a reminder if you haven't studied yet. On Sundays, your week in numbers.\n\n/quiz — a mini quiz right here\n/time 20 — another reminder time\n/words — turn off the word of the day\n/stop — turn reminders off`,
@@ -183,7 +185,7 @@ const TXT = {
     plainNoTitle: '🦊 Lean here! 5 minutes of English today?',
     go: '▶ Start',
     bye: "I've reminded you a few days in a row and it seems I'm in the way, so I'll go quiet. Want to get back to English? Send /remind and I'll be here. 🦊",
-    hello: "Hi! I'm Lean, the EngLean bot 🦊\nI send study reminders and take Telegram Stars payments. To get reminders, open englean.app and press \"Connect Telegram\".",
+    hello: "Hi! I'm Lean, the EngLean bot 🦊\nI send study reminders and take Telegram Stars payments. Open EngLean right here: the button below or \"EngLean\" next to the message field. No password needed.",
   },
 }
 function plural(n: number, one: string, few: string, many: string) {
@@ -264,9 +266,9 @@ async function hourly() {
       const streak = w?.streak && missed <= (w.freezes ?? 0) ? w.streak : 0
       const lesson = await nextLesson(l.user_id, st?.english_level ?? 'A1')
       const text = streak > 0 && lesson ? t.streak(streak, lesson.title) : lesson ? t.plain(lesson.title) : t.plainNoTitle
-      const url = lesson ? `${SITE}/lesson/${lesson.id}?src=tg` : `${SITE}/?src=tg`
+      const url = lesson ? `${SITE}/lesson/${lesson.id}?src=tg` : WEBAPP
       try {
-        await tg('sendMessage', { chat_id: l.chat_id, text, reply_markup: { inline_keyboard: [[{ text: t.go, url }]] } })
+        await tg('sendMessage', { chat_id: l.chat_id, text, reply_markup: { inline_keyboard: [[{ text: t.go, web_app: { url } }]] } })
         sent++
       } catch (e) {
         // blocked the bot or deleted the chat: stop writing
@@ -410,7 +412,7 @@ async function sendWeekly(userId: string, chatId: number) {
   const lesson = await nextLesson(userId, st?.english_level ?? 'A1')
   await tg('sendMessage', {
     chat_id: chatId, text: t.weekly(answers ?? 0, lessons ?? 0, words ?? 0, streak),
-    reply_markup: { inline_keyboard: [[{ text: t.go, url: lesson ? `${SITE}/lesson/${lesson.id}?src=tg` : `${SITE}/?src=tg` }]] },
+    reply_markup: { inline_keyboard: [[{ text: t.go, web_app: { url: lesson ? `${SITE}/lesson/${lesson.id}?src=tg` : WEBAPP } }]] },
   })
   return true
 }
@@ -462,7 +464,11 @@ async function loginCheck(body: Record<string, unknown>) {
   if (!row || Date.now() - Date.parse(row.created_at) > 15 * 60000) return json({ status: 'expired' })
   if (row.status !== 'confirmed') return json({ status: 'pending' })
   await admin.from('telegram_logins').delete().eq('token', token) // one use
+  return signInTelegram(row)
+}
 
+/** The account of a Telegram user (found by the linked chat, or created) and a one-time token_hash for verifyOtp. */
+async function signInTelegram(row: { tg_id: number; tg_name: string; tg_username: string | null; tz?: string | null; lang?: string | null; source?: string | null }) {
   let created = false
   let email: string
   const { data: link } = await admin.from('telegram_links').select('user_id').eq('chat_id', row.tg_id).maybeSingle()
@@ -491,6 +497,34 @@ async function loginCheck(body: Record<string, unknown>) {
   const { data: gen, error: genErr } = await admin.auth.admin.generateLink({ type: 'magiclink', email })
   if (genErr) throw genErr
   return json({ status: 'ok', token_hash: gen.properties.hashed_token, created })
+}
+
+// ---------- the Mini App (the site opened inside Telegram) ----------
+const WEBAPP = `${SITE}/?src=tma`
+const hex = (b: ArrayBuffer) => [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, '0')).join('')
+async function hmac(key: ArrayBuffer | Uint8Array, data: string) {
+  const k = await crypto.subtle.importKey('raw', key, { name: 'HMAC', hash: 'SHA-256' }, false, ['sign'])
+  return crypto.subtle.sign('HMAC', k, new TextEncoder().encode(data))
+}
+
+/** Telegram signs the launch data with the bot token (core.telegram.org/bots/webapps#validating-data-received-via-the-mini-app). */
+async function webappLogin(body: Record<string, unknown>) {
+  const params = new URLSearchParams(String(body.initData ?? ''))
+  const hash = params.get('hash') ?? ''
+  params.delete('hash')
+  const check = [...params.entries()].map(([k, v]) => `${k}=${v}`).sort().join('\n')
+  const secret = await hmac(new TextEncoder().encode('WebAppData'), TOKEN)
+  if (!hash || hex(await hmac(new Uint8Array(secret), check)) !== hash) return json({ error: 'forbidden' }, 403)
+  const age = Date.now() / 1000 - Number(params.get('auth_date') ?? 0)
+  if (!(age < 86400)) return json({ status: 'expired' })
+  const u = JSON.parse(params.get('user') ?? 'null')
+  if (!u?.id) return json({ error: 'bad_request' }, 400)
+  const name = [u.first_name, u.last_name].filter(Boolean).join(' ').slice(0, 40) || u.username || 'Telegram'
+  const lang = String(u.language_code ?? '').slice(0, 2)
+  return signInTelegram({
+    tg_id: u.id, tg_name: name, tg_username: u.username ?? null, tz: validTz(body.tz),
+    lang: ['ru', 'uk', 'en', 'de', 'es', 'fr', 'it', 'ja', 'pl', 'pt', 'zh'].includes(lang) ? lang : null, source: 'tma',
+  })
 }
 
 async function findUserIdByEmail(email: string) {
@@ -531,7 +565,7 @@ async function linkChat(m: any, token: string) {
     link_token: null, remind: true, ignored: 0,
   }).eq('user_id', row.user_id)
   const { data: st } = await admin.from('user_settings').select('interface_language').eq('user_id', row.user_id).maybeSingle()
-  await tg('sendMessage', { chat_id: m.chat.id, text: TXT[langOf(st?.interface_language)].linked(row.remind_hour) })
+  await tg('sendMessage', { chat_id: m.chat.id, text: TXT[langOf(st?.interface_language)].linked(row.remind_hour), reply_markup: { inline_keyboard: [[{ text: '🦊 EngLean', web_app: { url: WEBAPP } }]] } })
 }
 
 /** Reply in the language of the linked account (or of the Telegram app). */
@@ -623,7 +657,7 @@ async function onUpdate(u: any) {
   } else if (text.startsWith('/terms')) {
     await tg('sendMessage', { chat_id: m.chat.id, text: `Terms: ${SITE}/terms\nRefunds: ${SITE}/refund\nPrivacy: ${SITE}/privacy` })
   } else if (text.startsWith('/start') || m.chat.type === 'private') {
-    await say(m, (t) => t.hello, { reply_markup: { inline_keyboard: [[{ text: 'EngLean', url: `${SITE}/?src=tg` }]] } })
+    await say(m, (t) => t.hello, { reply_markup: { inline_keyboard: [[{ text: '🦊 EngLean', web_app: { url: WEBAPP } }]] } })
   }
 }
 
@@ -631,6 +665,8 @@ async function onUpdate(u: any) {
 async function setup(req: Request) {
   const url = `${Deno.env.get('SUPABASE_URL')}/functions/v1/telegram-stars`
   await tg('setWebhook', { url, secret_token: await webhookSecret(), allowed_updates: ['message', 'pre_checkout_query', 'callback_query'] })
+  // the button next to the message field opens EngLean inside Telegram
+  await tg('setChatMenuButton', { menu_button: { type: 'web_app', text: 'EngLean', web_app: { url: WEBAPP } } })
   await tg('setMyCommands', {
     commands: [
       { command: 'start', description: 'About the bot' },
@@ -665,6 +701,7 @@ Deno.serve(async (req) => {
     if (body.action === 'link') return await createLink(req, body)
     if (body.action === 'login_start') return await loginStart(body)
     if (body.action === 'login_check') return await loginCheck(body)
+    if (body.action === 'webapp_login') return await webappLogin(body)
     return json({ error: 'bad_request' }, 400)
   } catch (e) {
     console.error('telegram-stars failed', e)

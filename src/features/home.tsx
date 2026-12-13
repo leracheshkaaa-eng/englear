@@ -8,6 +8,7 @@ import { LeanAsks, LeanDaily } from './daily'
 import { Garland, SnowCap, daysToNewYear, isNewYearSeason } from '../lib/season'
 import { NextStep } from './nextStep'
 import { TelegramReminders } from './telegram'
+import { InstallApp } from './install'
 
 /* ============================================================
    The home page: a landing for guests, a small dashboard for signed-in learners.
@@ -163,6 +164,7 @@ export function Dashboard({
       <div className="mt-6 space-y-6">
         <NextStep level={settings.english_level || 'A1'} open={openLesson} title="continue" />
         <TelegramReminders variant="card" />
+        <InstallApp variant="card" />
         <NewYearCard />
         <LeanAsks />
         <LeanDaily />

@@ -1,3 +1,4 @@
+import { inTelegram, openInvoice } from '../lib/tma'
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Badge, Button } from '../lib/ui'
@@ -260,6 +261,18 @@ export function PriceList({ products }: { products: StoreProduct[] }) {
   async function pay(p: StoreProduct) {
     setError(null)
     setBusy(p.code)
+    // inside the Telegram Mini App the invoice opens right there; the purchase shows up after a refresh
+    if (inTelegram) {
+      try {
+        const status = await openInvoice(await api.starsInvoice(p.code))
+        if (status === 'paid') setTimeout(() => location.reload(), 1500)
+      } catch (e) {
+        setError(e instanceof Error && e.message === 'signed_out' ? t('shop.signInToBuy') : t('shop.payFailed'))
+      } finally {
+        setBusy(null)
+      }
+      return
+    }
     const tab = window.open('', '_blank')
     try {
       const url = await api.starsInvoice(p.code)
