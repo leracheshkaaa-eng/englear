@@ -1463,5 +1463,19 @@
     "eveText": "今年最後のレッスン、Leanも一緒にやるよ。",
     "happy": "{{year}}年、あけましておめでとう！🎉",
     "happyText": "今年は英語がすらすら身につきますように。Leanは応援しているよ。"
+  },
+  "tg": {
+    "title": "Telegram でリマインド",
+    "afterLessonTitle": "明日リーンがお知らせしましょうか？",
+    "text": "夜になってもまだ学習していなければ、リーンが Telegram で次の課題を送ります。1日1通、ワンタップでオフにできます。",
+    "connect": "Telegram を接続",
+    "later": "あとで",
+    "waiting": "ボットで「Start」を押せば完了です。",
+    "done": "完了！まだ学習していなければ、{{hour}}:00 にリーンがお知らせします。",
+    "error": "ボットを開けませんでした。後でもう一度お試しください。",
+    "settingsTitle": "Telegram でリマインド",
+    "linkedAs": "接続済み：{{name}}",
+    "remindOn": "まだ学習していないときに知らせる",
+    "hourLabel": "時刻："
   }
 }

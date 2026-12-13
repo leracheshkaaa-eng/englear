@@ -12,6 +12,7 @@ import { LANGUAGES, setNativeLanguage, translationLanguage } from '../i18n'
 import { MeaningTabs } from './meanings'
 import { DeleteAccount } from './account'
 import { THEMES, setTheme, useTheme } from '../lib/theme'
+import { TelegramReminders } from './telegram'
 import * as I from '../lib/icons'
 
 const PARTS = ['noun', 'verb', 'adjective', 'adverb', 'preposition', 'pronoun', 'conjunction', 'number', 'article', 'idiom', 'phrasal verb', 'collocation']
@@ -459,6 +460,12 @@ export function Settings() {
   return (
     <section className="mx-auto max-w-xl px-6 pb-24">
       <h2 className="mb-6 font-display text-4xl font-semibold">{t('settings.title')}</h2>
+
+      {/* reminders from the Telegram bot */}
+      <div className="mb-6 rounded-2xl border border-line bg-paper p-6">
+        <p className="mb-3 font-body font-semibold">🔔 {t('tg.settingsTitle')}</p>
+        <TelegramReminders variant="settings" />
+      </div>
 
       {/* profile: nickname + avatar */}
       <div className="mb-6 space-y-4 rounded-2xl border border-line bg-paper p-6">

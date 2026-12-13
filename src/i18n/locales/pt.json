@@ -1475,5 +1475,19 @@
     "eveText": "Última lição do ano? O Lean topa.",
     "happy": "Feliz {{year}}! 🎉",
     "happyText": "Que o inglês fique fácil este ano. O Lean acredita em você."
+  },
+  "tg": {
+    "title": "Lembretes no Telegram",
+    "afterLessonTitle": "Queres que a Lean te lembre amanhã?",
+    "text": "Se à noite ainda não estudaste, a Lean escreve-te no Telegram com a próxima tarefa. Uma mensagem por dia, desliga-se com um toque.",
+    "connect": "Ligar o Telegram",
+    "later": "Agora não",
+    "waiting": "Carrega em «Start» no bot e pronto.",
+    "done": "Pronto! A Lean lembra-te às {{hour}}:00 se ainda não tiveres estudado.",
+    "error": "Não foi possível abrir o bot. Tenta mais tarde.",
+    "settingsTitle": "Lembretes no Telegram",
+    "linkedAs": "Ligado: {{name}}",
+    "remindOn": "Lembrar-me se ainda não estudei",
+    "hourLabel": "Às:"
   }
 }

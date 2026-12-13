@@ -1344,6 +1344,36 @@ export async function starsInvoice(product: string): Promise<string> {
   return (await res.json()).url as string
 }
 
+/* Daily reminders from the Telegram bot (see migration 0040). */
+export type TelegramLink = { chat_id: number | null; tg_username: string | null; remind: boolean; remind_hour: number; linked_at: string | null }
+export async function myTelegram(userId: string): Promise<TelegramLink | null> {
+  const { data } = await supabase.from('telegram_links').select('chat_id, tg_username, remind, remind_hour, linked_at').eq('user_id', userId).maybeSingle()
+  return (data as TelegramLink | null) ?? null
+}
+/** A t.me link that connects this account to the bot (valid for a week). */
+export async function telegramLinkUrl(): Promise<string> {
+  const { data } = await supabase.auth.getSession()
+  const token = data.session?.access_token
+  if (!token) throw new Error('signed_out')
+  let tz = ''
+  try {
+    tz = Intl.DateTimeFormat().resolvedOptions().timeZone
+  } catch {
+    /* default zone on the server */
+  }
+  const res = await fetch(`${SUPABASE_URL}/functions/v1/telegram-stars`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}`, apikey: publicAnonKey },
+    body: JSON.stringify({ action: 'link', tz }),
+  })
+  if (!res.ok) throw new Error(`telegram ${res.status}`)
+  return (await res.json()).url as string
+}
+export async function setTelegramReminders(userId: string, patch: { remind?: boolean; remind_hour?: number }) {
+  const { error } = await supabase.from('telegram_links').update(patch).eq('user_id', userId)
+  if (error) throw error
+}
+
 /* ============================================================
    AI tutor and writing check. Calls go to the `ai` edge function, which
    charges the request on the server (plan allowance, free taste or coins).

@@ -1463,5 +1463,19 @@
     "eveText": "今年的最后一课？Lean 陪你。",
     "happy": "{{year}}新年快乐！🎉",
     "happyText": "愿今年学英语轻松顺利。Lean 相信你。"
+  },
+  "tg": {
+    "title": "Telegram 提醒",
+    "afterLessonTitle": "要 Lean 明天提醒你吗？",
+    "text": "如果到了晚上你还没学习，Lean 会在 Telegram 上给你发下一个练习。每天一条，一键即可关闭。",
+    "connect": "连接 Telegram",
+    "later": "以后再说",
+    "waiting": "在机器人里点「Start」就好了。",
+    "done": "好了！如果你还没学习，Lean 会在 {{hour}}:00 提醒你。",
+    "error": "无法打开机器人，请稍后再试。",
+    "settingsTitle": "Telegram 提醒",
+    "linkedAs": "已连接：{{name}}",
+    "remindOn": "还没学习时提醒我",
+    "hourLabel": "时间："
   }
 }

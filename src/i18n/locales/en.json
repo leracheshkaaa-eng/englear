@@ -1474,5 +1474,19 @@
     "eveText": "Last lesson of the year? Lean's in.",
     "happy": "Happy New Year {{year}}! 🎉",
     "happyText": "May English come easy this year. Lean believes in you."
+  },
+  "tg": {
+    "title": "Reminders in Telegram",
+    "afterLessonTitle": "Want Lean to remind you tomorrow?",
+    "text": "If you haven't studied by the evening, Lean will message you in Telegram with your next task. One message a day, off in one tap.",
+    "connect": "Connect Telegram",
+    "later": "Not now",
+    "waiting": "Press \"Start\" in the bot — that's it.",
+    "done": "Done! Lean will remind you at {{hour}}:00 if you haven't studied yet.",
+    "error": "Couldn't open the bot. Try again later.",
+    "settingsTitle": "Reminders in Telegram",
+    "linkedAs": "Connected: {{name}}",
+    "remindOn": "Remind me if I haven't studied yet",
+    "hourLabel": "At:"
   }
 }

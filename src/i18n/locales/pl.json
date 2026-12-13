@@ -1496,5 +1496,19 @@
     "eveText": "Ostatnia lekcja w tym roku? Lean wchodzi w to.",
     "happy": "Szczęśliwego Nowego Roku {{year}}! 🎉",
     "happyText": "Niech w tym roku angielski idzie łatwo. Lean w ciebie wierzy."
+  },
+  "tg": {
+    "title": "Przypomnienia w Telegramie",
+    "afterLessonTitle": "Lean ma ci jutro przypomnieć?",
+    "text": "Jeśli wieczorem jeszcze się nie uczyłeś(-aś), Lean napisze w Telegramie i wyśle kolejne zadanie. Jedna wiadomość dziennie, wyłączysz jednym dotknięciem.",
+    "connect": "Połącz Telegram",
+    "later": "Nie teraz",
+    "waiting": "Naciśnij „Start” w bocie — gotowe.",
+    "done": "Gotowe! Lean przypomni o {{hour}}:00, jeśli jeszcze się nie uczyłeś(-aś).",
+    "error": "Nie udało się otworzyć bota. Spróbuj później.",
+    "settingsTitle": "Przypomnienia w Telegramie",
+    "linkedAs": "Połączono: {{name}}",
+    "remindOn": "Przypominaj, jeśli jeszcze się nie uczyłem(-am)",
+    "hourLabel": "O godzinie:"
   }
 }

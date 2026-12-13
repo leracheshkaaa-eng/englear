@@ -24,6 +24,7 @@ import { EarnedBadge } from './shop'
 import * as api from '../lib/api'
 import type { Lesson, LessonPass, PassSummary, SavedAnswer, WordHint } from '../lib/api'
 import { CEFR_LEVELS, TOPICS, lessonLevelLabel, lessonSkillLabel, topicLabel } from '../lib/config'
+import { TelegramReminders } from './telegram'
 import { LeanEmpty, LeanLoading, LeanSays } from '../lib/lean'
 
 function Verdict({ correct, explanation, answer }: { correct: boolean; explanation: string; answer?: string }) {
@@ -695,6 +696,11 @@ export function LessonPlayer({
             onRetry={tryAgain}
             onDone={leave}
           />
+          {signedIn && (
+            <div className="mt-6">
+              <TelegramReminders variant="card" afterLesson />
+            </div>
+          )}
           {!signedIn && onSignUp && (
             <div className="mt-6 rounded-3xl border-2 border-plum/30 bg-gradient-to-br from-lilac/70 via-paper to-paper p-5 text-center">
               <p className="font-display text-xl font-semibold">{t('player.guestSaveTitle')}</p>
