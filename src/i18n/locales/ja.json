@@ -70,7 +70,10 @@
     "savePassword": "パスワードを保存",
     "passwordsDiffer": "パスワードが一致しません。",
     "customize": "変更",
-    "customizeDone": "完了"
+    "customizeDone": "完了",
+    "telegram": "Telegram でログイン",
+    "telegramWaiting": "ボットで「Start」を押してここに戻ってください。自動でログインします。",
+    "orEmail": "またはメールで"
   },
   "errors": {
     "invalidCredentials": "メールアドレスまたはパスワードが正しくありません。",
@@ -1467,7 +1470,7 @@
   "tg": {
     "title": "Telegram でリマインド",
     "afterLessonTitle": "明日リーンがお知らせしましょうか？",
-    "text": "夜になってもまだ学習していなければ、リーンが Telegram で次の課題を送ります。1日1通、ワンタップでオフにできます。",
+    "text": "朝は今日の単語、夜はまだ学習していなければ次の課題のリマインド。チャットでクイズもできます。ワンタップでオフ。",
     "connect": "Telegram を接続",
     "later": "あとで",
     "waiting": "ボットで「Start」を押せば完了です。",
@@ -1476,6 +1479,9 @@
     "settingsTitle": "Telegram でリマインド",
     "linkedAs": "接続済み：{{name}}",
     "remindOn": "まだ学習していないときに知らせる",
-    "hourLabel": "時刻："
+    "hourLabel": "時刻：",
+    "wordsOn": "朝の今日の単語",
+    "weeklyOn": "日曜日の週間まとめ",
+    "signedInWithTelegram": "Telegram でログイン中"
   }
 }

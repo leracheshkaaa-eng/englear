@@ -70,7 +70,10 @@
     "savePassword": "Zapisz hasło",
     "passwordsDiffer": "Hasła nie są takie same.",
     "customize": "Zmień",
-    "customizeDone": "Gotowe"
+    "customizeDone": "Gotowe",
+    "telegram": "Zaloguj przez Telegram",
+    "telegramWaiting": "Naciśnij „Start” w bocie i wróć tutaj — logowanie nastąpi samo.",
+    "orEmail": "lub przez e-mail"
   },
   "errors": {
     "invalidCredentials": "Nieprawidłowy e-mail lub hasło.",
@@ -1500,7 +1503,7 @@
   "tg": {
     "title": "Przypomnienia w Telegramie",
     "afterLessonTitle": "Lean ma ci jutro przypomnieć?",
-    "text": "Jeśli wieczorem jeszcze się nie uczyłeś(-aś), Lean napisze w Telegramie i wyśle kolejne zadanie. Jedna wiadomość dziennie, wyłączysz jednym dotknięciem.",
+    "text": "Rano słówko dnia, wieczorem przypomnienie z kolejnym zadaniem, jeśli jeszcze się nie uczyłeś(-aś). Do tego quiz prosto w czacie. Wyłączysz jednym dotknięciem.",
     "connect": "Połącz Telegram",
     "later": "Nie teraz",
     "waiting": "Naciśnij „Start” w bocie — gotowe.",
@@ -1509,6 +1512,9 @@
     "settingsTitle": "Przypomnienia w Telegramie",
     "linkedAs": "Połączono: {{name}}",
     "remindOn": "Przypominaj, jeśli jeszcze się nie uczyłem(-am)",
-    "hourLabel": "O godzinie:"
+    "hourLabel": "O godzinie:",
+    "wordsOn": "Słówko dnia rano",
+    "weeklyOn": "Podsumowanie tygodnia w niedziele",
+    "signedInWithTelegram": "Zalogowano przez Telegram"
   }
 }

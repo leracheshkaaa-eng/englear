@@ -70,7 +70,10 @@
     "savePassword": "Guardar la contraseña",
     "passwordsDiffer": "Las contraseñas no coinciden.",
     "customize": "Cambiar",
-    "customizeDone": "Listo"
+    "customizeDone": "Listo",
+    "telegram": "Entrar con Telegram",
+    "telegramWaiting": "Pulsa «Start» en el bot y vuelve aquí: la sesión se iniciará sola.",
+    "orEmail": "o con email"
   },
   "errors": {
     "invalidCredentials": "Correo o contraseña incorrectos.",
@@ -1479,7 +1482,7 @@
   "tg": {
     "title": "Recordatorios en Telegram",
     "afterLessonTitle": "¿Quieres que Lean te lo recuerde mañana?",
-    "text": "Si por la tarde aún no has estudiado, Lean te escribirá en Telegram con tu siguiente tarea. Un mensaje al día; se desactiva con un toque.",
+    "text": "Por la mañana, la palabra del día; por la tarde, un recordatorio con tu siguiente tarea si aún no has estudiado. Y un quiz en el propio chat. Se desactiva con un toque.",
     "connect": "Conectar Telegram",
     "later": "Ahora no",
     "waiting": "Pulsa «Start» en el bot y listo.",
@@ -1488,6 +1491,9 @@
     "settingsTitle": "Recordatorios en Telegram",
     "linkedAs": "Conectado: {{name}}",
     "remindOn": "Recordármelo si aún no he estudiado",
-    "hourLabel": "A las:"
+    "hourLabel": "A las:",
+    "wordsOn": "Palabra del día por la mañana",
+    "weeklyOn": "Resumen semanal los domingos",
+    "signedInWithTelegram": "Sesión iniciada con Telegram"
   }
 }

@@ -70,7 +70,10 @@
     "savePassword": "Save the password",
     "passwordsDiffer": "The passwords do not match.",
     "customize": "Change",
-    "customizeDone": "Done"
+    "customizeDone": "Done",
+    "telegram": "Sign in with Telegram",
+    "telegramWaiting": "Press \"Start\" in the bot and come back here — you'll be signed in automatically.",
+    "orEmail": "or with email"
   },
   "errors": {
     "invalidCredentials": "Wrong email or password.",
@@ -1478,7 +1481,7 @@
   "tg": {
     "title": "Reminders in Telegram",
     "afterLessonTitle": "Want Lean to remind you tomorrow?",
-    "text": "If you haven't studied by the evening, Lean will message you in Telegram with your next task. One message a day, off in one tap.",
+    "text": "A word of the day in the morning, and in the evening a reminder with your next task if you haven't studied yet. Plus a quiz right in the chat. Off in one tap.",
     "connect": "Connect Telegram",
     "later": "Not now",
     "waiting": "Press \"Start\" in the bot — that's it.",
@@ -1487,6 +1490,9 @@
     "settingsTitle": "Reminders in Telegram",
     "linkedAs": "Connected: {{name}}",
     "remindOn": "Remind me if I haven't studied yet",
-    "hourLabel": "At:"
+    "hourLabel": "At:",
+    "wordsOn": "Word of the day in the morning",
+    "weeklyOn": "Weekly summary on Sundays",
+    "signedInWithTelegram": "Signed in with Telegram"
   }
 }

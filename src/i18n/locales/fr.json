@@ -70,7 +70,10 @@
     "savePassword": "Enregistrer le mot de passe",
     "passwordsDiffer": "Les mots de passe ne correspondent pas.",
     "customize": "Modifier",
-    "customizeDone": "OK"
+    "customizeDone": "OK",
+    "telegram": "Se connecter avec Telegram",
+    "telegramWaiting": "Appuie sur « Start » dans le bot et reviens ici : la connexion se fera toute seule.",
+    "orEmail": "ou par e-mail"
   },
   "errors": {
     "invalidCredentials": "E-mail ou mot de passe incorrect.",
@@ -1479,7 +1482,7 @@
   "tg": {
     "title": "Rappels sur Telegram",
     "afterLessonTitle": "Lean te le rappelle demain ?",
-    "text": "Si tu n'as pas encore étudié le soir, Lean t'écrit sur Telegram avec ton prochain exercice. Un message par jour, désactivable en un geste.",
+    "text": "Le matin, le mot du jour ; le soir, un rappel avec ton prochain exercice si tu n'as pas encore étudié. Et un quiz directement dans le chat. Désactivable en un geste.",
     "connect": "Connecter Telegram",
     "later": "Pas maintenant",
     "waiting": "Appuie sur « Start » dans le bot, c'est tout.",
@@ -1488,6 +1491,9 @@
     "settingsTitle": "Rappels sur Telegram",
     "linkedAs": "Connecté : {{name}}",
     "remindOn": "Me le rappeler si je n'ai pas encore étudié",
-    "hourLabel": "À :"
+    "hourLabel": "À :",
+    "wordsOn": "Mot du jour le matin",
+    "weeklyOn": "Bilan de la semaine le dimanche",
+    "signedInWithTelegram": "Connecté avec Telegram"
   }
 }

@@ -577,7 +577,7 @@ export function Settings() {
 
       <div className="mt-6 space-y-1 rounded-2xl border border-line bg-paper p-6 text-sm">
         <p className="font-body font-semibold">{t('settings.account')}</p>
-        <p className="text-mute">{email}</p>
+        <p className="text-mute">{api.isTelegramEmail(email) ? t('tg.signedInWithTelegram') : email}</p>
         <p className="text-mute">{t('settings.role', { role: t(`roles.${role}`) })}</p>
         <p className="text-mute">{t('settings.name', { name: profile?.full_name || '—' })}</p>
         <p className="mt-2 text-xs text-mute">

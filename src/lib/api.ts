@@ -1345,9 +1345,9 @@ export async function starsInvoice(product: string): Promise<string> {
 }
 
 /* Daily reminders from the Telegram bot (see migration 0040). */
-export type TelegramLink = { chat_id: number | null; tg_username: string | null; remind: boolean; remind_hour: number; linked_at: string | null }
+export type TelegramLink = { chat_id: number | null; tg_username: string | null; remind: boolean; remind_hour: number; linked_at: string | null; words: boolean; weekly: boolean }
 export async function myTelegram(userId: string): Promise<TelegramLink | null> {
-  const { data } = await supabase.from('telegram_links').select('chat_id, tg_username, remind, remind_hour, linked_at').eq('user_id', userId).maybeSingle()
+  const { data } = await supabase.from('telegram_links').select('chat_id, tg_username, remind, remind_hour, linked_at, words, weekly').eq('user_id', userId).maybeSingle()
   return (data as TelegramLink | null) ?? null
 }
 /** A t.me link that connects this account to the bot (valid for a week). */
@@ -1369,7 +1369,39 @@ export async function telegramLinkUrl(): Promise<string> {
   if (!res.ok) throw new Error(`telegram ${res.status}`)
   return (await res.json()).url as string
 }
-export async function setTelegramReminders(userId: string, patch: { remind?: boolean; remind_hour?: number }) {
+/** "Sign in with Telegram": a one-time token and the bot link that confirms it. */
+export async function telegramLoginStart(source?: string, lang?: string): Promise<{ token: string; url: string }> {
+  let tz = ''
+  try {
+    tz = Intl.DateTimeFormat().resolvedOptions().timeZone
+  } catch {
+    /* the server keeps its default */
+  }
+  const res = await fetch(`${SUPABASE_URL}/functions/v1/telegram-stars`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', apikey: publicAnonKey },
+    body: JSON.stringify({ action: 'login_start', tz, source, lang }),
+  })
+  if (!res.ok) throw new Error(`telegram ${res.status}`)
+  return res.json()
+}
+/** Polled while the person is in Telegram; 'ok' signs this browser in. Returns whether a new account was made. */
+export async function telegramLoginCheck(token: string): Promise<'pending' | 'expired' | { created: boolean }> {
+  const res = await fetch(`${SUPABASE_URL}/functions/v1/telegram-stars`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', apikey: publicAnonKey },
+    body: JSON.stringify({ action: 'login_check', token }),
+  })
+  if (!res.ok) throw new Error(`telegram ${res.status}`)
+  const r = await res.json()
+  if (r.status !== 'ok') return r.status === 'expired' ? 'expired' : 'pending'
+  const { error } = await supabase.auth.verifyOtp({ token_hash: r.token_hash, type: 'magiclink' })
+  if (error) throw error
+  return { created: !!r.created }
+}
+/** Accounts made with "Sign in with Telegram" have a placeholder address, not a real mailbox. */
+export const isTelegramEmail = (email: string | null | undefined) => !!email && email.endsWith('@telegram.englean.app')
+export async function setTelegramReminders(userId: string, patch: { remind?: boolean; remind_hour?: number; words?: boolean; weekly?: boolean }) {
   const { error } = await supabase.from('telegram_links').update(patch).eq('user_id', userId)
   if (error) throw error
 }

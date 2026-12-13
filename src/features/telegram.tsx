@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import * as api from '../lib/api'
 import { useAuth } from '../lib/auth'
+import { firstSource } from '../lib/config'
 
 const HIDE_KEY = 'englean.tgCardHidden'
 
@@ -60,7 +61,7 @@ export function TelegramReminders({ variant, afterLesson = false }: { variant: '
   }
 
   if (linked && link) {
-    const update = (patch: { remind?: boolean; remind_hour?: number }) => {
+    const update = (patch: { remind?: boolean; remind_hour?: number; words?: boolean; weekly?: boolean }) => {
       setLink({ ...link, ...patch })
       api.setTelegramReminders(userId, patch).catch(() => api.myTelegram(userId).then(setLink))
     }
@@ -70,6 +71,14 @@ export function TelegramReminders({ variant, afterLesson = false }: { variant: '
         <label className="flex items-center gap-3 text-sm font-semibold">
           <input type="checkbox" checked={link.remind} onChange={(e) => update({ remind: e.target.checked })} className="h-5 w-5 accent-plum" />
           {t('tg.remindOn')}
+        </label>
+        <label className="flex items-center gap-3 text-sm font-semibold">
+          <input type="checkbox" checked={link.words} onChange={(e) => update({ words: e.target.checked })} className="h-5 w-5 accent-plum" />
+          {t('tg.wordsOn')}
+        </label>
+        <label className="flex items-center gap-3 text-sm font-semibold">
+          <input type="checkbox" checked={link.weekly} onChange={(e) => update({ weekly: e.target.checked })} className="h-5 w-5 accent-plum" />
+          {t('tg.weeklyOn')}
         </label>
         {link.remind && (
           <label className="flex items-center gap-3 text-sm">
@@ -96,9 +105,7 @@ export function TelegramReminders({ variant, afterLesson = false }: { variant: '
       aria-disabled={!url}
       className={`inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#2AABEE] px-6 py-3 font-body font-semibold text-white transition hover:brightness-105 sm:w-auto ${url ? '' : 'pointer-events-none opacity-60'}`}
     >
-      <svg viewBox="0 0 24 24" className="h-5 w-5 fill-current" aria-hidden="true">
-        <path d="M21.9 4.3 18.6 19.8c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6 13.3 1.1 11.8c-1.1-.3-1.1-1.1.2-1.6L20.5 2.8c.9-.3 1.7.2 1.4 1.5z" />
-      </svg>
+      <TelegramIcon />
       {t('tg.connect')}
     </a>
   )
@@ -138,5 +145,73 @@ export function TelegramReminders({ variant, afterLesson = false }: { variant: '
       </div>
       {clicked && <p className="mt-3 text-sm text-plum">{t('tg.waiting')}</p>}
     </div>
+  )
+}
+
+/** "Sign in with Telegram" on the login screen: the bot confirms who it is, this tab picks up the session. */
+export function TelegramLogin({ onDone }: { onDone: (created: boolean) => void }) {
+  const { t, i18n } = useTranslation()
+  const [start, setStart] = useState<{ token: string; url: string } | null>(null)
+  const [waiting, setWaiting] = useState(false)
+  const [err, setErr] = useState('')
+
+  // the link is ready before the tap, so phones open it as a plain link
+  const fresh = () => {
+    setStart(null)
+    api.telegramLoginStart(firstSource(), i18n.language).then(setStart).catch(() => setErr(t('tg.error')))
+  }
+  useEffect(fresh, [])
+
+  useEffect(() => {
+    if (!waiting || !start) return
+    let alive = true
+    const poll = async () => {
+      try {
+        const r = await api.telegramLoginCheck(start.token)
+        if (!alive) return
+        if (r === 'expired') {
+          setWaiting(false)
+          fresh()
+        } else if (r !== 'pending') {
+          alive = false
+          onDone(r.created)
+        }
+      } catch {
+        /* try again on the next tick */
+      }
+    }
+    const timer = setInterval(poll, 2500)
+    document.addEventListener('visibilitychange', poll)
+    return () => {
+      alive = false
+      clearInterval(timer)
+      document.removeEventListener('visibilitychange', poll)
+    }
+  }, [waiting, start])
+
+  return (
+    <div>
+      <a
+        href={start?.url}
+        target="_blank"
+        rel="noopener"
+        onClick={() => setWaiting(true)}
+        aria-disabled={!start}
+        className={`flex w-full items-center justify-center gap-2 rounded-full bg-[#2AABEE] px-6 py-3 font-body font-semibold text-white transition hover:brightness-105 ${start ? '' : 'pointer-events-none opacity-60'}`}
+      >
+        <TelegramIcon />
+        {t('auth.telegram')}
+      </a>
+      {waiting && <p className="mt-2 text-center text-sm text-plum">{t('auth.telegramWaiting')}</p>}
+      {err && <p className="mt-2 text-center text-sm text-warn">{err}</p>}
+    </div>
+  )
+}
+
+function TelegramIcon() {
+  return (
+    <svg viewBox="0 0 24 24" className="h-5 w-5 fill-current" aria-hidden="true">
+      <path d="M21.9 4.3 18.6 19.8c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6 13.3 1.1 11.8c-1.1-.3-1.1-1.1.2-1.6L20.5 2.8c.9-.3 1.7.2 1.4 1.5z" />
+    </svg>
   )
 }

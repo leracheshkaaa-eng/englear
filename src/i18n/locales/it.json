@@ -70,7 +70,10 @@
     "savePassword": "Salva la password",
     "passwordsDiffer": "Le password non coincidono.",
     "customize": "Cambia",
-    "customizeDone": "Fatto"
+    "customizeDone": "Fatto",
+    "telegram": "Accedi con Telegram",
+    "telegramWaiting": "Premi «Start» nel bot e torna qui: l'accesso avverrà da solo.",
+    "orEmail": "oppure con email"
   },
   "errors": {
     "invalidCredentials": "E-mail o password errate.",
@@ -1479,7 +1482,7 @@
   "tg": {
     "title": "Promemoria su Telegram",
     "afterLessonTitle": "Vuoi che Lean te lo ricordi domani?",
-    "text": "Se la sera non hai ancora studiato, Lean ti scrive su Telegram con il prossimo esercizio. Un messaggio al giorno, si spegne con un tocco.",
+    "text": "Al mattino la parola del giorno, la sera un promemoria con il prossimo esercizio se non hai ancora studiato. E un quiz direttamente in chat. Si spegne con un tocco.",
     "connect": "Collega Telegram",
     "later": "Non ora",
     "waiting": "Premi «Start» nel bot ed è fatta.",
@@ -1488,6 +1491,9 @@
     "settingsTitle": "Promemoria su Telegram",
     "linkedAs": "Collegato: {{name}}",
     "remindOn": "Ricordamelo se non ho ancora studiato",
-    "hourLabel": "Alle:"
+    "hourLabel": "Alle:",
+    "wordsOn": "Parola del giorno al mattino",
+    "weeklyOn": "Riepilogo della settimana la domenica",
+    "signedInWithTelegram": "Accesso con Telegram"
   }
 }

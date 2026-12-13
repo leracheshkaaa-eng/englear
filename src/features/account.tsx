@@ -12,6 +12,7 @@ import { PLACEMENT_KEY } from '../lib/config'
 import { libraryTitle } from './flashcards'
 import { LEGAL } from '../lib/legal'
 import type { PublicPage } from './legal'
+import { TelegramLogin } from './telegram'
 
 /** `onClose(true)` after a new account was created (the app then offers the level test). */
 export function Login({ onClose, onOpenPage, initialMode = 'in' }: { onClose?: (signedUp?: boolean) => void; onOpenPage?: (p: PublicPage) => void; initialMode?: 'in' | 'up' }) {
@@ -84,6 +85,26 @@ export function Login({ onClose, onOpenPage, initialMode = 'in' }: { onClose?: (
       </div>
 
       <div className="space-y-3">
+        {mode !== 'reset' && (
+          <>
+            <TelegramLogin
+              onDone={(created) => {
+                let tested = false
+                try {
+                  tested = !!localStorage.getItem(PLACEMENT_KEY)
+                } catch {
+                  /* no storage */
+                }
+                onClose?.(created && !tested)
+              }}
+            />
+            <div className="flex items-center gap-3 py-1 text-xs text-mute">
+              <span className="h-px flex-1 bg-line" />
+              {t('auth.orEmail')}
+              <span className="h-px flex-1 bg-line" />
+            </div>
+          </>
+        )}
         {mode === 'up' && (
           <>
             <div className="flex items-center gap-3 rounded-2xl border border-line bg-paper p-3">
