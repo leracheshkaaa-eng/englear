@@ -8,9 +8,10 @@ import { ExerciseView } from '../lessons'
 import { shuffled } from '../../lib/exercises'
 import { ALL_LESSONS, UNITS, lessonById, type Block, type ItLesson, type Word } from './course'
 import { GROUPS, PERSONS, TENSES, VERBS, answers, checkForm, futuro, passatoForms, presente, ruleFor, splitEnding, type Check, type Group, type Tense, type Verb } from './verbs'
+import { Homework } from './Homework'
 import { isDue, loadItalian, nextBox, update, useItalian } from './store'
 
-type Tab = 'course' | 'verbs' | 'cards'
+type Tab = 'course' | 'homework' | 'verbs' | 'cards'
 const NO_HINTS = new Map()
 
 export function Italian() {
@@ -34,9 +35,10 @@ export function Italian() {
         <h1 className="font-display text-3xl font-semibold sm:text-4xl">
           <span className="mr-2">🇮🇹</span>Italiano <span className="text-plum">A1</span>
         </h1>
-        <div className="flex gap-1 rounded-full border border-line bg-paper p-1">
+        <div className="flex max-w-full gap-1 overflow-x-auto rounded-full border border-line bg-paper p-1">
           {([
             ['course', '📚 Курс'],
+            ['homework', '📝 Домашка'],
             ['verbs', '🔁 Спряжения'],
             ['cards', '🃏 Карточки'],
           ] as [Tab, string][]).map(([id, label]) => (
@@ -46,7 +48,7 @@ export function Italian() {
                 setTab(id)
                 setLessonId(null)
               }}
-              className={`rounded-full px-4 py-1.5 font-body text-sm font-semibold transition-colors ${tab === id ? 'bg-plum text-paper' : 'text-mute hover:text-ink'}`}
+              className={`shrink-0 whitespace-nowrap rounded-full px-3 py-1.5 font-body text-sm font-semibold transition-colors sm:px-4 ${tab === id ? 'bg-plum text-paper' : 'text-mute hover:text-ink'}`}
             >
               {label}
             </button>
@@ -56,6 +58,7 @@ export function Italian() {
 
       <div className="mt-6">
         {tab === 'course' && (lesson ? <LessonView lesson={lesson} onBack={() => setLessonId(null)} onNext={setLessonId} /> : <Course open={setLessonId} />)}
+        {tab === 'homework' && <Homework />}
         {tab === 'verbs' && <Verbs />}
         {tab === 'cards' && <Cards />}
       </div>

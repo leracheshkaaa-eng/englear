@@ -1502,6 +1502,12 @@ export type WritingResult = {
 }
 export type WritingCheck = { id: string; task: string; text: string; level: string | null; result: WritingResult; created_at: string }
 
+export type HomeworkScan = { readable: boolean; exercises: import('../features/italian/store').HwExercise[] }
+/** Italian section: reads a textbook page (base64 JPEGs without the data: prefix, plus its text layer or pasted text) */
+export async function scanHomework(book: string, page: string, photos: string[], text = '', source: 'pdf' | 'photo' | 'paste' = 'photo') {
+  return callAi<HomeworkScan>({ action: 'homework_scan', book, page, photos, text, source })
+}
+
 export async function aiWriting(task: string, text: string) {
   return callAi<{ id: string; created_at: string; result: WritingResult } & AiPayment>({ action: 'writing', task, text })
 }

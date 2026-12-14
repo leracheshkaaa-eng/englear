@@ -12,6 +12,7 @@ import Anthropic from 'npm:@anthropic-ai/sdk'
 import { createClient } from 'npm:@supabase/supabase-js@2'
 import { LANGUAGE_NAMES, LEVELS, WRITING_SCHEMA, feedbackLanguage, tutorSystem, writingSystem } from './prompts.ts'
 import { FEEDBACK_SCHEMA, MAX_TURNS, SCENARIOS, SESSION_MINUTES, SPEAK_SCHEMA, feedbackSystem, moodOf, speakingSystem, toMessages, transcriptText, type Line } from './speaking.ts'
+import { HOMEWORK_SCHEMA, MAX_HOMEWORK_TEXT, MAX_PHOTOS, MAX_PHOTO_BYTES, cleanHomework, homeworkSystem, homeworkUser } from './homework.ts'
 import { GEN_TYPES, LESSON_SCHEMA, SOLVE_SCHEMA, agrees, lessonSystem, lessonUser, ruleProblem, solverPrompt, toEditorLine, type GenExercise, type GenRequest } from './lesson.ts'
 
 // Lean's chat and voice: the free taste runs on the fast, cheap model; paid requests (Plus or coins)
@@ -24,6 +25,7 @@ const lowEffort = (model: string) => (model.includes('sonnet') ? { effort: 'low'
 const WRITING_MODEL = 'claude-sonnet-5-5' // careful feedback on a whole text
 const LESSON_MODEL = 'claude-sonnet-5-5' // writes lessons for teachers
 const SOLVER_MODEL = 'claude-haiku-4-5' // independently solves the generated exercises
+const HOMEWORK_MODEL = 'claude-haiku-5-5' // reads a textbook page; the cheapest current model is plenty for transcription
 const MAX_MESSAGE = 1000 // characters per tutor message
 const HISTORY = 20 // previous messages sent with each tutor turn
 const MIN_TEXT = 20
@@ -49,7 +51,7 @@ const textOf = (msg: Anthropic.Message) =>
   msg.content.map((b) => (b.type === 'text' ? b.text : '')).join('').trim()
 
 const isBusy = (e: unknown) => e instanceof Anthropic.RateLimitError || (e instanceof Anthropic.APIError && (e.status === 529 || e.status === 503))
-const ACTIONS = ['tutor', 'writing', 'lesson', 'speaking_start', 'speaking_turn', 'speaking_end']
+const ACTIONS = ['tutor', 'writing', 'lesson', 'speaking_start', 'speaking_turn', 'speaking_end', 'homework_scan']
 
 Deno.serve(async (req) => {
   if (req.method === 'OPTIONS') return new Response('ok', { headers: cors })
@@ -142,6 +144,37 @@ Deno.serve(async (req) => {
       return json({ reply: out.reply.slice(0, 600), mood, fix, turns_left: MAX_TURNS - ses.turns - 1 })
     } catch (e) {
       console.error('speaking failed', action, e instanceof Anthropic.APIError ? `${e.status} ${e.message}` : e)
+      return json({ error: isBusy(e) ? 'ai_busy' : 'ai_failed' }, isBusy(e) ? 503 : 502)
+    }
+  }
+
+  // homework scan: the admin's private Italian section, not charged
+  if (action === 'homework_scan') {
+    if (profile?.role !== 'admin') return json({ error: 'forbidden' }, 403)
+    const photos = (Array.isArray(body.photos) ? body.photos : []).filter((p: unknown) => typeof p === 'string' && p.length > 1000 && p.length <= MAX_PHOTO_BYTES && /^[A-Za-z0-9+/=]+$/.test(p))
+    const pageText = String(body.text ?? '').trim().slice(0, MAX_HOMEWORK_TEXT)
+    const pasted = body.source === 'paste'
+    if (photos.length > MAX_PHOTOS || (!photos.length && pageText.length < 10)) return json({ error: 'bad_request' }, 400)
+    try {
+      const res = await anthropic().messages.create({
+        model: HOMEWORK_MODEL,
+        max_tokens: 12000,
+        output_config: { effort: 'low', format: { type: 'json_schema', schema: HOMEWORK_SCHEMA } },
+        system: homeworkSystem(String(body.book ?? '').slice(0, 120), String(body.page ?? '').slice(0, 12)),
+        messages: [
+          {
+            role: 'user',
+            content: [
+              ...photos.map((data: string) => ({ type: 'image' as const, source: { type: 'base64' as const, media_type: 'image/jpeg' as const, data } })),
+              { type: 'text' as const, text: homeworkUser(pageText, pasted, photos.length > 0) },
+            ],
+          },
+        ],
+      } as Anthropic.MessageCreateParamsNonStreaming)
+      if (res.stop_reason === 'refusal') throw new Error('refused')
+      return json(cleanHomework(JSON.parse(textOf(res))))
+    } catch (e) {
+      console.error('homework failed', e instanceof Anthropic.APIError ? `${e.status} ${e.message}` : e)
       return json({ error: isBusy(e) ? 'ai_busy' : 'ai_failed' }, isBusy(e) ? 503 : 502)
     }
   }

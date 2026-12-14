@@ -5,6 +5,12 @@ import { supabase } from '../../lib/supabase'
 
 export type Box = { box: number; due: number }
 export type OwnCard = { id: string; it: string; ru: string }
+export type HwItem = { text: string; options: string[]; free: boolean; note: string }
+export type HwExercise = { n: string; instruction: string; ru: string; bank: string[]; example: string; items: HwItem[] }
+/** a scanned textbook page: its exercises, the learner's answers (`${ex}.${item}.${gap}`) and the exercises marked done */
+export type HwPage = { book: string; page: string; at: string; exercises: HwExercise[]; answers: Record<string, string>; done: string[] }
+export const hwKey = (book: string, page: string) => `${book}|${page}`
+
 export type ItState = {
   /** finished lessons: best score */
   done: Record<string, { score: number; total: number; at: string }>
@@ -14,8 +20,10 @@ export type ItState = {
   words: Record<string, Box>
   /** cards added by hand */
   cards: OwnCard[]
+  /** homework pages by hwKey */
+  hw: Record<string, HwPage>
 }
-const EMPTY: ItState = { done: {}, verbs: {}, words: {}, cards: [] }
+const EMPTY: ItState = { done: {}, verbs: {}, words: {}, cards: [], hw: {} }
 const LS = 'englean.it'
 
 let state: ItState = read()
@@ -41,6 +49,7 @@ export async function loadItalian(uid: string) {
       done: { ...remote.done, ...state.done },
       verbs: { ...remote.verbs, ...state.verbs },
       words: { ...remote.words, ...state.words },
+      hw: { ...remote.hw, ...state.hw },
       cards: (remote.cards?.length ?? 0) >= state.cards.length ? (remote.cards ?? []) : state.cards,
     }
     localStorage.setItem(LS, JSON.stringify(state))
